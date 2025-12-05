@@ -7,6 +7,6 @@ Here you will find topics that will help you setup and troubleshoot issues with 
 ### 3. [Bed Leveling.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Bed-Leveling)
 ### 4. [Bed Adhesion Issues.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Bed-Adhesion-Issues)
 ### 5. [Fixing Skew.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Fixing-Skew)
-### 6. Failed Print Issues.
-### 7. Printer Acceleration.
-### 8. Stepper motors and drivers.
+### 6. [Failed Print Issues.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Failed-Print-Issues)
+### 7. [Printer Acceleration.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Printer-Acceleration)
+### 8. [tepper motors and drivers.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Stepper-motors-and-drivers)
