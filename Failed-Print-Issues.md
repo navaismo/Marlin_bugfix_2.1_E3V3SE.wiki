@@ -66,3 +66,6 @@ _The reason: your hotend was not tightened enough and molten filament leaked thr
 **Solution: First, remove the plastic cover from the print head, held by side screws. Use a heat gun to soften the blob of filament and carefully pull the filament away using pliers. You may want to heat up your nozzle so that it comes off of it easier, but keep an eye on it and temperature readings: the wires might have lost their insulation and could be shorting, which is pretty dangerous.**
 
 **Bit by bit, clean up the mess. Replace all the damaged parts. Make sure to properly install and tighten up all the threaded parts of hotend**
+
+
+by @eduard-sukharev
