@@ -2,10 +2,10 @@
 
 Here you will find topics that will help you setup and troubleshoot issues with your printer.
 
-### 1. [Flashing your Printer](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Flashing-your-Printer)
-### 2. [Z Offset](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Z-offset).
-### 3. [Bed Leveling](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Bed-Leveling).
-### 4. Bed Adhesion Issues.
+### 1. [Flashing your Printer.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Flashing-your-Printer)
+### 2. [Z Offset.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Z-offset)
+### 3. [Bed Leveling.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Bed-Leveling)
+### 4. [Bed Adhesion Issues.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Bed-Adhesion-Issues)
 ### 5. Fixing Skew.
 ### 6. Failed Print Issues.
 ### 7. Printer Acceleration.
