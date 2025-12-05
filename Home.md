@@ -2,11 +2,11 @@
 
 Here you will find topics that will help you setup and troubleshoot issues with your printer.
 
-1. Flashing your Printer.
-2. Z offset & Bedlevel Procedure.
-3. Bed Leveleing.
-4. Bed Adhesion Issues.
-5. Fixing Skew.
-6. Failed Print Issues.
-7. Printer Acceleration.
-8. Stepper motors and drivers.
+### 1. Flashing your Printer.
+### 2. Z offset & Bedlevel Procedure.
+### 3. Bed Leveleing.
+### 4. Bed Adhesion Issues.
+### 5. Fixing Skew.
+### 6. Failed Print Issues.
+### 7. Printer Acceleration.
+### 8. Stepper motors and drivers.
