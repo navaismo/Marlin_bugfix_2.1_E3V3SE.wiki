@@ -1,4 +1,4 @@
-One of the most popular issues many newcomers encounter is the problem when filament doesn't stick to the bed, although [bed leveling](https://github.com/navaismo/Ender-3V3-SE/wiki/Bed-Leveling) seem to be fine, or when printed part is get knocked off the bed mid print.
+One of the most popular issues many newcomers encounter is the problem when filament doesn't stick to the bed, although [bed leveling](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Bed-Leveling) seem to be fine, or when printed part is get knocked off the bed mid print.
 
 **TL;DR: calibrate Z-offset, keep your bed clean, use different infill patterns**
 
@@ -6,7 +6,7 @@ One of the most popular issues many newcomers encounter is the problem when fila
 
 ## Wrong Z-offset
 
-To make filament stick to the bed the nozzle must be at optimal height above the bed. The [auto Z-offset calibration](https://github.com/navaismo/Ender-3V3-SE/wiki/Z%E2%80%90Offset) is not very precise and thus requires manual calibration.
+To make filament stick to the bed the nozzle must be at optimal height above the bed. The [auto Z-offset calibration](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Z-offset) is not very precise and thus requires manual calibration.
 
 **Solution: manualy calibrate Z-offset**
 
