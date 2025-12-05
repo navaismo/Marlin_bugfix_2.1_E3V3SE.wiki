@@ -1,4 +1,4 @@
-# Welcome to the Marlin_bugfix_2.1_E3V3SE Wiki!
+# Welcome to the Marlin 2.1.x for E3V3SE Wiki!
 
 Here you will find topics that will help you setup and troubleshoot issues with your printer.
 
