@@ -86,8 +86,18 @@ Here is a video on how a succesfull FW Flash looks through the serial port using
 
 https://github.com/user-attachments/assets/79be870f-227f-4d98-ba67-c1ffa82ffa27
 
+
  
+From here you can troubleshoot the Flashing by reseting the Application from the LCD check the below:
+
+* The filename is different from the last flash.
+* The filename is valid with no weird chars, use utf8.
+* The internal bootlader app is starting correctly. 
+
+
+https://github.com/user-attachments/assets/05953c14-1275-4fb8-874b-e0c99c52ae56
 
 
 
 
+After getting the information try again.
