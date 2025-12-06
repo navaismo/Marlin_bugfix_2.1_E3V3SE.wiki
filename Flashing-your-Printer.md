@@ -81,7 +81,13 @@ If nothing helps I have done what a normal person do these days: Asked AI to giv
 * Start the app: `python3 serial_util.py -p /dev/ttyUSB0 -b 115200`
 * Try to flash the printer.
 
-Here is a video on how a succesfull FW Flash looks through the serial port. 
+Here is a video on how a succesfull FW Flash looks through the serial port using the utility:
+
+
+https://github.com/user-attachments/assets/79be870f-227f-4d98-ba67-c1ffa82ffa27
+
+ 
+
 
 
 
