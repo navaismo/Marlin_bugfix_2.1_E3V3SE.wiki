@@ -1,4 +1,3 @@
-# Flashing
 
 > [!CAUTION]
 > Be careful when performing the flash update you could fry your printer if you don't know what you are doing
