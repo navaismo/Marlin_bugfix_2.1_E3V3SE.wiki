@@ -26,4 +26,47 @@ Sometimes it's recommended to use shims of thin PLA under the lower parts of you
 
 Your heated bed plate is held above the bed frame with plastic spacers — two longer on the right and two shorter on the left. These can be replaced with a 2+2 set of silicon spacers, which should further reduce any bed skew.
 
+
+## Skew Menu and Skew MCode
+
+  This feature corrects for misalignment in the XYZ axes.
+ 
+  Take the following steps to get the bed skew in the XY plane:
+   1. Print a test square (e.g., https://www.thingiverse.com/thing:2563185)
+   2. For XY_DIAG_AC measure the diagonal A to C
+   3. For XY_DIAG_BD measure the diagonal B to D
+   4. For XY_SIDE_AD measure the edge A to D
+ 
+  Marlin automatically computes skew factors from these measurements.
+  Skew factors may also be computed and set manually:
+ 
+   - Compute AB     : SQRT(2*AC*AC+2*BD*BD-4*AD*AD)/2
+   - XY_SKEW_FACTOR : TAN(PI/2-ACOS((AC*AC-AB*AB-AD*AD)/(2*AB*AD)))
+
+To Enable Skew Factor in configuration.h
+
+```c++
+#define SKEW_CORRECTION
+```
+
+To Enable the UI Menu
+```c++
+#define DWIN_SKEW_MENU     // Enable LCD Menu to Configure Skew Factor Parameters
+```
+
+
+https://github.com/user-attachments/assets/b0cfd4e4-a3df-43d9-b6e5-b62e3c0a6cf0
+
+### M852
+
+
+Use the MCode M852 through the serial port to set directly the Skew Factor
+
+```c++  
+M852 I0.42
+```
+
+
+
+
 by @eduard-sukharev
