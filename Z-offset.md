@@ -104,3 +104,29 @@ Open your slicer of choice and add a simple cube primitive (usually can be found
 Start printing it. After perimeters are done, the print head will start going back and forth filling those lines. Go to `Tune` → `Z-Offset` menu and start adjusting the value by 0.01 every 10 lines. Start either increasing the value, or decreasing, not both. After the first print, you'll probably get the stripe of 10 lines that looks the best, with no overextrusion, bulging or delamination. If not, repeat the print going the opposite direction in Z-Offset.
 
 by @eduard-shukarev
+
+
+## Testing the first Layer.
+
+After all the explanations above and the D or X routine has been completed you can start a first layer test.
+You can use the following gcode file that will test your first layer and the Change Filament routine, the file is courtesy of @eduard-sukharev and you can use it to tune your Z offset.
+
+[FirstLayerColorChangeTest.gcode.txt](https://github.com/user-attachments/files/24019888/FirstLayerColorChangeTest.gcode.txt)
+
+
+The following video shows the procedure to print the above file:
+
+
+https://github.com/user-attachments/assets/d7fb340a-949c-46d3-9e79-0cd9c67cd9cc
+
+
+
+As you can see the calculated Z offset was a little bit tight so in my case I increased(positive number) the Offset starting by 0.02 which is the compensation offset of the routine calculation.
+
+With that changed, proceed to make another test like the video below to see the results. Which in this case was perfectly tunned to produce a neat Ironed layer.
+
+
+
+https://github.com/user-attachments/assets/13d14620-9234-48ea-abce-cd4985b78014
+
+
