@@ -1,3 +1,70 @@
+## The New Z-Offset routines.
+
+> [!CAUTION]
+> The new routines demands you COMPLETE ATTENTION of the process.
+> You need to keep an eye on it in case the nozzle goes to low, so you need to turn off the printer before 
+> your BED sheet get a damage.
+>
+> As usual we are not responables of any damage on you or your printer if you do not know what you are doing.
+<br>
+
+For this version you can Enable 2 routines to calculate the Z offset based on 5 or 4 points of the BED.
+
+### X Routine
+
+![X_Zoffset](https://github.com/user-attachments/assets/f6977688-94e3-4438-b58a-fdf8a378cf0a)
+
+Enable in configuration.h
+```c++
+#define X_ROUTINE_AUTO_OFFSET  // Enable this to calculate the Z offset automatically using the 5 points of the bed, (X) pattern
+```
+
+In this mode the nozzle will attempt to make a lecture of the Z offset in the points:
+
+```c++
+    {  28,  28, 0},   // Left front
+    { 110, 110, 0},   // center approx
+    { 180, 180, 0},   //back-right this point is too far from the load cell, could cause damage in the bed disable if needed
+    { 180,  28, 0},   // Right front
+    {  28, 180, 0},   // Back left
+``` 
+
+After that it will compensate with the median and the `NOZ_AUTO_OFT_MM` wich value is 0.02
+
+### Delta Routine
+
+![D_Zoffset](https://github.com/user-attachments/assets/f0a8cc2a-b196-4064-a417-54862a30370d)
+
+Enable in configuration.h
+```c++
+#define D_ROUTINE_AUTO_OFFSET  // Enable this to calculate the Z offset automatically using the 4 points of the bed, (Delta) pattern
+```
+
+The Delta routine removes the farest probe point of the bed this to avoid any damage on that spot due to the distance in the load cell may cause damage by pushing much the nozzle in order to get a reading from the sensor. 
+If you arent sure how your bed behaves this is your safest option to calculate the Z offset on the below points:
+
+```c++
+    {  28,  28, 0},   // Left front
+    { 110, 110, 0},   // center approx
+    { 180,  28, 0},   // Right front
+    {  28, 180, 0},   // Back left
+``` 
+
+After that it will compensate with the median and the `NOZ_AUTO_OFT_MM` wich value is 0.02
+
+
+Here is a video on how it looks the X Routine running (you can see how the bed bends on the farest point).
+
+
+https://github.com/user-attachments/assets/9cae099f-053a-4c28-a833-e894f2bfd1a0
+
+
+
+
+<br>
+<hr>
+<br>
+
 ## Z-Offset meaning and calibration
 
 Z-offset stands for the vertical distance between the triggering point of bed leveling sensor and the actual nozzle tip. It's obvious that when extended the CRTouch sensor tip is below the nozzle (otherwise the nozzle would collide with print bed first). Z-Offset defines how much the nozzle needs to move down to meet the point where bed leveling sensor was triggered.
