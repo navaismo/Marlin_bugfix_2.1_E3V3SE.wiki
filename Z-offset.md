@@ -24,7 +24,7 @@ In this mode the nozzle will attempt to make a lecture of the Z offset in the po
 ```c++
     {  28,  28, 0},   // Left front
     { 110, 110, 0},   // center approx
-    { 180, 180, 0},   //back-right this point is too far from the load cell, could cause damage in the bed disable if needed
+    { 180, 180, 0},   // back-right this point is too far from the load cell, could cause damage in the bed disable if needed
     { 180,  28, 0},   // Right front
     {  28, 180, 0},   // Back left
 ``` 
