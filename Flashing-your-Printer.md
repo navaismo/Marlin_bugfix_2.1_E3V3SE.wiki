@@ -95,9 +95,8 @@ From here you can troubleshoot the Flashing by reseting the Application from the
 * The internal bootlader app is starting correctly. 
 
 
-https://github.com/user-attachments/assets/05953c14-1275-4fb8-874b-e0c99c52ae56
+https://github.com/user-attachments/assets/e2bdc9e6-681c-48a5-a3f4-8823e715b4fd
 
 
 
-
-After getting the information try again.
+After getting the information and understanding if the issue is the name or something else try again, else open a help request.
