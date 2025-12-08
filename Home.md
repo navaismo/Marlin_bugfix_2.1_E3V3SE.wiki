@@ -10,4 +10,4 @@ Here you will find topics that will help you setup and troubleshoot issues with 
 ### 6. [Failed Print Issues.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Failed-Print-Issues)
 ### 7. [Printer Acceleration.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Printer-Acceleration)
 ### 8. [Stepper motors and drivers.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Stepper-motors-and-drivers)
-### 9. [OrcaSlicer Thumbnail Setup.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/SOrcaSlicer-Thumbnail-Setup)
+### 9. [OrcaSlicer Thumbnail Setup.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/OrcaSlicer-Thumbnail-Setup)
