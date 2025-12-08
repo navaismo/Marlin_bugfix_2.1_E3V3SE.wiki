@@ -20,7 +20,8 @@
 > 4. Put the SD on your Printer SD-Card Reader(Not the LCD).
 > 5. Turn On your printer.
 > 6. Wait for the update to finish - it needs ~10-15 seconds.
-> 7. Run a new Autolevel.
+> 7. Reset to factory defaults if needed.
+> 8. Run a new Autolevel.
 >
 
 <br><br>
@@ -40,7 +41,8 @@
 > 5. Put the SD on your Printer SD-Card Reader(Not the LCD).
 > 6. Turn On your printer.
 > 7. Wait for the update to finish - it needs ~10-15 seconds.
-> 8. Run a new Autolevel.
+> 8. Reset to factory defaults if needed.
+> 9. Run a new Autolevel.
 >
 <br><br>
 
