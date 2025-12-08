@@ -6,7 +6,7 @@ In order to achieve that you need to to the following:
 
 ### 1. Enable M73 in your machine settings.
 
-<img width="60%" height="60%" alt="Screenshot_20251207_165332" src="https://github.com/user-attachments/assets/cf077fc6-03b8-4c66-b57e-1f2269145546" />
+<img width="80%" height="80%" alt="Screenshot_20251207_165332" src="https://github.com/user-attachments/assets/cf077fc6-03b8-4c66-b57e-1f2269145546" />
 
 
 ### 2. Enable the Thumbnail rendering in the Configuration.h file:
