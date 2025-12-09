@@ -1,6 +1,9 @@
 Here is a video that explains how to use GitHub Actions to produce the firmware with your selected capabilities:
 
 
+https://github.com/user-attachments/assets/236359b9-c0c8-47b2-b890-6cc230dfedfd
+
+
 
 
 
