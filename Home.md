@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/WWSDqK9.png" alt="Marlin 2.1.x for Ender-3 V3 SE" width="30%">
+  <img src="https://i.imgur.com/WWSDqK9.png" alt="Marlin 2.1.x for Ender-3 V3 SE" width="45%">
 </p>
 
 <p align="center">
