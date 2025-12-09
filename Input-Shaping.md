@@ -1,4 +1,3 @@
-# Input Shaping for Marlin with OctoPrint-Pinput_Shaping
 
 Input Shaping is a motion-control technique that reduces vibrations in a 3D printer so you can run higher accelerations and speeds with less ringing / ghosting on your parts. Marlin implements Input Shaping via `M593` (and, optionally, Fixed-Time Motion via `M493`), and the **[OctoPrint-Pinput_Shaping](https://github.com/navaismo/Octoprint-Pinput_Shaping)** plugin helps you measure your printer’s resonances and generate `M593` values automatically.
 
