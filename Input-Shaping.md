@@ -124,14 +124,14 @@ At a high level it:
 
 * Runs automated motion tests on the printer.
 
-<img src="https://i.imgur.com/L0X4jNU.png" align="center" height="40%" width="40%" />
+<img src="https://i.imgur.com/L0X4jNU.png" align="center" height="60%" width="60%" />
 
 <br><br>
 
 * Captures raw acceleration data.
 * Computes PSD (Power Spectral Density) using Welch’s method.
 
-<img src="https://i.imgur.com/IOc6M17.png" align="center" height="40%" width="40%" />
+<img src="https://i.imgur.com/IOc6M17.png" align="center" height="60%" width="60%" />
 
 <br><br>
 
@@ -139,7 +139,7 @@ At a high level it:
 * Simulates different input shapers over that data.
 * Ranks shapers and generates ready-to-send M593 commands for Marlin. 
 
-<img src="https://i.imgur.com/RO1ANKL.png" align="center" height="40%" width="40%" />
+<img src="https://i.imgur.com/RO1ANKL.png" align="center" height="60%" width="60%" />
 
 <br><br>
 
