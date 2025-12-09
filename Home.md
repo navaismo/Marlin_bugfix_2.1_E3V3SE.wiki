@@ -12,3 +12,4 @@ Here you will find topics that will help you setup and troubleshoot issues with 
 ### 8. [Stepper motors and drivers.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Stepper-motors-and-drivers)
 ### 9. [OrcaSlicer Thumbnail Setup.](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/OrcaSlicer-Thumbnail-Setup)
 ### 10. [Compiling the Firmware using Github Actions](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Compiling-the-Firmware-using-Github-Actions)
+### 11. [Input Shaping](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Input-Shaping)
