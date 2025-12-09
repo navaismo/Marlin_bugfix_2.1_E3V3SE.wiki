@@ -146,6 +146,7 @@ The Marlin team itself has highlighted the plugin as a key UI tool for evolving 
 <sup> [Bluesky Social](https://bsky.app/profile/marlinfw.org/post/3lnt7ekqkf22i)</sup>
 
 
+Check the [comparison between Marlin & Klipper Input Shaping](https://github.com/navaismo/Octoprint-Pinput_Shaping/discussions/27).
 
 ## 5 Choosing a shaper
 
