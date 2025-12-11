@@ -86,6 +86,9 @@ This wiki documents a custom Marlin 2.1.x setup for the **Creality Ender-3 V3 SE
 
 ---
 
-<p align="center">
-  <sub>Maintained by: <strong>Kraplax &amp; Navaismo</strong></sub>
-</p>
+<div align="center">
+
+  <sup>Maintained by: <strong> [Eduard Sukharev](https://github.com/eduard-sukharev) & [Max E.](https://github.com/navaismo) </strong></sup>
+
+</div>
+
