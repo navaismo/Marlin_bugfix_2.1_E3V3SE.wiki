@@ -60,7 +60,7 @@ The tune experience are very similar.
 
 So the initial image is a comparision of the same object tunned with the same settings:
 
-
+| **Setting**| **Value**|
 | :--- | :--- |
 | **Filament** | PETG |
 | **Layer Height** | .2mm |
