@@ -63,6 +63,7 @@ So the initial image is a comparision of the same object tunned with the same se
 |Feature | Value |
 | :--- | :--- |
 | **Filament** | PETG |
+| **Layer Height** | .2mm |
 | **Temperature** | 240°C (Nozzle) / 70°C (BED) |
 | **Linear Advance (K factor)** | 0.22 |
 | **Input Shaping (X)** | 56 Hz @ 0.15 damp |
