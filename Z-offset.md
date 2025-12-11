@@ -103,7 +103,7 @@ Open your slicer of choice and add a simple cube primitive (usually can be found
 
 Start printing it. After perimeters are done, the print head will start going back and forth filling those lines. Go to `Tune` → `Z-Offset` menu and start adjusting the value by 0.01 every 10 lines. Start either increasing the value, or decreasing, not both. After the first print, you'll probably get the stripe of 10 lines that looks the best, with no overextrusion, bulging or delamination. If not, repeat the print going the opposite direction in Z-Offset.
 
-by @eduard-shukarev
+by @eduard-sukharev
 
 
 ## Testing the first Layer.
