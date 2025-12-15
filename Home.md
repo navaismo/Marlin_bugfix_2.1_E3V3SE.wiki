@@ -1,5 +1,5 @@
 <div align="center">
-   <img width="50%"  alt="wikiheader"  src="https://github.com/user-attachments/assets/0cfc2ab6-ed82-4ccc-a3ae-4de57b2b6375" />
+   <img width="70%"  alt="wikiheader"  src="https://github.com/user-attachments/assets/0cfc2ab6-ed82-4ccc-a3ae-4de57b2b6375" />
 </div>
 
 <p align="center">
