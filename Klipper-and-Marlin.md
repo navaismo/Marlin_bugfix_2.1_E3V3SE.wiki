@@ -22,12 +22,12 @@ But have you ever seen a real comparative between the same printer before and af
 
 - "_Oh Kliper is not for everyone you need to understand what you are doing and is a little bit complicated to install_".
 
-Really? Installtion of Klipper is super easy using the `KIAUH` script, it does everything for you. And then you have guides that are neat and clear to follow like the one made by [Athemis](https://athemis.me/): [Klipper GUIDE](https://athemis.me/projects/klipper_guide/).
+Really? Installation of Klipper is super easy using the `KIAUH` script, it does everything for you. And then you have guides that are neat and clear to follow like the one made by [Athemis](https://athemis.me/): [Klipper GUIDE](https://athemis.me/projects/klipper_guide/).
 
-No, it is no rocket science. The effort is a bit more than just downloading a Binary and flashing, it requires 1 hour more to setup all correctly but c'mon stop it.  
+No, it is not rocket science. The effort is a bit more than just downloading a Binary and flashing, it requires 1 hour more to setup all correctly but c'mon stop it.  
 
 ### I like Klipper
-I was using it to make some some comparations with the new Marlin 2.1.x and I will be using it more and more. The features that I like it are:
+I was using it to make some comparations with the new Marlin 2.1.x and I will be using it more and more. The features that I like it are:
 
 ### What I Like from Klipper
 
