@@ -84,6 +84,12 @@ This personal opinion is an invitation to:
 
 Don't do it just because some nerds are hyped or because it is "The natural evolution" of your path. Just **enjoy**, **learn** about what you are doing, and **be proud** of your own learning journey.
 
+
 Happy Printing!
+
+
+Tuned Klipper vs Tunned Marlin
+
+![20251216_084902](https://github.com/user-attachments/assets/12f194c7-08b0-4853-88a5-9d8359ed7392)
 
    
