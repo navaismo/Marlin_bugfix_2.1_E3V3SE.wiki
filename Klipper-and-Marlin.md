@@ -10,7 +10,7 @@ How many times you've heard:
 
 - _"The best upgrade that you can make to your printer is to swtich to Klipper"._
 
-And they people ask: _"Why?"._
+And then people ask: _"Why?"._
 
 - "_Because it has Input Shaping, Linear Advance, you can connect an accelerometer, the Axis Twist Compensation!_" ... etc.
 
