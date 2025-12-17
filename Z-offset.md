@@ -2,7 +2,7 @@
 
 > [!CAUTION]
 > The new routines demands you COMPLETE ATTENTION of the process.
-> You need to keep an eye on it in case the nozzle goes too low, so you need to turn off the printer before 
+> You need to keep an eye on it, in case the nozzle goes too low, so you need to turn off the printer before 
 > your BED sheet get a damage.
 >
 > As usual we are not responables of any damage on you or your printer if you do not know what you are doing.
