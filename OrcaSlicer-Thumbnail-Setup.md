@@ -1,4 +1,4 @@
-A new feature is available to Render the Thumbnail of the Gcode file, this time you dont need Octoprint it can be donde from the SD, but you need patience.
+A new feature is available to Render the Thumbnail of the Gcode file, this time you dont need Octoprint it can be done from the SD, but you need patience.
 
 The render is done pixel by pixel unlike other LCDs our TJC cannot hold or write bitmaps into its memory, so the work around to show the preview of your file is to render it pixel by pixel.
 
