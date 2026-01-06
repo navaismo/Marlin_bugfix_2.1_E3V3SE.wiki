@@ -56,6 +56,19 @@
 
 <br><br>
 
+> [!IMPORTANT]
+> 
+> 1) For this version is important that you check the e-Steps of your extruder before start a print job.
+> in my case old firmware had **424.9** as value for a normal extrusion but for Marlin 2.1 needed to adjust to **715.12** So please calibrate it after the Z offset calculation finished.
+>
+>
+> 2) Also calibrate the PID for both Nozzle and Bed, go to Control->Temperature->Auto PID.
+> Select the usual temperature of your jobs and start from the LCD menu the test. Auto PID is important to avoid the temperature fluctuation/bouncing.
+>
+>
+
+<br><br>
+
 Here is a nice video explaining how to do it by [PythonEatsSQuirreL](https://www.youtube.com/@pythoneatssquirrel):
 
 
