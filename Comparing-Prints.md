@@ -44,6 +44,8 @@ Let's begin with the obvious! And I know we have a lot of memes about it but: **
 
 <br>
 
+### Klipper Tunned
+
 My version of tunned settings and tunned slicer settings gave a better result altough still layer cooling is not the best.
 * Layer .16mm.
 * Max Accel 2500 mm/s².
