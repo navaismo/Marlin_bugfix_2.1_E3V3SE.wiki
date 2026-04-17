@@ -34,13 +34,13 @@ One might want to adjust something to make it better, but arguably this might al
 
 ## Bad bed level
 
-Anything that shows multiple blue values and height deltas more than 1mm might [require adjusting](Fixing-Bed-Skew)
+Anything that shows multiple blue values and height deltas more than 1mm might [require adjusting](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Fixing-Skew)
 
 ![Example of worse bed leveling](https://github.com/user-attachments/assets/532842af-9d02-4d85-bd0a-8e74660bdc73)
 
 ## Horrible bed level
 
-And example of horrible bed level — some values are right in red zone, skipping the yellow. This [needs adjusting](Fixing-Bed-Skew) badly.
+And example of horrible bed level — some values are right in red zone, skipping the yellow. This [needs adjusting](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Fixing-Skew) badly.
 
 ![Example of bed level atrocity](https://github.com/user-attachments/assets/15d5c6f9-0841-487b-b8bd-450d9f3d939d)
 
