@@ -81,6 +81,7 @@ This wiki documents a custom Marlin 2.1.x setup for the **Creality Ender-3 V3 SE
 - <img src="img/icons/icon-klipper.png" width="16" alt=""> [Comparing Prints](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Comparing-Prints) 
 - <img> [ShowRoom](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/ShowRoom)
 - <img> [HX711 Analysis for Auto Z Offset](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/HX711-Gauge-analisis-for-Auto_Z_Offset-&-Bed-Scale)
+- <img> [Try Klipper with LCD and Probe Support](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Klipper-with-Integrated-LCD-&-Auto-Z-Offset-for-E3V3SE)
 
 
     </td>
