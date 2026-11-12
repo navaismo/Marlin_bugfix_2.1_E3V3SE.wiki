@@ -1,4 +1,4 @@
-# Input Shaping with Marlin and OctoPrint
+### Input Shaping with Marlin is posible using  OctoPrint
 
 Input Shaping reduces the ringing left behind by fast direction changes. An accelerometer lets us measure those vibrations, choose a shaper and check the result instead of guessing a frequency from a print.
 
