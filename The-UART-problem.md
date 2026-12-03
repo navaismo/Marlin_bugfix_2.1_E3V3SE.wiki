@@ -281,11 +281,17 @@ And the theoretical E-steps compensation becomes:
 
 ![STEP edge comparison](images/uart/step-comparison-standard.svg)
 
+
+
 *Figure 2. Native Standard Motion pulse comparison, not a physical capture.*
 
 ![Native FT Motion pulse comparison](images/uart/step-comparison-ft.svg)
 
+
+
 ![Native step event counts](images/uart/F06-step-event-counts.svg)
+
+
 
 For 192 logical events, the archived Standard and FT simulations emit 192 transitions (96 rising edges) in the UART/DEDGE case, versus 384 transitions (192 rising edges) in the standalone candidate. Actual driver edge interpretation remains unverified.
 
@@ -483,9 +489,13 @@ GD32F303RET6
 
 ![Original motherboard](images/uart/c13-overview.jpg)
 
+
+
 *Figure 4. Original CR4NS200320C13 motherboard.*
 
 ![Motherboard rear](images/uart/c13-rear.jpg)
+
+
 
 *Figure 5. Rear side of the motherboard and available
 test points.*
@@ -498,6 +508,7 @@ MS35774
 ```
 
 ![MS35774 package](images/uart/ms35774-marking.jpg)
+
 
 *Figure 6. Physical identification of the MS35774.*
 
@@ -666,6 +677,7 @@ The comparison produced the following result:
 
 ![UART connectivity comparison](images/uart/uart-connectivity.svg)
 
+
 *Figure 7. Communication results across firmware
 implementations on the reference motherboard.*
 
@@ -803,6 +815,7 @@ The corresponding calculated rate is:
 | Baud deviation | Reference | Approximately +2.04% |
 
 ![UART timing comparison](images/uart/F07-source-derived-uart-periods.svg)
+
 
 *Figure 9. Calculated timing comparison. Physical
 logic analyzer verification is pending.*
@@ -977,6 +990,7 @@ The compatibility backend resets and refreshes the counter, clears pending updat
 
 ![Native UART comparison](images/uart/uart-comparison.svg)
 
+
 *Archived native simulation, not a physical logic analyzer capture.*
 
 See the [published research revision][researchcommit].
@@ -1035,9 +1049,12 @@ The diagnostic duration decreased to approximately:
 
 ![UART recovery results](images/uart/uart-recovery.svg)
 
+
 *Figure 10. Communication recovery results.*
 
 ![Diagnostic latency comparison](images/uart/F01-reported-uart-read-times.svg)
+
+
 
 *Figure 11. Four successful firmware-reported reads after recovery (8845, 8997, 8299 and 9182 µs); not a wire-level capture.*
 
@@ -1155,6 +1172,8 @@ _________|||||||||||||||___________________
 
 ![TIM7 lifecycle](images/uart/F02-tim7-lifecycle.svg)
 
+
+
 *Figure 12. Archived native simulation at 72 MHz; TX traces overlay, and the proposal shuts down after the final guard. Not a physical capture.*
 
 The objective was to preserve the recovered
@@ -1205,6 +1224,8 @@ The archived suite records 500 passing executions (250 per variant). The 2939 re
 
 ![TIM7 idle interrupt benchmark](images/uart/F03-residual-timer-ticks.svg)
 
+
+
 *Figure 13. Native simulation results for idle
 timer interrupts.*
 
@@ -1220,6 +1241,8 @@ produced the following changes:
 | Terminal ISR transient stack | +48 bytes |
 
 ![Linked resource comparison](images/uart/F04-linked-resource-comparison.svg)
+
+
 
 Archived linked Flash totals were 234280 and 234320 bytes; static RAM remained 18116 bytes.
 
@@ -1406,6 +1429,8 @@ The reported sequence was:
 
 ![IFCNT write progression](images/uart/ifcnt-progression.svg)
 
+
+
 *Figure 14. Reported interface counter progression
 during configuration experiments.*
 
@@ -1414,6 +1439,8 @@ with the driver accepting UART write
 datagrams.
 
 ![Accepted writes and physical state](images/uart/F05-accepted-writes-and-physical-state.svg)
+
+
 
 *Structured physical reports, separate trials. IFCNT does not identify the exact accepted payload.*
 
@@ -1441,6 +1468,8 @@ DRV_STATUS also changed.
 | 600 mA | 12 |
 
 ![Current scale response](images/uart/current-scale.svg)
+
+
 
 *Figure 15. Reported current-scale field response
 to motor current configuration.*
@@ -1610,6 +1639,7 @@ state interpreted as stealthChop.
 ![Hybrid threshold experiment](images/uart/hybrid-threshold.svg)
 
 
+
 *Figure 17. Reported TSTEP range compared with
 the configured threshold.*
 
@@ -1723,6 +1753,7 @@ The objective was to identify:
 
 ![Driver circuit comparison](images/uart/driver-resistors.jpg)
 
+
 *Figure 19. Comparison of the repeated stepper
 driver circuit sections.*
 
@@ -1753,6 +1784,7 @@ RP4
 
 ![Extruder potentiometer](images/uart/extruder-rp4.jpg)
 
+
 *Figure 20. RP4 potentiometer near the
 extruder driver section.*
 
@@ -1772,6 +1804,8 @@ standalone current configuration.
 ### Manufacturer's reference circuit
 
 ![MS35774 typical application circuit](images/uart/ms35774-vref-application.png)
+
+
 
 *Figure 20a. Official MS35774/MS35774A typical application circuit showing a 50 kΩ potentiometer (RP1) connected to the VREF input (pin 17). Source: RuiMeng Technology, datasheet V1.6, page 12.*
 
@@ -1832,6 +1866,7 @@ complete electrical and software
 configuration of the extruder driver.
 
 ![R89 location](images/uart/r89-reference.jpg)
+
 
 *Figure 21. Reference close-up of R89; attribution and correspondence to our board remain to be verified before publication.*
 
