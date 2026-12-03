@@ -173,6 +173,8 @@ that Marlin believed it was receiving?
 
 ![Extruder calibration comparison](images/uart/esteps-comparison.svg)
 
+
+
 *Figure 1. Comparison between the original calibration,
 our measured calibration and the theoretical double-edge
 compensation.*
@@ -1531,6 +1533,7 @@ Observed: 0xC0
 
 ![GCONF bit comparison](images/uart/gconf-comparison.svg)
 
+
 *Figure 16. Expected and observed GCONF values
 during the operating-mode experiment.*
 
@@ -1605,6 +1608,7 @@ The driver continued reporting a
 state interpreted as stealthChop.
 
 ![Hybrid threshold experiment](images/uart/hybrid-threshold.svg)
+
 
 *Figure 17. Reported TSTEP range compared with
 the configured threshold.*
