@@ -1754,6 +1754,19 @@ driver circuit therefore provides a
 plausible hardware explanation for
 standalone current configuration.
 
+### Manufacturer's reference circuit
+
+![MS35774 typical application circuit](images/uart/ms35774-vref-application.png)
+
+*Figure 20a. Official MS35774/MS35774A typical application circuit showing a 50 kΩ potentiometer (RP1) connected to the VREF input (pin 17). Source: RuiMeng Technology, datasheet V1.6, page 12.*
+
+The presence of RP4 on the C13 motherboard is particularly interesting when compared with the manufacturer's reference circuit. The official application diagram explicitly illustrates an analog current reference implemented using an external potentiometer.
+
+Although this strengthens our hypothesis that RP4 provides the extruder driver's analog current reference, its actual electrical connection and resistance value remain to be verified.
+
+[Official MS35774 product page and datasheet](https://www.relmon.com/en/products/driver/stepper-motor-driver-universal/7683)
+
+
 ### 24.1 Proposed standalone architecture
 
 ```mermaid
