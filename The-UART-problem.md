@@ -1,5 +1,3 @@
-# The UART problem
-
 ## A journey into the Ender-3 V3 SE stepper drivers
 
 ---
