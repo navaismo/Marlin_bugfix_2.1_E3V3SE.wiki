@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="385" viewBox="0 0 1080 385">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-family="sans-serif" font-size="20">ft STEP comparison — regenerated simulation</text>
+<text x="24" y="55" font-family="sans-serif" font-size="12">Source-extracted pulse paths; synthetic GPIO cost 500 ns/store. Width and sustainable rate are NOT hardware measurements.</text>
+<path d="M 180.0 76 V 355" stroke="#ddd"/>
+<text x="180.0" y="373" font-size="11">0.0 us</text>
+<path d="M 285.0 76 V 355" stroke="#ddd"/>
+<text x="285.0" y="373" font-size="11">15.6 us</text>
+<path d="M 390.0 76 V 355" stroke="#ddd"/>
+<text x="390.0" y="373" font-size="11">31.2 us</text>
+<path d="M 495.0 76 V 355" stroke="#ddd"/>
+<text x="495.0" y="373" font-size="11">46.9 us</text>
+<path d="M 600.0 76 V 355" stroke="#ddd"/>
+<text x="600.0" y="373" font-size="11">62.5 us</text>
+<path d="M 705.0 76 V 355" stroke="#ddd"/>
+<text x="705.0" y="373" font-size="11">78.1 us</text>
+<path d="M 810.0 76 V 355" stroke="#ddd"/>
+<text x="810.0" y="373" font-size="11">93.8 us</text>
+<path d="M 915.0 76 V 355" stroke="#ddd"/>
+<text x="915.0" y="373" font-size="11">109.4 us</text>
+<path d="M 1020.0 76 V 355" stroke="#ddd"/>
+<text x="1020.0" y="373" font-size="11">125.0 us</text>
+<text x="15" y="105" font-family="sans-serif" font-size="12">baseline_x</text>
+<polyline fill="none" stroke="#1864ab" stroke-width="1.4" points="180.00,115.00 180.00,115.00 180.00,115.00 180.00,115.00 180.00,95.00 292.00,95.00 292.00,115.00 403.99,115.00 403.99,95.00 515.99,95.00 515.99,115.00 627.98,115.00 627.98,95.00 739.98,95.00 739.98,115.00 851.97,115.00 851.97,95.00 963.97,95.00 963.97,115.00 1020.00,115.00"/>
+<text x="15" y="165" font-family="sans-serif" font-size="12">candidate_x</text>
+<polyline fill="none" stroke="#b04a00" stroke-width="1.4" points="180.00,175.00 180.00,175.00 180.00,175.00 180.00,175.00 180.00,155.00 292.00,155.00 292.00,175.00 403.99,175.00 403.99,155.00 515.99,155.00 515.99,175.00 627.98,175.00 627.98,155.00 739.98,155.00 739.98,175.00 851.97,175.00 851.97,155.00 963.97,155.00 963.97,175.00 1020.00,175.00"/>
+<text x="15" y="225" font-family="sans-serif" font-size="12">baseline_e</text>
+<polyline fill="none" stroke="#1864ab" stroke-width="1.4" points="180.00,235.00 180.00,235.00 180.00,235.00 190.08,235.00 190.08,215.00 302.08,215.00 302.08,235.00 414.07,235.00 414.07,215.00 526.07,215.00 526.07,235.00 638.06,235.00 638.06,215.00 750.06,215.00 750.06,235.00 862.05,235.00 862.05,215.00 974.05,215.00 974.05,235.00 1020.00,235.00"/>
+<text x="15" y="285" font-family="sans-serif" font-size="12">candidate_e</text>
+<polyline fill="none" stroke="#b04a00" stroke-width="1.4" points="180.00,295.00 180.00,295.00 180.00,295.00 190.08,295.00 190.08,275.00 194.11,275.00 194.11,295.00 302.08,295.00 302.08,275.00 306.11,275.00 306.11,295.00 414.07,295.00 414.07,275.00 418.10,275.00 418.10,295.00 526.07,295.00 526.07,275.00 530.10,275.00 530.10,295.00 638.06,295.00 638.06,275.00 642.09,275.00 642.09,295.00 750.06,295.00 750.06,275.00 754.09,275.00 754.09,295.00 862.05,295.00 862.05,275.00 866.09,275.00 866.09,295.00 974.05,295.00 974.05,275.00 978.08,275.00 978.08,295.00 1020.00,295.00"/>
+</svg>

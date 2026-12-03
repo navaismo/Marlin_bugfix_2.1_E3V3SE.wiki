@@ -61,7 +61,7 @@ This wiki documents a custom Marlin 2.1.x setup for the **Creality Ender-3 V3 SE
 ## 🖳 Hardware & Electronics
 
 - <img src="img/icons/icon-stepper.png" width="16" alt=""> [Stepper motors and drivers](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Stepper-motors-and-drivers)  
-
+- <img> [The UART Problem](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/The-UART-problem)
     </td>
   </tr>
   <tr>
