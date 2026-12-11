@@ -1,9 +1,24 @@
 New pressure model & Smooth Linear Advance
 
-Enable by default in Configuration_adv.h
+For conventional ISR Linear Advance, `LIN_ADVANCE` is the source selector:
 ```c++
 #define LIN_ADVANCE
-``` 
+```
+
+## Which pressure-compensation path? — technical note, 2026-12-11
+
+The accepted local candidates distinguish three implementations:
+
+| Path | Selection and runtime control | Important distinction |
+| --- | --- | --- |
+| Conventional ISR Linear Advance | `LIN_ADVANCE`, `M900 K…` | Its optional `SMOOTH_LIN_ADVANCE` uses its own guarded settings |
+| Upstream Fixed-Time Motion compensation | `FT_MOTION`, active FT mode, `M900 K…` | Does not require enabling conventional `LIN_ADVANCE` |
+| Optional AURA centered triangular compensation | Supported C13 SD/Pure/EVA builds with `AURA`, active FT mode, `M900 K…` | Dedicated conventional E execution and a different centered smoother; unavailable on C13 combined and C14 candidates |
+
+In the accepted reference configuration, conventional `LIN_ADVANCE` and `SMOOTH_LIN_ADVANCE` are commented out. FT Motion still supports `M900`; the normal non-`DISTINCT_E_FACTORS` boot default K is 0. Saved settings and slicer commands can change runtime K. Check the actual source/profile and `M503`/`M900` instead of assuming a default from this article.
+
+AURA is opt-in and OFF in source defaults. It uses `M9002` for status and `M9002 S1 T…` for its 0.002–0.080 s smoothing window; T is volatile and is not saved by M500. `M900 U…` belongs to compiled conventional Smooth LA support, not that AURA window. `M900 K0` bypasses AURA triangular compensation while retaining its E executor. Do not automatically convert E-steps when changing builds; preserve and verify actual extrusion calibration.
+
 
 ## What Linear Advance actually does
 
@@ -24,12 +39,12 @@ In this model:
 
 `ADVANCE_K` and `M900 K` are treated as a compression length in millimeters per 1 mm/s of extruder speed.
 
-The recommended starting value is roughly:
+The original source example was:
 
-`K ≈ 0.22` mm for 3 mm PLA direct drive, ~65 mm between drive gear and heatbreak. 
+`K ≈ 0.22` for a 3 mm PLA direct-drive setup, ~65 mm between drive gear and heatbreak. It is not a recommended starting value for this printer's 1.75 mm setup. K has units of filament lead divided by filament speed (seconds); calibrate it for the actual extrusion path and material.
 <sup>[GitHub](https://raw.githubusercontent.com/MarlinFirmware/Configurations/bugfix-2.1.x/config/examples/Opulo/Lumen_REV3/Configuration_adv.h)</sup>
 
-`K` values are now small: usually around `.02 to 0.3` for typical 1.75 mm setups (direct and short Bowden). 
+The older `.02 to 0.3` range below is an illustrative discussion, not a recommended range or a conversion rule between engines. Start testing with K=0 and calibrate on the actual setup.
 
 From the configuration comments in recent Marlin 2.1.x (bugfix), you’ll see:
 ```c++
@@ -76,7 +91,7 @@ There are two levels: firmware configuration and runtime configuration.
 
 - `#define LIN_ADVANCE` enables the feature.  
 - `ADVANCE_K` is the **default** K used at boot.  
-- With `EXTRA_LIN_ADVANCE_K`, Marlin can store two K values per extruder (slots `K` and `L`, switched with `M900 S0/S1`). 
+- With `ADVANCE_K_EXTRA`, Marlin can store two K values per extruder (slots `K` and `L`, switched with `M900 S0/S1`).
 
 * At runtime: `M900`. From the official G-code docs:  
 
@@ -87,9 +102,9 @@ M900 K0        ; Disable Linear Advance
 ```
 `M900 K<value>` sets the current K factor.
 
-If `EXTRA_LIN_ADVANCE_K` is enabled, you can use `K` and `L` with `S0/S1` to swap slots.
+If `ADVANCE_K_EXTRA` is enabled, you can use `K` and `L` with `S0/S1` to swap slots.
 
-Since Marlin 2.1.3, `M900` also applies to the new FT_MOTION system, but from the slicer’s perspective it’s still “set K and go.” 
+In the accepted candidates, `M900` also controls K for compiled FT Motion. Verify the active motion path and runtime state; setting K alone does not establish which implementation is running.
 <sup>[Marlin Firmware](https://marlinfw.org/docs/gcode/M900.html)</sup>
 
 ### Are slicer configurations still compatible?
@@ -110,7 +125,7 @@ Marlin’s docs still recommend using a calibration print (tower or segmented li
 
 * Reduce extruder stepper noise / skipping.
 * Allow higher XY acceleration without overstressing the extruder.
-* Play nicer with Input Shaping and FT Motion, since all of them manipulate motion timing.
+* Change the timing of conventional LA when that optional path is actually compiled. This does not establish compatibility with FT Motion or make it the AURA smoother. The subsection below is a source/version-scoped conventional Smooth LA example, not an activation recipe for the accepted FT/AURA builds.
 
 Key parameters:
 * `SMOOTH_LIN_ADVANCE`, enables this mode.
@@ -118,10 +133,13 @@ Key parameters:
 * `SMOOTH_LIN_ADV_HZ`, update rate for the extruder smoothing.
 * `INPUT_SHAPING_E_SYNC`, optional, syncs E-axis shaping with XY Input Shaping to improve precision.
 
-Some builds also allow setting `ADVANCE_TAU` at runtime via `M900` using a `U` parameter like `M900 K0.035 U0.020` as seen in upstream bug reports.
+In the inspected `M900` implementation, U handling is compiled only with `SMOOTH_LIN_ADVANCE`. The example `M900 K0.035 U0.020` is for that path; do not use it to set an AURA window or assume an uncompiled U setting took effect.
 
+<a id="calibration-workflow-with-the-new-model--smooth-la"></a>
 
-### Calibration workflow with the new model + Smooth LA
+### Conventional LA / Smooth LA calibration example
+
+Use this subsection only for a deliberately compatible conventional build. For FT/AURA, use the controls and defaults in the dated note above; do not enable the conventional smoothing flags merely to follow this example.
 
 Enable LA 1.5 only In firmware: #define LIN_ADVANCE, leave SMOOTH_LIN_ADVANCE disabled for now.
 * Set `ADVANCE_K 0.0` in config, and control `K` via `M900 K…` for testing. 

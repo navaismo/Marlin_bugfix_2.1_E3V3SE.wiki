@@ -10,6 +10,9 @@
 
 For this version you can Enable 2 routines to calculate the Z offset based on 5 or 4 points of the BED.
 
+> **Technical note — 2026-12-11, accepted local candidates:** the point layouts below remain useful, but the current estimator starts from the median, rejects gross outliers using median absolute deviation and uses residual/spatial weighting for the retained finite measurements. It does not apply the old `NOZ_AUTO_OFT_MM = 0.02` description as a universal added offset. Keep the numerical adjustments in the original print examples below as observations from those tests.
+
+
 ### X Routine
 
 ![X_Zoffset](https://github.com/user-attachments/assets/f6977688-94e3-4438-b58a-fdf8a378cf0a)
@@ -29,7 +32,7 @@ In this mode the nozzle will attempt to make a lecture of the Z offset in the po
     {  28, 180, 0},   // Back left
 ``` 
 
-After that it will compensate with the median and the `NOZ_AUTO_OFT_MM` wich value is 0.02
+The original version described this as median compensation with `NOZ_AUTO_OFT_MM = 0.02`. For the current estimator, use the dated technical note above rather than adding 0.02 manually.
 
 ### Delta Routine
 
@@ -50,7 +53,7 @@ If you arent sure how your bed behaves this is your safest option to calculate t
     {  28, 180, 0},   // Back left
 ``` 
 
-After that it will compensate with the median and the `NOZ_AUTO_OFT_MM` wich value is 0.02
+The original version described this as median compensation with `NOZ_AUTO_OFT_MM = 0.02`. For the current estimator, use the dated technical note above rather than adding 0.02 manually.
 
 
 Here is a video on how it looks the X Routine running (you can see how the bed bends on the farest point).
@@ -64,6 +67,14 @@ https://github.com/user-attachments/assets/9cae099f-053a-4c28-a833-e894f2bfd1a0
 <br>
 <hr>
 <br>
+
+## Failure handling and recovery — technical note, 2026-12-11
+
+In the accepted candidates, a failed CRTouch/stow measurement, non-finite result, lost homing state or pressure search without contact aborts the complete automatic calibration. The pressure search retains its bounded descent. Failure preserves the previous Z-offset and mesh, marks Z untrusted and does not save a new calibration or start the subsequent G29. FT Motion is suspended within calibration and restored afterward; this does not permanently select another printing engine.
+
+The LCD displays **“Could not calculate calibration data.”** and a **“Home / Main menu”** button. That explicit click attempts homing; it returns to the main menu only after successful homing. If homing fails, the error screen remains for another explicit attempt. It does not resume a print, retry calibration or restart heaters that a stop turned off. Fatal/initializing firmware is not restarted by this button.
+
+These source safeguards cannot guarantee that an electrically failed probe will signal contact. Keep the original attention/collision warning above. After a successful run, check the first layer manually as described below. The optional mesh display is explained in [Bed Leveling](Bed-Leveling).
 
 ## Z-Offset meaning and calibration
 

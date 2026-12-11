@@ -32,6 +32,9 @@ Throughout this article, we distinguish between:
 
 > Experimental research firmware, not a stable production release.
 
+> **Integration note — 2026-12-11:** this article preserves the original experiments and their measured, reported, calculated and simulated evidence classes. The accepted local C13 integration candidates now retain the compatible UART transport and its separate TIM7 lifecycle correction. This is not a new release announcement, C14 UART validation or proof that UART/silicon caused every extrusion failure. The later motion-scheduler timer-width correction concerns a different execution path; it must not be conflated with TIM7 shutdown.
+
+
 ## Table of contents
 
 - [1. The extrusion problem](#1-the-extrusion-problem)
@@ -982,9 +985,9 @@ the corresponding source revision.
 
 ### Source changes
 
-The publication version of this section will
-include immutable commit references and
-annotated source-code comparisons.
+The accepted local integration history records the UART transport separately at `c472be614adb04267264dcb07858e6aab6e84080` and the TIM7 lifecycle correction at `ebd57ed4b3801d8e65760b3239ecddeeeae6dd24`. These identify source changes in the local candidate lineage, not an assertion that a new distribution release was published. The original experiment preceded those commits and was identified by preserved source/dependency snapshots and patches rather than by a dedicated commit at that time.
+
+The reproducible dependency adjustment is `buildroot/share/e3v3se/patches/TMCStepper-0.8.10-creality-uart.patch`; the backend is `Marlin/src/e3v3se/CrealityTMCSerial.*`. It preserves STM32duino 2.6.0 and TMCStepper 0.8.10 instead of downgrading the global framework. The independent original lifecycle patch and before/after ELF/MAP/native test evidence remain in the preserved research package.
 
 The compatibility backend resets and refreshes the counter, clears pending update state, preloads HIGH, drives F1 push-pull at 50 MHz and releases to pull-up input. It preserves the prior interrupt mask and watchdog handling, with bounded waits and a 5 ms reply window. These changes were made together; no individual change has been isolated as the sole cause.
 
@@ -1269,8 +1272,9 @@ This is particularly valuable when integrating
 modern motion features into resource-constrained
 embedded firmware.
 
-<!-- Insert TIM7 lifecycle patch, native test report,
-ELF/map comparison and commit permalink. -->
+The frozen `C13_UART_TIM7_FIXED.bin` has SHA256 `d0aba740d3376ce192ef44d0dc32e6ae809d21bbc307de01a7f0fc1b6ab3592e`. Its archived baseline BIN is `3404b3f428061a3bff16913511327ea7455c81efb4d9bd0f41266fa506a46c93`. These file hashes identify historical firmware artifacts; their file lengths are not the linked Flash metric.
+
+The original lifecycle patch is archived as `2026-12-01-TIM7-Lifecycle/candidate/patches/tim7-lifecycle.patch`. Its reported 500 native executions and section/stack comparison belong to those exact artifacts. No new oscilloscope trace, physical CPU-utilization measurement or universal print-quality result is supplied by that native evidence.
 
 ---
 
@@ -2082,7 +2086,7 @@ That is the next challenge.
 
 ### Research evidence
 
-The final publication will include:
+The preserved research package indexes the following evidence. Original logs may be structured physical reports rather than complete raw sessions; a listed research objective is not proof that the measurement exists:
 
 - Original experimental firmware commit hashes.
 - SoftwareSerial implementation comparisons.
@@ -2092,7 +2096,7 @@ The final publication will include:
 - Raw register diagnostic logs.
 - Original motherboard photographs.
 - Semiconductor datasheets.
-- Logic analyzer captures.
+- Logic analyzer captures where actually recorded; the missing physical UART capture remains pending.
 - Graph generation scripts.
 - Experimental hardware schematics.
 - Evidence integrity checksums.

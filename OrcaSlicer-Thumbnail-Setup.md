@@ -1,6 +1,16 @@
 A new feature is available to Render the Thumbnail of the Gcode file, this time you dont need Octoprint it can be done from the SD, but you need patience.
 
-The render is done pixel by pixel unlike other LCDs our TJC cannot hold or write bitmaps into its memory, so the work around to show the preview of your file is to render it pixel by pixel.
+The original implementation drew the thumbnail pixel by pixel. In the accepted local SD candidates, the same RAW16 image data are rendered using equal-color runs and vertical rectangle merging to reduce LCD traffic. This does not require a full framebuffer or turn the TJC into a general bitmap-upload display.
+
+### Which thumbnail path? — technical note, 2026-12-11
+
+| Variant / print source | Image path |
+| --- | --- |
+| Standalone SD, or an SD job on a combined variant | Native SD parser/renderer; the tutorial below applies |
+| Streamed host job on combined OctoPrint | M9001 v1 host drawing; use its matching plugin |
+| Pure OctoPrint / EVA01 | M9001 v2 host-side thumbnail processing; no printer-side SD job parser |
+
+Match firmware, TFT resources and the [LCD companion plugin](https://github.com/navaismo/Octoprint-LCD_E3V3SE). A v1-only sender is not a v2 client. `M73 L` supplies current layers; the Pure v2 `M9000` metadata interface is not a universal SD command. Native Tune, pause and stop remain printer controls. In the accepted C13 standalone SD candidate, ordinary `M117` messages use a temporary blue header for ten seconds rather than replacing the print screen. The integrated C13 completion sequence drains rendering before its optional melody. Do not extrapolate those LCD changes to C14 or an old downloaded BIN without checking its actual source.
 
 In order to achieve that you need to do the following:
 
@@ -26,6 +36,8 @@ By enabling the option the firmware will configure the screen to render the Thum
 * Download and save the script:
 
 [orca_parser.zip](https://github.com/user-attachments/files/24020401/orca_parser.zip)
+
+Technical note, 2026-12-11: the original ZIP was recovered unchanged (SHA256 `90b54b29633a897fc28825ebe21dc04417f38c5e75e5fd07ee5aae347cb291e0`). Static inspection confirms 96×96 RGB565 rows between the RAW16 markers and insertion of `M73 L` layer commands, matching the native SD parser's format. It was not executed or physically re-tested during this documentation update. The current branch also carries `SlicerScripts/orca_parser.py`; use the version matching your source and preserve the old attachment as its historical example.
 
 * Set the complete path of your python installation and the script.
 * Slice and verify that the Header `E3V3SE_THUMB_RAW16_BEGIN 96x96` is present along the M73 L(x) which set the layer number of the object.

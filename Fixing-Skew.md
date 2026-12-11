@@ -29,7 +29,7 @@ Your heated bed plate is held above the bed frame with plastic spacers — two l
 
 ## Skew Menu and Skew MCode
 
-  This feature corrects for misalignment in the XYZ axes.
+  This feature compensates for coordinate-axis misalignment. It does not flatten the bed or mechanically square the gantry; keep the mechanical checks above separate from the numerical correction.
  
   Take the following steps to get the bed skew in the XY plane:
    1. Print a test square (e.g., https://www.thingiverse.com/thing:2563185)
@@ -56,6 +56,17 @@ To Enable the UI Menu
 
 
 https://github.com/user-attachments/assets/b0cfd4e4-a3df-43d9-b6e5-b62e3c0a6cf0
+
+### Selecting and saving the optional menu — technical note, 2026-12-11
+
+In the accepted local workflows, `dwin_skew_menu` derives `SKEW_CORRECTION`; the menu and core correction remain optional and OFF by default. Select the options offered by the actual branch and check the linked memory report. After deliberate source edits, derive/check that branch's active profile rather than copying another board's generated configuration:
+
+```sh
+python3 buildroot/share/e3v3se/config_profile.py derive
+python3 buildroot/share/e3v3se/config_profile.py check
+```
+
+`M852` reports/sets the compiled skew correction. Save intentional changes with `M500` only when EEPROM-backed storage is enabled; this saves current settings, not just the last skew change. Keep the original measurements and verify the result with a new test print. See [the build/profile guide](Compiling-the-Firmware-using-Github-Actions) for selectable dependencies and budgets.
 
 ### M852
 

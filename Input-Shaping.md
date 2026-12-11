@@ -95,6 +95,20 @@ There are two separate choices: **how the printer is excited during measurement*
 
 Software mode is the default on a new installation. Detecting native v2 selects and saves the native backend automatically. A failed native test does not silently switch to software mode.
 
+### Branch availability — technical note, 2026-12-11
+
+The table below describes the accepted local firmware candidates, not a promise that every existing release BIN contains these features. Keep the guide's pinned plugin/sensor revisions and live capability detection; branch names alone are not capability proof.
+
+| Firmware variant | Pinput host events selectable in its workflow |
+| --- | --- |
+| C13 combined OctoPrint, Pure OctoPrint and EVA01 | Yes, opt-in |
+| C14 Pure OctoPrint | Yes, opt-in; not C14 AURA support |
+| C13 standalone SD, C14 standalone SD and C14 combined OctoPrint | Not offered; native resonance testing is a separate selectable capability |
+
+`DWIN_INPUT_SHAPING_MENU` is for conventional integrated shaping through `M593` and requires **FT Motion OFF**. With FT Motion, configure shaping through `M493`; hiding the legacy LCD menu does not disable FTM shaping. Pinput selection derives FT Motion, native resonance support and the emergency parser. Production, Diagnostic and Development do not turn calibration on merely because a preset was selected; explicit choices and required dependencies still apply.
+
+Do not assume optional AURA is compatible with a particular plugin calibration because FT Motion is compiled. Preserve that plugin revision's live motion, trapezoid/static-shaping and smoothing checks; a refused configuration is not permission to bypass them. The measurement and recovery protocol below remains the relevant contract.
+
 ### Recommended Marlin setup
 
 Use the [`c13_octoprint` sources](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/tree/c13_octoprint), with the configuration for your actual board and printer. For native host-armed calibration, the relevant options in `Configuration_adv.h` are:
@@ -121,7 +135,7 @@ Enable the FTM shapers you want to use. The reviewed configuration includes:
 #define FTM_SHAPER_MZV
 ```
 
-The supported c13 plugin build includes both X/Y standard-motion shapers as well as FT Motion. `PINPUT_RESONANCE_PROGRESS` is optional; calibration does not depend on progress messages being available. The legacy `DWIN_INPUT_SHAPING_MENU` is an optional LCD setting for integrated shaping; enabling it does not add the native host protocol.
+The supported c13 plugin build includes both X/Y standard-motion shapers as well as FT Motion. `PINPUT_RESONANCE_PROGRESS` is optional; calibration does not depend on progress messages being available. The legacy `DWIN_INPUT_SHAPING_MENU` is optional for integrated shaping with FT Motion disabled; enabling it does not add the native host protocol.
 
 When building through the c13 GitHub Actions workflow, select **RESONANCE_TEST + PINPUT_RESONANCE_EVENTS**. That option enables the required features and turns off the legacy LCD shaping menu. Host resonance support is an opt-in build feature; do not assume every downloaded c13 binary includes it.
 

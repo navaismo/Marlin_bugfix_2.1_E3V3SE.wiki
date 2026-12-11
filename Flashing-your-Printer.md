@@ -6,12 +6,29 @@
 <br>
 
 
-## Hardware Version CR4NS200320C13(SMT32F103RET6)
+## Choosing the firmware — technical note, 2026-12-11
+
+Check the actual mainboard/MCU and select its matching firmware before copying a BIN. A C13 compilation target is not proof that every C13-labelled board has identical components. The following selection describes the accepted local firmware candidates; it does not announce a new published release.
+
+| Source variant | Board target | Printing and display integration |
+| --- | --- | --- |
+| `c13_sd` | C13 | Standalone SD, native thumbnails |
+| `c13_octoprint` | C13 | SD + OctoPrint, M9001 v1 host integration |
+| `c13_pure_octoprint` | C13 | Host only, M9001 v2 |
+| `c13_octorpint_cleanu_eva01` | C13 | Pure host functionality, EVA01 cosmetic resources |
+| `c14_sd` | C14 / STM32F401RE | Standalone SD, native thumbnails |
+| `c14_octoprint` | C14 / STM32F401RE | SD + OctoPrint, M9001 v1 host integration |
+| `c14_pure_octoprint` | C14 / STM32F401RE | Host only, M9001 v2 |
+
+Host-only means no printer-side SD **print jobs**; it does not remove the board's SD bootloader update procedure. Match the TFT resources and host plugin protocol to the selected variant. Keep the old firmware, its checksum and your settings report before migrating. [Building with GitHub Actions](Compiling-the-Firmware-using-Github-Actions) explains profiles and memory eligibility.
+
+<a id="hardware-version-cr4ns200320c13smt32f103ret6"></a>
+
+## Hardware Version CR4NS200320C13(STM32F103RE-class target)
 
 > [!IMPORTANT]
 >
->First you need to flash creality firmware version 1.0.6 or superior and the TFT files for the display.
->If your printer is already in that version you can do it directly.
+>The original procedure below used Creality 1.0.6 or later and matching display files. Creality's [C13 update guide](https://store.creality.com/blogs/all/ender-3-v3-se-firmware-update) demonstrates the 1.0.6 package, separate screen/mainboard updates and a BIN at the SD root. It does not establish a universal minimum bootloader version for every custom build. Verify the prerequisites for your actual board and matched firmware/TFT package.
 >
 >
 > 1. Turn Off your printer.
@@ -30,14 +47,13 @@
 
 > [!IMPORTANT]
 >
->First you need to flash creality firmware version 1.0.9_F401 or superior and the TFT files for the display.
->If your printer is already in that version you can do it directly.
+>The original C14 procedure called for Creality 1.0.9_F401 or later and matching display files. That minimum is retained here as historical guidance, not a newly verified bootloader requirement. Confirm the actual board and package prerequisites before updating. Creality's [C14/STM32F401 Nebula guide](https://wiki.creality.com/en/3d-printer-accessories/ender-3v3-se-c14-nebula-screen-firmware-upgrade) confirms the directory spelling `STM32F4_UPDATE`; it concerns a different firmware package and does not make Nebula firmware suitable for this Marlin build.
 >
 >
 > 1. Turn Off your printer.
 > 2. Format your SD to FAT32 recommended to use MiniTool Partition or Gparted.
 > 3. Create a folder called **"STM32F4_UPDATE"** in the root of the SD Card
-> 4. Rename the bin file to something random, i.E. “FW1.bin” and copy to the SD inside the **SMT32F4_UPDATE** folder.
+> 4. Rename the bin file to something random, i.E. “FW1.bin” and copy to the SD inside the **STM32F4_UPDATE** folder.
 > 5. Put the SD on your Printer SD-Card Reader(Not the LCD).
 > 6. Turn On your printer.
 > 7. Wait for the update to finish - it needs ~10-15 seconds.
@@ -48,18 +64,16 @@
 
 > [!TIP]
 >
->If you can't for some reason to know which hardware version you have, you can drop both version into your SD.
->The CR4NS200320C13 binary must be at SD Root level,
->While the CR4NS200320C14 must be in a folder called **"STM32F4_UPDATE"**.
->
-> The printer automatically will take the correct one.
+>If you cannot identify the hardware, resolve the board/MCU and update-path question before flashing. Do not rely on placing both board binaries on the card and assuming the bootloader will choose safely. Keep only the intended, board-matched firmware file for the procedure you have verified.
 
 <br><br>
 
 > [!IMPORTANT]
 > 
 > 1) For this version is important that you check the e-Steps of your extruder before start a print job.
-> in my case old firmware had **424.9** as value for a normal extrusion but for Marlin 2.1 needed to adjust to **715.12** So please calibrate it after the Z offset calculation finished.
+> in my case old firmware had **424.9** as value for a normal extrusion but for Marlin 2.1 needed to adjust to **715.12**. These are observations from that setup, not values to copy to every printer. The accepted C13 AURA adapter uses conventional E pulses and a reference-machine default of **433.57**; an existing stored E value is retained. Do not multiply/divide E-steps automatically. Verify the selected stepping configuration and measure extrusion on your own printer after the Z-offset procedure.
+>
+> Record `M503` and your measured E calibration, Z offset and mesh before resetting settings. `M502` loads the build defaults into RAM; `M500` saves current settings. Neither is an automatic migration step.
 >
 >
 > 2) Also calibrate the PID for both Nozzle and Bed, go to Control->Temperature->Auto PID.

@@ -4,7 +4,7 @@ If you've completed your automated bed leveling procedure, then you've got a col
 
 ## What automated bed leveling does?
 
-Your printer has CRTouch bed leveling sensor that can measure the distances between print head and bed surface. The more points we take measurements at, the more precise bed heights map we can build. All the height differences are compensated in firmware during the first several layers (called fade height) of the printed model, squishing layers at some places and increasing them in others:
+Your printer has CRTouch bed leveling sensor that can measure the distances between print head and bed surface. The more points we take measurements at, the more precise bed heights map we can build. When mesh leveling is enabled, the measured height differences are compensated in firmware. If a fade height is configured, correction decreases with height above the bed; it is not a fixed number of layers. Check the actual leveling/fade state with `M420`. The exaggerated drawing below illustrates the compensation:
 
 ![Exaggerated view of uneven bed level being compensated by firmware within fade height](https://github.com/user-attachments/assets/d0be65b8-ceb2-4b10-a816-bf1863b778f2)
 
@@ -44,5 +44,13 @@ And example of horrible bed level — some values are right in red zone, skippin
 
 ![Example of bed level atrocity](https://github.com/user-attachments/assets/15d5c6f9-0841-487b-b8bd-450d9f3d939d)
 
+
+## Optional Bed Level Map — technical note, 2026-12-11
+
+The accepted candidates offer `BED_LEVEL_VISUALIZER`, selected as `bed_level_visualizer` in the workflow and OFF by default. It opens under **Leveling → Bed Level Map** and displays a filled isometric heatmap, min/max/range/population standard deviation, a mesh assessment and QR help. It reads a mesh snapshot without moving the printer.
+
+On the reference 6×6 measured mesh, the surface has 5×5 cells between its vertices. Missing measurements are gray/INCOMPLETE, not valid zero heights. This optional assessment uses both range and population standard deviation: PERFECT requires ≤0.3/0.1 mm; GOOD ≤0.5/0.2; OK ≤1.0/0.3; BAD ≤2.0/1.0; exceeding either BAD limit is HORRIBLE. Both limits must be satisfied for a rating.
+
+The original photographs and color advice above remain practical examples. Their colors are not a substitute for those two numerical criteria, and no mesh rating guarantees first-layer adhesion or replaces [Z-offset calibration](Z-offset).
 
 by @eduard-Sukharev

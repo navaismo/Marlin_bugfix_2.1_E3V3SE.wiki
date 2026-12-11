@@ -11,7 +11,13 @@ Low acceleration makes movements more smooth and less abrupt, but it also means 
 
 ## Max Acceleration
 
-Stock firmware limits the maximum acceleration to safe and tested settings, but as community demand grew, the limits were raised and now you can run your printer much faster. Since max acceleration is not capped to safe and tested stock values, your printer now will reach max requested speed more often even on shorter paths, which in turn might hit you as surprise when [stepper drivers will automatically switch to much louder spreadCycle mode](Stepper-motors-and-drivers).
+Stock firmware limits the maximum acceleration to safe and tested settings, but as community demand grew, the limits were raised and now you can run your printer much faster. Since max acceleration is not capped to safe and tested stock values, your printer now will reach max requested speed more often even on shorter paths, which can change noise and print quality. Genuine compatible TMC drivers can use [speed-dependent chopper-mode switching](Stepper-motors-and-drivers), but the expected switch has not been established for every driver fitted to these boards; sound alone does not identify its mode.
+
+## Machine limits versus requested acceleration — technical note, 2026-12-11
+
+In the accepted candidates, `M201` sets axis acceleration limits and `M204` sets the requested print/retract/travel accelerations. The planner also applies feedrate and other constraints. `M503` helps check the loaded configuration, while slicer start G-code may change requests again. A source default and a saved EEPROM value need not match.
+
+Input Shaping trades residual vibration against smoothing; its modeled acceleration recommendation is not a motor-torque or missed-step test. Pressure compensation can add instantaneous E demand beyond nominal extrusion. Calibrate acceleration, flow and pressure compensation for the actual printer/material rather than assuming a feature permits higher acceleration. See [Input Shaping](Input-Shaping), [Linear Advance](Linear-Advance) and [the build/profile guide](Compiling-the-Firmware-using-Github-Actions).
 
 ## Acceleration settings in slicer
 
@@ -19,9 +25,11 @@ By default, some slicing software does not control the actual movement accelerat
 
 In case your slicer does not control the acceleration explicitly, upgrading from stock to this firmware will probably affect print quality. In this case you can do either of the following solutions.
 
-### Set safe and tested Max acceleration values
+<a id="set-safe-and-tested-max-acceleration-values"></a>
 
-In `Control` → `Motion` → `Max Acceleration` change values to lower safe and tested (`2500`/`2500`/`100`/`2000`). Don't forget to `Control` → `Store Configuration` to save it.
+### Example of lower Max acceleration values
+
+The original lower-value example is (`2500`/`2500`/`100`/`2000`) in `Control` → `Motion` → `Max Acceleration`. Treat it as a starting example from that setup, not a validated limit for every printer/profile. Record the loaded settings, verify appropriate values and use `Control` → `Store Configuration` to save an intentional change.
 
 ### Calibrate for higher speeds
 

@@ -10,6 +10,8 @@ To make filament stick to the bed the nozzle must be at optimal height above the
 
 **Solution: manualy calibrate Z-offset**
 
+Technical note, 2026-12-11: the accepted firmware candidates improve automatic-calibration failure handling, but a successful run still needs a manual first-layer check. Follow [Z-offset](Z-offset) and [Bed Leveling](Bed-Leveling); firmware cannot correct a dirty surface, loose mechanics or unsuitable material conditions.
+
 ## Dirty bed
 
 Human skin is always covered with dirt, sweat and grease, especially on fingertips. Once they touch the bed surface it leaves greasy, but invisible stains on surface which prevent filament from sticking to bed.

@@ -20,6 +20,15 @@ _The Reason:_
  - **check that you have enough filament before starting the print; add filament runout sensor to trigger print pause when filament runs out**
  - **check the filament at the spool — when handled improperly it tends to make knots later during the print, which prevents filament feeding; print a [filament clip](https://www.printables.com/search/models?q=filament+clip) and always keep the free filament end tightly and securely attached to spool**
 
+### Distinguish the failure before changing firmware — technical note, 2026-12-11
+
+- A stationary extruder motor does not establish whether STEP commands stopped, the driver stopped responding or the motor is mechanically blocked. The screen's progress is not an electrical measurement.
+- A rotating gear with no filament transport points to a different observation: inspect grip, buckling, heat creep, blockage and filament condition. Accordion-deformed TPU is not proof of missing software STEP pulses.
+- A filament-runout or M600 pause should present the native filament-change/purge/continue flow. For a streamed OctoPrint job, LCD pause is a host action; it is not an SD M25 operation. Preserve the serial log and distinguish a user prompt from a stalled print.
+- For an SD job, log messages reporting card release/removal deserve separate media/reader investigation even if the card stayed inserted. They do not by themselves prove a filament sensor defect.
+
+The [UART investigation](The-UART-problem) separates transport, register interpretation and physical hardware. Its successful XYZ communication does not prove that every historical extrusion failure is fixed. Preserve exact firmware identity, G-code and settings with a report; neither driver research nor optional AURA is a universal repair for mechanical/material failures.
+
 ## Layer shift
 
 ![print_fail_layer_shift](https://github.com/user-attachments/assets/1e7fdaf0-7b81-4110-8d66-932354de3648)
@@ -33,8 +42,8 @@ _The reasons:_
  - _loose/over-tightened belts_
 
 **Solutions:**
- - **This firmware has motor currents set as in stock, no need to change anything unless you have compiled your own version of this firmware**
- - **This firmware default acceleration and feedrates unlocked, but by default these settings are safe to use; if unsure, reset to default factory settings**
+ - **Check the exact firmware/profile and loaded `M503` settings before changing current. Firmware driver declarations or cached values do not prove the physical chip/current; standalone E has no UART current control. Keep a settings report before any reset.**
+ - **Check the configured acceleration/feedrate limits and the slicer requests for your actual setup. Unlocked limits are not a universal safe operating range. Reduce demand and calibrate deliberately; resetting defaults can replace saved E/Z/mesh settings and is not a diagnosis.**
  - **This printer should not overheat it's motors, unless printing in insulated enclosure, in which case it is advised to add heatsinks to motors**
  - **[Tune your belts tension](https://belt.connect.prusa3d.com/)**
 
