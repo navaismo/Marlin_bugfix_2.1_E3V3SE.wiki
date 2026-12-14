@@ -1,0 +1,8 @@
+configuration,flash_bytes,static_ram_bytes
+Pure OFF,208676,17536
+Pure ON,217572,18732
+SD OFF,229428,22464
+SD ON,238308,23660
+SD + sound,238956,23668
+SD Diagnostic,242048,24024
+Combined default (AURA OFF),252260,28284

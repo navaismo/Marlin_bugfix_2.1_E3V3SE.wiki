@@ -1,0 +1,13 @@
+{
+  "data_kind": "source-derived model; no physical measurement",
+  "implementation": [
+    "TriangularAdvance.h",
+    "PulseExecutor.h"
+  ],
+  "K_seconds": 0.04,
+  "window_seconds": 0.04,
+  "sample_seconds": 0.001,
+  "executor_clock": "synthetic ns, zero IO latency",
+  "executor_requests": "synthetic tight burst, not full FT scheduler",
+  "cpp_source_embedded_in": "test/aura/figures.py"
+}

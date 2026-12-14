@@ -1,0 +1,2 @@
+PASS maximum within-event XYZ/E skew=36 cycles (synthetic 72MHz clock)
+PASS actual FT/Standard ISR: logical_E=10810669 calls=26902267 queue_bytes=2384 executor_bytes=16 simulated_seconds=10262.215

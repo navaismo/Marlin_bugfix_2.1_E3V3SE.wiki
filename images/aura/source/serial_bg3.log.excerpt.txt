@@ -1,0 +1,71 @@
+Original serial excerpt; source serial_bg3.log; SHA256 5dd6103ea7ac80a34551d499f70e7b0e66886edf1f5088c8f6e73d05a8a41f0c
+Original line numbers retained. Separate sessions are not Golden telemetry.
+
+13: 2026-12-03 19:03:46,319 - >>> M115
+14: 2026-12-03 19:03:46,349 - <<< FIRMWARE_NAME:Marlin v2.1.x ZelyonD_TMC EXPERIMENTAL_E_V2_1_DIAGNOSTIC C13_STANDALONE (Dec  3 2026 00:00:00) SOURCE_CODE_URL:https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE PROTOCOL_VERSION:1.0 MACHINE_TYPE:Ender-3 V3 SE KINEMATICS:Cartesian EXTRUDER_COUNT:1 UUID:cede2a2f-41a2-4748-9b12-c55c62f367ff
+15: 2026-12-03 19:03:46,355 - <<< Cap:SERIAL_XON_XOFF:0
+16: 2026-12-03 19:03:46,356 - <<< Cap:BINARY_FILE_TRANSFER:0
+17: 2026-12-03 19:03:46,358 - <<< Cap:EEPROM:1
+18: 2026-12-03 19:03:46,361 - <<< Cap:VOLUMETRIC:1
+19: 2026-12-03 19:03:46,363 - <<< Cap:AUTOREPORT_POS:0
+20: 2026-12-03 19:03:46,366 - <<< Cap:AUTOREPORT_TEMP:1
+21: 2026-12-03 19:03:46,371 - <<< Cap:PROGRESS:0
+22: 2026-12-03 19:03:46,374 - <<< Cap:PRINT_JOB:1
+176: 2026-12-03 19:04:31,783 - <<< E pending=0 dropped/duplicate/deadlines=UNMEASURED
+177: 2026-12-03 19:04:31,797 - <<< R89 software only; FT=1 Mode=1 K=0.00 Smooth=0.04
+178: 2026-12-03 19:04:31,801 - <<< E nominal=0.00 compensated=0.00 quantized_steps=0.00
+179: 2026-12-03 19:04:31,805 - <<< E scheduled=0 rises=0 net=0 deferred=0 reversals=0
+180: 2026-12-03 19:04:31,806 - <<< E max_v=0.00 max_a=0.00 ft_hwm=0 planner_hwm=0 invariant=0
+181: 2026-12-03 19:04:31,808 - <<< R89 pipeline sample=0 block=0 state=0 wait=0
+182: 2026-12-03 19:04:31,809 - <<< R89 queue planner=0 ft=0 tail=0 bits=0 E_pending=0
+183: 2026-12-03 19:04:31,811 - <<< R89 trajectory duration=0.00 remaining=0.00 history=0 no_progress_ms=0
+184: 2026-12-03 19:04:31,812 - <<< R89 maxima nominal_v=0.00 compensated_v=0.00 target_v=0.00 target_a=0.00
+185: 2026-12-03 19:04:31,819 - <<< R89 peak sample=0 block=0 previous=0.00 target=0.00 nominal=0.00 compensated=0.00
+186: 2026-12-03 19:04:31,824 - <<< R89 event kind=0 sample=0 block16=0 ms=1397 value=1.00
+187: 2026-12-03 19:04:31,828 - <<< R89 event kind=0 sample=0 block16=0 ms=1397 value=0.00
+220: 2026-12-03 19:05:06,299 - <<< E pending=0 dropped/duplicate/deadlines=UNMEASURED
+221: 2026-12-03 19:05:06,302 - <<< R89 software only; FT=1 Mode=1 K=0.00 Smooth=0.04
+222: 2026-12-03 19:05:06,305 - <<< E nominal=0.00 compensated=0.00 quantized_steps=0.00
+223: 2026-12-03 19:05:06,310 - <<< E scheduled=0 rises=0 net=0 deferred=0 reversals=0
+224: 2026-12-03 19:05:06,312 - <<< E max_v=0.00 max_a=0.00 ft_hwm=0 planner_hwm=0 invariant=0
+225: 2026-12-03 19:05:06,313 - <<< R89 pipeline sample=0 block=0 state=0 wait=0
+226: 2026-12-03 19:05:06,316 - <<< R89 queue planner=0 ft=0 tail=0 bits=0 E_pending=0
+227: 2026-12-03 19:05:06,321 - <<< R89 trajectory duration=0.00 remaining=0.00 history=0 no_progress_ms=0
+228: 2026-12-03 19:05:06,323 - <<< R89 maxima nominal_v=0.00 compensated_v=0.00 target_v=0.00 target_a=0.00
+229: 2026-12-03 19:05:06,329 - <<< R89 peak sample=0 block=0 previous=0.00 target=0.00 nominal=0.00 compensated=0.00
+230: 2026-12-03 19:05:06,336 - <<< R89 event kind=0 sample=0 block16=0 ms=4702 value=1.00
+231: 2026-12-03 19:05:06,339 - <<< R89 event kind=0 sample=0 block16=0 ms=4702 value=0.00
+250: 2026-12-03 19:05:20,067 - <<< E pending=0 dropped/duplicate/deadlines=UNMEASURED
+251: 2026-12-03 19:05:20,073 - <<< R89 software only; FT=1 Mode=1 K=0.00 Smooth=0.04
+252: 2026-12-03 19:05:20,076 - <<< E nominal=0.00 compensated=0.00 quantized_steps=0.00
+253: 2026-12-03 19:05:20,078 - <<< E scheduled=0 rises=0 net=0 deferred=0 reversals=0
+254: 2026-12-03 19:05:20,084 - <<< E max_v=0.00 max_a=0.00 ft_hwm=0 planner_hwm=0 invariant=0
+255: 2026-12-03 19:05:20,086 - <<< R89 pipeline sample=0 block=0 state=0 wait=0
+256: 2026-12-03 19:05:20,087 - <<< R89 queue planner=0 ft=0 tail=0 bits=0 E_pending=0
+257: 2026-12-03 19:05:20,090 - <<< R89 trajectory duration=0.00 remaining=0.00 history=0 no_progress_ms=0
+258: 2026-12-03 19:05:20,097 - <<< R89 maxima nominal_v=0.00 compensated_v=0.00 target_v=0.00 target_a=0.00
+259: 2026-12-03 19:05:20,104 - <<< R89 peak sample=0 block=0 previous=0.00 target=0.00 nominal=0.00 compensated=0.00
+260: 2026-12-03 19:05:20,112 - <<< E DWT cycles min_step=4294967295 min_dir_setup=4294967295 min_dir_hold=4294967295
+261: 2026-12-03 19:05:20,114 - <<< ok
+265: 2026-12-03 19:05:24,220 - <<< E pending=0 dropped/duplicate/deadlines=UNMEASURED
+266: 2026-12-03 19:05:24,223 - <<< R89 software only; FT=1 Mode=1 K=0.00 Smooth=0.04
+267: 2026-12-03 19:05:24,226 - <<< E nominal=0.00 compensated=0.00 quantized_steps=0.00
+268: 2026-12-03 19:05:24,231 - <<< E scheduled=0 rises=0 net=0 deferred=0 reversals=0
+269: 2026-12-03 19:05:24,233 - <<< E max_v=0.00 max_a=0.00 ft_hwm=0 planner_hwm=0 invariant=0
+270: 2026-12-03 19:05:24,237 - <<< R89 pipeline sample=0 block=0 state=0 wait=0
+271: 2026-12-03 19:05:24,239 - <<< R89 queue planner=0 ft=0 tail=0 bits=0 E_pending=0
+272: 2026-12-03 19:05:24,241 - <<< R89 trajectory duration=0.00 remaining=0.00 history=0 no_progress_ms=0
+273: 2026-12-03 19:05:24,243 - <<< R89 maxima nominal_v=0.00 compensated_v=0.00 target_v=0.00 target_a=0.00
+274: 2026-12-03 19:05:24,250 - <<< R89 peak sample=0 block=0 previous=0.00 target=0.00 nominal=0.00 compensated=0.00
+275: 2026-12-03 19:05:24,257 - <<< E DWT cycles min_step=4294967295 min_dir_setup=4294967295 min_dir_hold=4294967295
+276: 2026-12-03 19:05:24,259 - <<< ok
+5182: 2026-12-03 19:11:36,170 - <<< echo:busy: processing
+5183: 2026-12-03 19:11:37,282 - <<< R89 no-progress observation; not an automatic deadlock diagnosis
+5184: 2026-12-03 19:11:37,297 - <<< R89 pipeline sample=107657 block=3914 state=3 wait=1
+5185: 2026-12-03 19:11:37,300 - <<< R89 queue planner=15 ft=127 tail=101 bits=1 E_pending=0
+5186: 2026-12-03 19:11:37,303 - <<< R89 trajectory duration=0.01 remaining=0.01 history=40 no_progress_ms=3000
+5187: 2026-12-03 19:11:37,305 - <<< R89 maxima nominal_v=66.75 compensated_v=25.92 target_v=25.92 target_a=22392.27
+5188: 2026-12-03 19:11:37,312 - <<< R89 peak sample=78582 block=3250 previous=77.37 target=77.40 nominal=77.69 compensated=77.40
+5189: 2026-12-03 19:11:37,318 - <<< R89 event kind=0 sample=93093 block16=3479 ms=496309 value=0.00
+5190: 2026-12-03 19:11:37,323 - <<< R89 event kind=2 sample=106254 block16=3889 ms=509401 value=0.00
+5191: 2026-12-03 19:11:37,329 - <<< R89 event kind=0 sample=106420 block16=3893 ms=509568 value=1.00

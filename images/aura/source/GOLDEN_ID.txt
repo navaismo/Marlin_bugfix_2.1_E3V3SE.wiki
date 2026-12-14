@@ -1,0 +1,9 @@
+{
+  "branch": "aura_v2_2_golden",
+  "commit": "36adf519c0f775a20d8ef31c9136c8f3d4ca9e31",
+  "tag": "aura-v2.2-golden",
+  "source_identity_verified": true,
+  "bin_bit_identical": true,
+  "original_bin_sha256": "24b650c6b3172453e06846e3ac43b462dc1f5996b7b7fc673fdf64beeefa9314",
+  "rebuild_elf_different_debug_paths": true
+}

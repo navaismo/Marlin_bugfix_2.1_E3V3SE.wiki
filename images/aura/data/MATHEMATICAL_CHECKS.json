@@ -1,0 +1,249 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "half_samples": 1,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 2,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 3,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 4,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 5,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 6,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 7,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 8,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 9,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 10,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 11,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 12,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 13,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 14,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 15,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 16,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 17,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 18,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 19,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 20,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 21,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 22,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 23,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 24,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 25,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 26,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 27,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 28,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 29,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 30,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 31,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 32,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 33,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 34,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 35,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 36,
+      "sum": 0.9999999999999999,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 37,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 38,
+      "sum": 1.0000000000000002,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 39,
+      "sum": 1.0000000000000002,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    },
+    {
+      "half_samples": 40,
+      "sum": 1.0,
+      "symmetry": true,
+      "constant_and_linear_invariance": true
+    }
+  ],
+  "archived_cpp_triangle_max_error_mm": 9.902375008863373e-08,
+  "tolerance_mm": 2e-06,
+  "precision": "independent float64 integral weights versus archived actual C++ float output; not a Golden equality tolerance",
+  "no_firmware_compilation": true
+}

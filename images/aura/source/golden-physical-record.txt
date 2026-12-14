@@ -1,0 +1,64 @@
+## 12. Previously recorded physical validation
+
+The golden V2.2 candidate has already demonstrated:
+
+- PA Pattern completion.
+- Original BagClip completion with K=0.02.
+- Original BagClip with original accelerations.
+- PETG long-print completion.
+- PLA Fruit Basket completion after approximately 6 h 42 min
+  with K=0.04.
+- TPU Low Poly Cat completion.
+- Reduced TPU Lace completion.
+- M600 filament change functionality.
+- Pause/resume functionality.
+- Multiple cancellations from OctoPrint followed by new prints
+  without restarting the printer.
+
+The long PLA validation ended with:
+
+    FT=1
+    Mode=1
+    K=0.04
+    Smooth=0.04
+    E scheduled=32246511
+    rises=32246511
+    E_pending=0
+    planner=0
+    ft=0
+    bits=0
+    invariant=0
+    no_progress_ms=0
+
+UART remained operational after the print:
+
+- M122 Q completed successfully.
+- CRCerror=0.
+- Elapsed time approximately 9075 us.
+- X connection OK.
+- Y connection OK.
+- Z connection OK.
+
+These are historical physical results for GOLDEN V2.2.
+
+They are not automatically physical validation of the new integration.
+
+Do not claim actual electrical pulse equivalence from software
+counters alone.
+
+Dropped events, duplicate events and deadlines were reported as
+UNMEASURED by the existing instrumentation.
+
+The TPU net encountered extrusion/clogging problems, including
+with PA disabled. Its physical cause has not been established.
+
+Do not classify every TPU material problem as an AURA regression
+or claim that all TPU problems have been solved.
+
+A previously observed intermittent bed thermistor error also occurred.
+
+Do not suppress or weaken thermal protections to work around it.
+
+Keep E3V3SE_IGNORE_BED_MINTEMP disabled.
+
+Treat the bed thermistor problem as a separate unresolved issue.

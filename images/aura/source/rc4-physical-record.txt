@@ -1,0 +1,58 @@
+## 2. Physical validation evidence
+
+Preserve and document the following established results:
+
+- Golden V2.2 successfully completed the original BagClip with Pressure Advance enabled.
+- Long-duration PLA print completed after 6 hours and 42 minutes.
+- More than 32 million scheduled extrusion events were reported at the final diagnostic snapshot, with matching rising-edge counters.
+- Successful PETG, PLA and TPU prints under tested material profiles.
+- PA Pattern calibration completed successfully.
+- M600 with Pressure Advance enabled passed.
+- Pause/Resume passed.
+- Cancel/Restart without power cycling passed.
+- Multiple additional functional prints completed successfully.
+- UART communication with X, Y and Z remained functional.
+- No R89 hardware modification was required for the validated extrusion solution.
+
+Preserve the distinction between successful physical observations, software counters, native tests, simulated results and unverified electrical behavior.
+
+Do not imply that unmeasured physical STEP pulse losses were proven to be zero.
+
+Do not characterize all TPU clogging or material-related failures as solved by AURA.
+
+## 3. Finalize the LCD fix
+
+RC3 physical results:
+
+- B0: one successful simulated completion and one corrupted completion.
+- B1: one successful completion with completion sound suppressed.
+- B3: one successful simulated completion and three successful real prints that previously exhibited LCD corruption.
+
+Promote B3 to the permanent completion sequence:
+
+1. Render Completed.
+2. Finish the deferred completion fields.
+3. Confirm the LCD TX ring is empty.
+4. Confirm hardware UART transmission has completed.
+5. Start the existing completion sound.
+
+Preserve the RC2 screen ownership and rendering fixes.
+
+The solution must remain non-blocking and preserve the original sound pattern.
+
+Remove from production:
+
+- Temporary B0–B4 mode selection.
+- RC3-specific trace buffer.
+- Temporary experiment controller paths that are no longer needed.
+- Temporary diagnostic commands specific to the buzzer experiment.
+- Experimental build flags that no longer have a production purpose.
+
+Retain established, useful LCD diagnostics and protocol behavior.
+
+Do not remove existing functional M9000/M9001 host features.
+
+Preserve safety screen priority, cancellation, acknowledgement, new-job handling, thumbnail retention, status updates and sound-disabled behavior.
+
+Do not claim that electrical interference has been proven. The physically supported finding is that completion corruption was avoided in the tested cases by sequencing completion rendering and UART drainage before activating the buzzer.
+

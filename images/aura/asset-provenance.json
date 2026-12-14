@@ -1,0 +1,436 @@
+[
+  {
+    "public_file": "images/aura/AURA.svg",
+    "class": "original branding",
+    "processing": "byte-identical",
+    "original_sha256": "a1612a354c8cc49605fbe677291b7f1ee6da49aaf222f20225d26d2c06b3b36a"
+  },
+  {
+    "public_file": "images/aura/pa-failure.jpg",
+    "class": "physical photograph / original video frame",
+    "processing": "orientation normalized; fit within 1600 px; metadata removed; no crop, retouch or invented content",
+    "original_sha256": "cab5c81c52a90b330a0c9f053f496be4f9e5bc7422d0a9ab085b205b6741a61f"
+  },
+  {
+    "public_file": "images/aura/pa-completed.jpg",
+    "class": "physical photograph / original video frame",
+    "processing": "orientation normalized; fit within 1600 px; metadata removed; no crop, retouch or invented content",
+    "original_sha256": "e6fe0e09a9046ddbd3e83fd8cff2c10c6a41e329594430a45821112b537e9bf9"
+  },
+  {
+    "public_file": "images/aura/flame.jpg",
+    "class": "physical photograph / original video frame",
+    "processing": "orientation normalized; fit within 1600 px; metadata removed; no crop, retouch or invented content",
+    "original_sha256": "cb0209f19091497d595cc4d6836d8e853f9cd049efc4c3f6d894174cf97773a4"
+  },
+  {
+    "public_file": "images/aura/lcd-early-completion.jpg",
+    "class": "physical photograph / original video frame",
+    "processing": "orientation normalized; fit within 1600 px; metadata removed; no crop, retouch or invented content",
+    "original_sha256": "1e9621975094e64bd372d5028d81bfb157add68b49aafc1bf884266374c430fa"
+  },
+  {
+    "public_file": "images/aura/lcd-corruption.png",
+    "class": "physical photograph / original video frame",
+    "processing": "orientation normalized; fit within 1600 px; metadata removed; no crop, retouch or invented content",
+    "original_sha256": "5645eafdf1d9fe69e35cd11e605d4d44f7f591d6a3162b32c1b8456b8cb7f789"
+  },
+  {
+    "public_file": "images/uart/ms35774-marking.jpg",
+    "class": "existing hardware photo",
+    "processing": "unchanged; reference from new article",
+    "original_sha256": "ca50e024f159a40127960b02bf5004d74c888221b6430d95bdabace6589431e2"
+  },
+  {
+    "public_file": "images/uart/c13-overview.jpg",
+    "class": "existing hardware photo",
+    "processing": "unchanged; reference from new article",
+    "original_sha256": "b4ad91d3ee29557848a19cc136daa05f6bd6f8de99e77e8db76d43ca3248e101"
+  },
+  {
+    "public_file": "images/uart/c13-mcu.jpg",
+    "class": "existing hardware photo",
+    "processing": "unchanged; reference from new article",
+    "original_sha256": "d15b96633ef5ab47da79fbf221c4af97f0d25fd1206d45394514f1dffdfee89c"
+  },
+  {
+    "public_file": "images/uart/extruder-rp4.jpg",
+    "class": "existing hardware photo",
+    "processing": "unchanged; reference from new article",
+    "original_sha256": "abf5b7a3997acd45677b61d94d76f35473101fcf1e6d6415ad5be2d2dba725bc"
+  },
+  {
+    "public_file": "images/uart/r89-reference.jpg",
+    "class": "existing hardware photo",
+    "processing": "unchanged; reference from new article",
+    "original_sha256": "9959abe23408e08351b2da54df921940214acd8d116a20b88bc456bcc258d387"
+  },
+  {
+    "public_file": "images/aura/source/AURA_CFG.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "9a9298492d8e8a483066d693aa52a7ac0c4688e3e296d38207bfdb6feccf9074"
+  },
+  {
+    "public_file": "images/aura/source/AURA_C13.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "38c0345dade9c995c2e267f8baa55a1c3c11931642f396c68e6dc60d51045471"
+  },
+  {
+    "public_file": "images/aura/source/AURA_TRIANGLE.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "c593cb4d9b26e3a6d0f34003ca66f31c787e7e3c0511e7e9fd18cad364fa4923"
+  },
+  {
+    "public_file": "images/aura/source/AURA_LEAD.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "e15697d35e8419da0eeb9f21911cd3d4f6b73aa91be4a3a94184710426d19166"
+  },
+  {
+    "public_file": "images/aura/source/AURA_PULSE.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "dc598c590e2976fb30c4e1cddf4dff642ab68693ff161821fc9c2f4316e66f41"
+  },
+  {
+    "public_file": "images/aura/source/AURA_IO.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "a7d0946f8c43612e12f0aca246f96f4aa0d03ac6766d1eadf209272bcd797686"
+  },
+  {
+    "public_file": "images/aura/source/M9002.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "3b3425f8a5e86dd2de4e9806c06de113efc8614a34ce6b6284652fc52ca41690"
+  },
+  {
+    "public_file": "images/aura/source/M900.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "1c12460d983a87307a7fb8266f9af8abe2e6392e7e61dfb26ecbb388afeb7167"
+  },
+  {
+    "public_file": "images/aura/source/FT_MOTION.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "7a648eb4488289dcd2da2e5dcea4686aed8c2c6066c70b8d5a18e6bf1bf85ba2"
+  },
+  {
+    "public_file": "images/aura/source/STEPPER.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "ab0ed2a3e3b6d43af3c71adf9047d0219554c82c8113924c56c657932bb1ca24"
+  },
+  {
+    "public_file": "images/aura/source/SRC_FT_STEPPING.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "3a05ab9b2f9f5094c769fc2f5ca69ea575b21912fca6354fc64151fca67dfcc4"
+  },
+  {
+    "public_file": "images/aura/source/SRC_FTMOTIONSTATE.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "d2a3da1d855cda832bf1633d9c311551d8eb4bbbfa5eb81c39c3f95fce85624d"
+  },
+  {
+    "public_file": "images/aura/source/SRC_POSITIONDELAY.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "026a98ed536057c0cab9e7401ed3bd04232d089ddbf7c3b09ef5682b33c39bb3"
+  },
+  {
+    "public_file": "images/aura/source/SRC_TRAPEZOIDALVELOCITY.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "23f8651bc044c9955a61980c08e9169f5cf9a498eb773120a76278a23c0cea7a"
+  },
+  {
+    "public_file": "images/aura/source/SRC_SANITYCHECK.txt",
+    "class": "exact reviewed source",
+    "processing": "byte-identical; text extension; original license headers retained",
+    "original_sha256": "82bb1ac3b4bf2c6fa48169cd41a034671899ea663263180132a252f4d2bc7709"
+  },
+  {
+    "public_file": "images/aura/source/GPL-3.0.txt",
+    "class": "license",
+    "processing": "byte-identical",
+    "original_sha256": "98fb65289b5c3f1fe1ef6d9a909c450d649bf90bc18dcbccb9d0712539f1e725"
+  },
+  {
+    "public_file": "images/aura/source/Klipper-COPYING.txt",
+    "class": "license",
+    "processing": "byte-identical",
+    "original_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "public_file": "images/aura/source/golden-physical-record.txt",
+    "class": "historical maintainer record",
+    "processing": "exact section 12 excerpt; not an independent serial session or newly measured result",
+    "original_sha256": "9b06827f38dcabf77b986d258582300ada7a62f3de7aa61b62cd2b2a412d02d6"
+  },
+  {
+    "public_file": "images/aura/source/rc4-physical-record.txt",
+    "class": "historical maintainer record",
+    "processing": "exact sections 2\u20133; physical UI test versus native test distinctions explained in article",
+    "original_sha256": "8e5f8fa2f64927998de64b5365e10efc9d7164c5ba32bd99ed79712a5aeacecc"
+  },
+  {
+    "public_file": "images/aura/source/RC4_CONSUMER_LOG.txt",
+    "class": "archived evidence",
+    "processing": "local paths redacted where present; no technical counters changed",
+    "original_sha256": "250797dab95a45ff923232f072ee4c6b91057f7012ace37e6c3c4b09074e9469"
+  },
+  {
+    "public_file": "images/aura/source/RC1_CLEANUP.txt",
+    "class": "archived evidence",
+    "processing": "local paths redacted where present; no technical counters changed",
+    "original_sha256": "784d1a1cc0d9baae48e918aea0f6932543a3296874830b691a8dc1ce3cfc8763"
+  },
+  {
+    "public_file": "images/aura/source/GOLDEN_ID.txt",
+    "class": "archived evidence",
+    "processing": "local paths redacted where present; no technical counters changed",
+    "original_sha256": "1788f50f3a8849c991512bea42d99120368cbbdc598ff1728c472a10863b7f90"
+  },
+  {
+    "public_file": "images/aura/source/V1_FAILURE.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "800798f4844e9787eb0668198527213bfc346beb01f002931fe703b36e92d564"
+  },
+  {
+    "public_file": "images/aura/source/V2.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "fd61708c07a3b2d1b298aa08f4bfaff584a3d2c96fa77df03f67694b42c53125"
+  },
+  {
+    "public_file": "images/aura/source/V21.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "a403759ce54d2a559094ca9cbcb5da42cb43f4db81b070c4860476b563442eff"
+  },
+  {
+    "public_file": "images/aura/source/V22_ROOT.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "11cf4566b1a126fbf22fdedf7dfcee5a49c84377095ba0829477e11c8a3cc06c"
+  },
+  {
+    "public_file": "images/aura/source/V22_SCHEDULER.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "d2cccb5e64a203bad20f20ca9ddb5c7eac3de056b7c6ac1fe5fecc10c8455e0f"
+  },
+  {
+    "public_file": "images/aura/source/V22_TESTS.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "d1c1724f4a10f12df208fe4826124e29c3591cb049f61decf73d9b23d25241c1"
+  },
+  {
+    "public_file": "images/aura/source/COMMIT_PROVENANCE.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "82b877de6fe02f3ec62a4a96c9edc2dabb45f945dee0226065ad4a3fe95a5040"
+  },
+  {
+    "public_file": "images/aura/source/RC4.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "fb565ae842d03ea332a95c6e8fb26e32c8ea44acb16454fd8306e8d3b8167ec8"
+  },
+  {
+    "public_file": "images/aura/source/RC4_VALIDATION.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "92ee45daa4968fedbf1a517d528c7a0241b088be8698a2ca0dd4373e5f49a119"
+  },
+  {
+    "public_file": "images/aura/source/R89_CONFIG.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "f45a7fb9764e4b61e54102aa391f003b1a064796cd20bbfdfff7bc1c88b3c6be"
+  },
+  {
+    "public_file": "images/aura/source/R89_TIMING.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "c5ff9249e82f84af5e5979ab0bd38900f52936f7346d4bfe906b2c6044b4fc6a"
+  },
+  {
+    "public_file": "images/aura/source/MS_STEPDIR.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "c2d4125fe79840851b130ac80f432359f61ca42568b3c59fd90bb477463ba09c"
+  },
+  {
+    "public_file": "images/aura/source/PHASE1_TESTS.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "4fa12c5969b6fb9b2c9ae3d7d126a4a6ac3ffe64200efdde1409bc68c4b36b27"
+  },
+  {
+    "public_file": "images/aura/source/PHASE1_PHYSICAL.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "acd35a61d603f1c45c2cb69f9d8a810d6bd130c524893c1bc03bcdfc2ac10743"
+  },
+  {
+    "public_file": "images/aura/source/PHASE2_DEFAULTS.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "d7ef65ea3d831553e3a9b599ba4f3482507b44a5128d6ad9a6bc1b9c95a27f85"
+  },
+  {
+    "public_file": "images/aura/source/PHASE3.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "b73c9fe85a7ed33551ea93077f9fbb3ac27ae3267533674ef55f6866031525f1"
+  },
+  {
+    "public_file": "images/aura/source/RECIPES.txt",
+    "class": "archived evidence",
+    "processing": "workstation paths redacted where present; original report scope/date retained",
+    "original_sha256": "416c01b56fa4686b6e2bf1681890d8d29f5cbbd2a5417b185af9badad6078158"
+  },
+  {
+    "public_file": "images/aura/source/EVA_USE_RECORD.txt",
+    "class": "historical primary maintainer use record",
+    "processing": "exact original EVA-02 physical-use paragraph; no unrelated instructions",
+    "original_sha256": "b6b44a2dc4896156f7049875cd9ea4d609868fa9dc9021f201b1d858e0754079"
+  },
+  {
+    "public_file": "images/aura/eva-component-bed.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, EXIF removed; no retouching",
+    "original_sha256": "4a21958bf39e44c635f0aded2d21e8a822b4f589000343c1a1c0b8c04f43d072",
+    "source_id": "PHOTO_20261210_075124",
+    "original_file": "20261210_075124.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-arms-bed.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, EXIF removed; no retouching",
+    "original_sha256": "16699d430fc0a816df00529c63391686d953a118e9002d3797736b1496b59f61",
+    "source_id": "PHOTO_20261210_103532",
+    "original_file": "20261210_103532.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-arm-finished.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, EXIF removed; no retouching",
+    "original_sha256": "bb6b019c9bee131d9b63e97c36a79b58efe2e158d47b18b9553e06cda045b9fd",
+    "source_id": "PHOTO_20261210_104247",
+    "original_file": "20261210_104247.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-body-printing.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, EXIF removed; no retouching",
+    "original_sha256": "4df4b6febb1305f517aa999aff9f69ba5fb9ebf97c6f29b0ccea1861ad6e0453",
+    "source_id": "PHOTO_20261210_125210",
+    "original_file": "20261210_125210.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-supported-component.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, EXIF removed; no retouching",
+    "original_sha256": "dc21faec7159e168c24eda96eb65fc23f7ac17ca36f2dffae019f5758d3b0380",
+    "source_id": "PHOTO_20261210_133342",
+    "original_file": "20261210_133342.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-lcd-historical.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, EXIF removed; no retouching",
+    "original_sha256": "ab54e0823aa03d0099a9e133042281910d0571182beddd0d403ccc209afa6155",
+    "source_id": "PHOTO_20261206_174126",
+    "original_file": "20261206_174126.jpg"
+  },
+  {
+    "public_file": "images/aura/pa-later-pattern.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, EXIF removed; no retouching",
+    "original_sha256": "77a14098ca9794bbe30189802382f8328e28058145dfafe793792da72c0af195",
+    "source_id": "PHOTO_20261204_084541",
+    "original_file": "20261204_084541.jpg"
+  },
+  {
+    "public_file": "images/aura/golden-basket-completed.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "Orientation normalized, <=1800px, metadata stripped; no content retouching",
+    "original_sha256": "f31db40f0982aa5aa8ef7946344afe38fbea3ff2a8c0274b30897b9f127a0279",
+    "source_id": "FRUTERO_1",
+    "original_file": "IMG-20261205-WA0007.jpg"
+  },
+  {
+    "public_file": "images/aura/golden-basket-top.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "Orientation normalized, <=1800px, metadata stripped; no content retouching",
+    "original_sha256": "4eb650db57281e8af7463714abec4cc3e532405deac5afe1fc8a5164af0b5bbc",
+    "source_id": "FRUTERO_2",
+    "original_file": "IMG-20261205-WA0008.jpg"
+  },
+  {
+    "public_file": "images/aura/golden-basket-side.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "Orientation normalized, <=1800px, metadata stripped; no content retouching",
+    "original_sha256": "7f839ad1256ec6256509cd19353ff311c4ff9f9c1f6d89ee2efb1da51232cce0",
+    "source_id": "FRUTERO_3",
+    "original_file": "IMG-20261205-WA0009.jpg"
+  },
+  {
+    "public_file": "images/aura/golden-lcd-completed.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, metadata removed; no retouching",
+    "original_sha256": "c3eeac407ca4aba736996e92e756c213c0afdb8419aa7743019c2bd0ec405e58",
+    "source_id": "FRUTERO_6",
+    "original_file": "20261205_201705.jpg"
+  },
+  {
+    "public_file": "images/aura/golden-body-on-bed.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, metadata removed; no retouching",
+    "original_sha256": "74ff1cade0a24f93bc471c904af30a8f2859bceede28600bf80791e6da6231d3",
+    "source_id": "FRUTERO_7",
+    "original_file": "20261205_201727.jpg"
+  },
+  {
+    "public_file": "images/aura/golden-body-detail.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, metadata removed; no retouching",
+    "original_sha256": "61fa272c6d996ea750ef4152959bcfa88e54add984670751098f24be88d2ea10",
+    "source_id": "FRUTERO_8",
+    "original_file": "20261205_201731.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-body-lcd-progress.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, metadata removed; no retouching",
+    "original_sha256": "21d60c7adff4e4a84f720966417cb04c8d0eb3d7f4f63a6f41e899d2294c86c8",
+    "source_id": "PHOTO_20261211_143836",
+    "original_file": "20261211_143836.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-body-finished.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, metadata removed; no retouching",
+    "original_sha256": "794c196c51052e54c6fb5d44109ec750760c014275dc42346465b88e65d57ee8",
+    "source_id": "PHOTO_20261211_150108",
+    "original_file": "20261211_150108.jpg"
+  },
+  {
+    "public_file": "images/aura/eva-body-midprint.jpg",
+    "class": "ORIGINAL_PHOTOGRAPH",
+    "processing": "EXIF orientation normalized, max1800px, JPEG90, metadata removed; no retouching",
+    "original_sha256": "18d4e66198e7eaad618822e7b3e14b0632a229da6427fda5cc715466dd3b3eaf",
+    "source_id": "PHOTO_20261211_143811",
+    "original_file": "20261211_143811.jpg"
+  }
+]

@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "GCODE_01",
+    "case": "mode0-K0.00",
+    "filename": "mode0-K0.00.gcode",
+    "sha256": "26fa7711e3d1ca975fd6004898a228ce5d8a5a4b5e28f548edbc10cbfc4a160b",
+    "bytes": 4573,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode0-K0.00.gcode"
+  },
+  {
+    "id": "GCODE_02",
+    "case": "mode0-K0.01",
+    "filename": "mode0-K0.01.gcode",
+    "sha256": "b4b3cad662cf344dc0fdc22ab45937196bb6c1ddf89756771ae3541fbd0e3393",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode0-K0.01.gcode"
+  },
+  {
+    "id": "GCODE_03",
+    "case": "mode0-K0.02",
+    "filename": "mode0-K0.02.gcode",
+    "sha256": "f0a0bf62f81becdd38c059a43c03e5427da10d246cc0921c4f8ca58905f0338d",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode0-K0.02.gcode"
+  },
+  {
+    "id": "GCODE_04",
+    "case": "mode0-K0.04",
+    "filename": "mode0-K0.04.gcode",
+    "sha256": "78524a49033b9a8a67a48113c42c1658d060f1d87ba85d15c45963faa269e64b",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode0-K0.04.gcode"
+  },
+  {
+    "id": "GCODE_05",
+    "case": "mode0-K0.07",
+    "filename": "mode0-K0.07.gcode",
+    "sha256": "63c449a6293cb9cba06e6ef33782c01d493f0ec6e508bba5c251964495ac516c",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode0-K0.07.gcode"
+  },
+  {
+    "id": "GCODE_06",
+    "case": "mode0-K0.08",
+    "filename": "mode0-K0.08.gcode",
+    "sha256": "5f90051903aad4e082db9f3ecef3fec0852b4b561724c999438ad251041a78be",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode0-K0.08.gcode"
+  },
+  {
+    "id": "GCODE_07",
+    "case": "mode1-K0.00",
+    "filename": "mode1-K0.00.gcode",
+    "sha256": "911f67c31def5e9c6b581e3fbc783ac0fe42a922af6975c2c04f60a04da63fd3",
+    "bytes": 4573,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode1-K0.00.gcode"
+  },
+  {
+    "id": "GCODE_08",
+    "case": "mode1-K0.01",
+    "filename": "mode1-K0.01.gcode",
+    "sha256": "36742e31dd3135cdc990a59565a2a49dda9cf8a2ecf2e7f0040af7bac429de9e",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode1-K0.01.gcode"
+  },
+  {
+    "id": "GCODE_09",
+    "case": "mode1-K0.02",
+    "filename": "mode1-K0.02.gcode",
+    "sha256": "add0af3ec9abccdb138dcd045d05735d2ade2d8e20b098ba2eea1b46acdd1918",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode1-K0.02.gcode"
+  },
+  {
+    "id": "GCODE_10",
+    "case": "mode1-K0.04",
+    "filename": "mode1-K0.04.gcode",
+    "sha256": "cc28556542b02359a9750651add32fd1ed7af1f2b7a4e7c34bf0ede1ffe6cd90",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode1-K0.04.gcode"
+  },
+  {
+    "id": "GCODE_11",
+    "case": "mode1-K0.07",
+    "filename": "mode1-K0.07.gcode",
+    "sha256": "d5936d7a77ca4dc9445804e613c3ddaa0a772b83f66f3e997d3015fcc099b934",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode1-K0.07.gcode"
+  },
+  {
+    "id": "GCODE_12",
+    "case": "mode1-K0.08",
+    "filename": "mode1-K0.08.gcode",
+    "sha256": "5a367233be6fe6142c37533d043024bb107e22112f3e6df6adf9e4ebb41c08ca",
+    "bytes": 4576,
+    "lines": 183,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [],
+    "settings_count": 6,
+    "M600_lines": [],
+    "publication": "Project-generated native regression fixture, inherited Marlin GPL-3.0; analysis only, not a ready-to-print job",
+    "download": "images/aura/fixtures/mode1-K0.08.gcode"
+  },
+  {
+    "id": "GCODE_13",
+    "case": "original-bagclip",
+    "filename": "V2-bagclipstronger.gcode",
+    "sha256": "67727acab71ae036f49548096e8d05d464e9122ef2833fdd9d5d21cb66f65e10",
+    "bytes": 3522715,
+    "lines": 143585,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2025-12-23 at 15:40:17"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 34"
+      },
+      {
+        "line": 143048,
+        "text": "; total layers count = 34"
+      },
+      {
+        "line": 143049,
+        "text": "; estimated printing time (normal mode) = 38m 21s"
+      },
+      {
+        "line": 143181,
+        "text": "; filament_type = PLA"
+      },
+      {
+        "line": 143221,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 143225,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 143238,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 143273,
+        "text": "; layer_height = 0.3"
+      },
+      {
+        "line": 143305,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 143312,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 143321,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 143368,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 143526,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 143582,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 405,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_14",
+    "case": "bagclip-dynamic",
+    "filename": "bagclipstronger_ori.gcode",
+    "sha256": "524ec7ebe0b777f40c3de2a33c6541dfe9490132eb75748edce37a116cd42f18",
+    "bytes": 3667382,
+    "lines": 143574,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2025-12-23 at 15:40:17"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 34"
+      },
+      {
+        "line": 143040,
+        "text": "; total layers count = 34"
+      },
+      {
+        "line": 143041,
+        "text": "; estimated printing time (normal mode) = 38m 21s"
+      },
+      {
+        "line": 143172,
+        "text": "; filament_type = PLA"
+      },
+      {
+        "line": 143212,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 143216,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 143229,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 143264,
+        "text": "; layer_height = 0.3"
+      },
+      {
+        "line": 143296,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 143303,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 143312,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 143359,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 143517,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 143573,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 405,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_15",
+    "case": "pa-pattern",
+    "filename": "pa_pattern_98_1000_PETG_11m55s.gcode",
+    "sha256": "af4dd469616e5e2f875d99ae26e125a69aa226ccaa00204928e086f427e50d76",
+    "bytes": 177460,
+    "lines": 4733,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-12-03 at 12:21:30"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 4"
+      },
+      {
+        "line": 4194,
+        "text": "; total layers count = 4"
+      },
+      {
+        "line": 4195,
+        "text": "; estimated printing time (normal mode) = 11m 55s"
+      },
+      {
+        "line": 4328,
+        "text": "; filament_type = PETG"
+      },
+      {
+        "line": 4369,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 4373,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 4386,
+        "text": "; initial_layer_print_height = 0.25"
+      },
+      {
+        "line": 4421,
+        "text": "; layer_height = 0.2"
+      },
+      {
+        "line": 4453,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 4460,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 4469,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 4516,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 4674,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 4730,
+        "text": "; first_layer_height = 0.250"
+      }
+    ],
+    "settings_count": 110,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_16",
+    "case": "tpu-lace-K0",
+    "filename": "Flexi_Lace_TPU_1h39m.gcode",
+    "sha256": "ccfa630969889be2faec79a2074d5a8157dac4a30aa2aa3187797a2c5225378c",
+    "bytes": 3667861,
+    "lines": 147372,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-11-29 at 17:51:25"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 90"
+      },
+      {
+        "line": 146834,
+        "text": "; total layers count = 90"
+      },
+      {
+        "line": 146835,
+        "text": "; estimated printing time (normal mode) = 1h 39m 29s"
+      },
+      {
+        "line": 146967,
+        "text": "; filament_type = TPU"
+      },
+      {
+        "line": 147010,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 147014,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 147027,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 147062,
+        "text": "; layer_height = 0.2"
+      },
+      {
+        "line": 147094,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 147101,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 147110,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 147157,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 147315,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 147371,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 631,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_17",
+    "case": "Low_Poly_Cat_TPU_55m10s.gcode",
+    "filename": "Low_Poly_Cat_TPU_55m10s.gcode",
+    "sha256": "53427b247ec1767062a6aa694671386a1b2783db976cd4135f239e1f5a2e3686",
+    "bytes": 1801714,
+    "lines": 79508,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-12-04 at 16:04:08"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 334"
+      },
+      {
+        "line": 78970,
+        "text": "; total layers count = 335"
+      },
+      {
+        "line": 78971,
+        "text": "; estimated printing time (normal mode) = 54m 5s"
+      },
+      {
+        "line": 79104,
+        "text": "; filament_type = TPU"
+      },
+      {
+        "line": 79144,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 79148,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 79161,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 79196,
+        "text": "; layer_height = 0.18"
+      },
+      {
+        "line": 79228,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 79235,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 79244,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 79291,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 79449,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 79505,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 1461,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_18",
+    "case": "Flexi_Lace_TPU_25m27s.gcode",
+    "filename": "Flexi_Lace_TPU_25m27s.gcode",
+    "sha256": "c7025e23c68fd8f17015f65f780b4dca68d5f3a42f1cc63f768b1923a8a31cdd",
+    "bytes": 1781620,
+    "lines": 78833,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-12-04 at 17:03:41"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 67"
+      },
+      {
+        "line": 78295,
+        "text": "; total layers count = 67"
+      },
+      {
+        "line": 78296,
+        "text": "; estimated printing time (normal mode) = 25m 27s"
+      },
+      {
+        "line": 78429,
+        "text": "; filament_type = TPU"
+      },
+      {
+        "line": 78469,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 78473,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 78486,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 78521,
+        "text": "; layer_height = 0.18"
+      },
+      {
+        "line": 78553,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 78560,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 78569,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 78616,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 78774,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 78830,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 471,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_19",
+    "case": "net_TPU_2h32m.gcode",
+    "filename": "net_TPU_2h32m.gcode",
+    "sha256": "2f9d4b85095b733dab1373ace1191d8f057683a244458f65b2acc0fe32522f0c",
+    "bytes": 8499604,
+    "lines": 409292,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-12-05 at 09:13:55"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 9"
+      },
+      {
+        "line": 408754,
+        "text": "; total layers count = 9"
+      },
+      {
+        "line": 408755,
+        "text": "; estimated printing time (normal mode) = 2h 32m 14s"
+      },
+      {
+        "line": 408888,
+        "text": "; filament_type = TPU"
+      },
+      {
+        "line": 408928,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 408932,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 408945,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 408980,
+        "text": "; layer_height = 0.18"
+      },
+      {
+        "line": 409012,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 409019,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 409028,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 409075,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 409233,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 409289,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 1790,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_20",
+    "case": "Fruit_basket_PLA_7h59m.gcode",
+    "filename": "Fruit_basket_PLA_7h59m.gcode",
+    "sha256": "365ba134cac2c2382541f1e06804ceca3185ede62b8f8274a9ca91f600f3ef8e",
+    "bytes": 35443541,
+    "lines": 1449710,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-12-05 at 09:20:31"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 498"
+      },
+      {
+        "line": 1449173,
+        "text": "; total layers count = 498"
+      },
+      {
+        "line": 1449174,
+        "text": "; estimated printing time (normal mode) = 7h 58m 44s"
+      },
+      {
+        "line": 1449306,
+        "text": "; filament_type = PLA"
+      },
+      {
+        "line": 1449346,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 1449350,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 1449363,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 1449398,
+        "text": "; layer_height = 0.28"
+      },
+      {
+        "line": 1449430,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 1449437,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 1449446,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 1449493,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 1449651,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 1449707,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 8088,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_21",
+    "case": "previous-petg",
+    "filename": "fgtr5.gcode",
+    "sha256": "c62976b4b78a6c962050136d7d280dd3ba8fdbf65c51f35e03789cb1c5561b75",
+    "bytes": 464105,
+    "lines": 12804,
+    "scope": "Golden native replay; not automatically the exact physical job",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-10-12 at 17:44:54"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 119"
+      },
+      {
+        "line": 12269,
+        "text": "; total layers count = 118"
+      },
+      {
+        "line": 12270,
+        "text": "; estimated printing time (normal mode) = 7m 40s"
+      },
+      {
+        "line": 12402,
+        "text": "; filament_type = PETG;PETG"
+      },
+      {
+        "line": 12442,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 12446,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 12459,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 12494,
+        "text": "; layer_height = 0.2"
+      },
+      {
+        "line": 12526,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 12533,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 12542,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 12589,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 12747,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 12803,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 265,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_22",
+    "case": "discovered-m600_Cube_PETG_PA_08_6m50s.gcode",
+    "filename": "m600_Cube_PETG_PA_08_6m50s.gcode",
+    "sha256": "7ce2c4089728e25c396401dc562e4d67abe61a3251b9f6a61bb6ee1680552a3e",
+    "bytes": 190627,
+    "lines": 6368,
+    "scope": "Discovered candidate input; exact per-trial linkage not established",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2025-12-26 at 13:51:22"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 55"
+      },
+      {
+        "line": 5834,
+        "text": "; total layers count = 55"
+      },
+      {
+        "line": 5835,
+        "text": "; estimated printing time (normal mode) = 6m 50s"
+      },
+      {
+        "line": 5966,
+        "text": "; filament_type = PETG;PETG"
+      },
+      {
+        "line": 6006,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 6010,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 6023,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 6058,
+        "text": "; layer_height = 0.2"
+      },
+      {
+        "line": 6090,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 6097,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 6106,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 6153,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 6311,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 6367,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 532,
+    "M600_lines": [
+      857,
+      1274,
+      1815
+    ],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_23",
+    "case": "discovered-pressure_advance_test_PETG_10m0s.gcode",
+    "filename": "pressure_advance_test_PETG_10m0s.gcode",
+    "sha256": "f537135528aa894ef06cbb894bf9b4d11ad36b3725cfbfdab7c404e71e51b1a0",
+    "bytes": 124524,
+    "lines": 3654,
+    "scope": "Discovered candidate input; exact per-trial linkage not established",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.1 on 2026-12-07 at 17:42:40"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 0"
+      },
+      {
+        "line": 3117,
+        "text": "; total layers count = 1"
+      },
+      {
+        "line": 3118,
+        "text": "; estimated printing time (normal mode) = 10m 0s"
+      },
+      {
+        "line": 3250,
+        "text": "; filament_type = PETG"
+      },
+      {
+        "line": 3290,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 3294,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 3307,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 3342,
+        "text": "; layer_height = 0.2"
+      },
+      {
+        "line": 3374,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 3381,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 3390,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 3437,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 3595,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 3651,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 61,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_24",
+    "case": "discovered-PA_test_PETG_9m11s.gcode",
+    "filename": "PA_test_PETG_9m11s.gcode",
+    "sha256": "b7016592f5c6d56917f599e1e4e70be4e2f240a45305af89bf776f8552975581",
+    "bytes": 82911,
+    "lines": 3483,
+    "scope": "Discovered candidate input; exact per-trial linkage not established",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.0 on 2025-07-01 at 08:40:48"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 0"
+      },
+      {
+        "line": 2976,
+        "text": "; total layers count = 1"
+      },
+      {
+        "line": 2977,
+        "text": "; estimated printing time (normal mode) = 9m 11s"
+      },
+      {
+        "line": 3103,
+        "text": "; filament_type = PETG"
+      },
+      {
+        "line": 3141,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 3145,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 3155,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 3189,
+        "text": "; layer_height = 0.12"
+      },
+      {
+        "line": 3220,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 3226,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 3234,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 3282,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 3428,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 3480,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 58,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  },
+  {
+    "id": "GCODE_25",
+    "case": "discovered-Sunlu_Linear_Advance_PLA_8m56s.gcode",
+    "filename": "Sunlu_Linear_Advance_PLA_8m56s.gcode",
+    "sha256": "329f29c42075fd94c114a3427a48d8583777a4e05f57398dfc925b25bd47f044",
+    "bytes": 82253,
+    "lines": 3478,
+    "scope": "Discovered candidate input; exact per-trial linkage not established",
+    "metadata": [
+      {
+        "line": 2,
+        "text": "; generated by OrcaSlicer 2.3.0 on 2025-05-07 at 15:20:23"
+      },
+      {
+        "line": 3,
+        "text": "; total layer number: 0"
+      },
+      {
+        "line": 2971,
+        "text": "; total layers count = 1"
+      },
+      {
+        "line": 2972,
+        "text": "; estimated printing time (normal mode) = 8m 56s"
+      },
+      {
+        "line": 3098,
+        "text": "; filament_type = PLA"
+      },
+      {
+        "line": 3136,
+        "text": "; independent_support_layer_height = 1"
+      },
+      {
+        "line": 3140,
+        "text": "; infill_combination_max_layer_height = 100%"
+      },
+      {
+        "line": 3150,
+        "text": "; initial_layer_print_height = 0.2"
+      },
+      {
+        "line": 3184,
+        "text": "; layer_height = 0.18"
+      },
+      {
+        "line": 3215,
+        "text": "; max_layer_height = 0.32"
+      },
+      {
+        "line": 3221,
+        "text": "; min_layer_height = 0.08"
+      },
+      {
+        "line": 3229,
+        "text": "; nozzle_diameter = 0.4"
+      },
+      {
+        "line": 3277,
+        "text": "; printer_model = Creality Ender-3 V3 SE"
+      },
+      {
+        "line": 3423,
+        "text": "; tree_support_adaptive_layer_height = 1"
+      },
+      {
+        "line": 3475,
+        "text": "; first_layer_height = 0.200"
+      }
+    ],
+    "settings_count": 58,
+    "M600_lines": [],
+    "publication": "metadata only; model/G-code redistribution rights not established"
+  }
+]

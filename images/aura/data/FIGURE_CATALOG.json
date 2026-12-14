@@ -1,0 +1,92 @@
+[
+  {
+    "id": "trajectory",
+    "classification": "Archived algorithm-generated data; synthetic motion; not electrical or filament measurement.",
+    "data": "trajectory.csv",
+    "assets": [
+      "trajectory.svg",
+      "trajectory.png"
+    ]
+  },
+  {
+    "id": "triangle",
+    "classification": "Calculated from the source kernel; not pressure measurement.",
+    "data": "weights(h) in figures.py",
+    "assets": [
+      "triangle.svg",
+      "triangle.png"
+    ]
+  },
+  {
+    "id": "parameter-sweep",
+    "classification": "Conceptual algorithm model (float64): synthetic trajectory; not a full Marlin replay.",
+    "data": "synthetic-sweep.csv",
+    "assets": [
+      "parameter-sweep.svg",
+      "parameter-sweep.png"
+    ]
+  },
+  {
+    "id": "alignment-quantization",
+    "classification": "Calculated illustration; rounding model is not the complete Q48.16 event producer.",
+    "data": "synthetic-sweep.csv; figures.py",
+    "assets": [
+      "alignment-quantization.svg",
+      "alignment-quantization.png"
+    ]
+  },
+  {
+    "id": "step-events",
+    "classification": "Archived source-class simulation, zero GPIO cost; not an oscilloscope trace.",
+    "data": "executor.csv; requests.csv; model.json",
+    "assets": [
+      "step-events.svg",
+      "step-events.png"
+    ]
+  },
+  {
+    "id": "scheduler-budget",
+    "classification": "Source-derived minimal reproducer arithmetic; not observed physical ARR history.",
+    "data": "V22_ROOT; source Stepper::isr()",
+    "assets": [
+      "scheduler-budget.svg",
+      "scheduler-budget.png"
+    ]
+  },
+  {
+    "id": "memory",
+    "classification": "Archived ARM build accounting, not newly compiled. Recipes are not additive feature sums.",
+    "data": "memory.csv; final Phase 3 recipe and dataset",
+    "assets": [
+      "memory.svg",
+      "memory.png"
+    ]
+  },
+  {
+    "id": "equations",
+    "classification": "Static formula reference for renderers without math; source-derived, not measured.",
+    "data": "TriangularAdvance.h; FTMotionCompensate.inc",
+    "assets": [
+      "equations.svg",
+      "equations.png"
+    ]
+  },
+  {
+    "id": "golden-physical-summary",
+    "classification": "Historical reported duration and final software snapshot; no time series/electrical trace",
+    "data": "GOLDEN_PHYSICAL_SUMMARY.json",
+    "assets": [
+      "golden-physical-summary.svg",
+      "golden-physical-summary.png"
+    ]
+  },
+  {
+    "id": "eva-campaign-scope",
+    "classification": "Separate reported workload and successful-use lower-bound scopes; not a success-rate calculation",
+    "data": "GOLDEN_PHYSICAL_SUMMARY.json",
+    "assets": [
+      "eva-campaign-scope.svg",
+      "eva-campaign-scope.png"
+    ]
+  }
+]

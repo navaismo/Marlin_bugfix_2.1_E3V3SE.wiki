@@ -1,0 +1,1 @@
+Project-generated Golden native-replay fixtures. Inherited Marlin GPL-3.0; see ../source/MARLIN_LICENSE.txt. These are simulation inputs, not safe standalone printing procedures. Third-party model toolpaths remain private in the evidence archive; only metadata and hashes are proposed for publication.

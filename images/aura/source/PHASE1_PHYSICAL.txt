@@ -1,0 +1,63 @@
+{
+  "record_type": "Maintainer-confirmed physical observations in the Phase 1 request; no new physical run performed by this task.",
+  "Pure_EVA_RC4_lineage": {
+    "passed": [
+      "manual extrusion",
+      "homing",
+      "PA Pattern",
+      "PA Lines",
+      "nonzero K print",
+      "sound completion",
+      "Completed rendering",
+      "completion from Tune",
+      "cancellation",
+      "pause and resume",
+      "M600 with PA"
+    ],
+    "exact_latest_binary": "Not specified in the current confirmation; do not attribute all observations to the new optimized Pure/EVA BINs. Preserve lineage-level attribution.",
+    "precise_RC1_record": "validated-RC1-original-record.json"
+  },
+  "Golden_V2_2": {
+    "source_revision": "36adf519c0f775a20d8ef31c9136c8f3d4ca9e31",
+    "confirmed_history": [
+      "BagClip",
+      "6-hour 42-minute print"
+    ],
+    "qualification": "Historical acceptance provided by the maintainer. No exact per-run BIN/log is newly supplied; do not invent it or reinterpret old pre-acceptance reports. Golden original files and manifest remain preserved.",
+    "archive": "<local-archive>"
+  },
+  "SD": {
+    "filename": "C13_AURA_SD_M117_HEADER_10S.bin",
+    "sha256": "03c8451fec8846530ec316d63391fae72a0998bf8994e4346a4094853ee27a7c",
+    "source_commit": "86e5f35467d358113de2449fd3fe6e116520e6ae",
+    "source_qualification": "Source commit plus preserved SD LCD integration overlay, not the bare commit alone. Matched source/configuration is archived with SD_M117_REGRESSION and the new build.",
+    "exact_configuration": "<local-archive>",
+    "runtime_K": 0.082,
+    "runtime_triangular_smoothing_ms": 40,
+    "passed": [
+      "standalone SD print",
+      "AURA",
+      "FT Motion",
+      "Pressure Advance",
+      "Orca thumbnail",
+      "metadata",
+      "One Click Print",
+      "menu navigation",
+      "pause/resume",
+      "M117 non-modal header",
+      "dynamic speed",
+      "dynamic flow",
+      "PA Pattern",
+      "M600 with PA"
+    ],
+    "not_physically_tested": [
+      "completion sound (not compiled)",
+      "Cura thumbnails",
+      "dedicated long-duration SD run",
+      "dedicated cancellation then SD restart"
+    ],
+    "new_SD_sound_build": "Compiles within budget; native B3 and protected object checks pass; physical sound behavior unvalidated."
+  },
+  "phase_frozen": true,
+  "further_physical_testing_required_before_source_review": false
+}

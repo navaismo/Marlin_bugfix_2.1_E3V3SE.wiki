@@ -1,0 +1,25 @@
+Original serial excerpt; source serial2.log; SHA256 17f2b3d8f3ee0ed48586035f01fa0d399a7ea4fb119cc953b77ff8a852153bae
+Original line numbers retained. Separate sessions are not Golden telemetry.
+
+12: 2026-12-03 16:29:16,272 - >>> N1 M115*39
+13: 2026-12-03 16:29:16,339 - <<< FIRMWARE_NAME:Marlin v2.1.x ZelyonD_TMC EXPERIMENTAL_E_V2 C13_STANDALONE (Dec  3 2026 00:00:00) SOURCE_CODE_URL:https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE PROTOCOL_VERSION:1.0 MACHINE_TYPE:Ender-3 V3 SE KINEMATICS:Cartesian EXTRUDER_COUNT:1 UUID:cede2a2f-41a2-4748-9b12-c55c62f367ff
+14: 2026-12-03 16:29:16,350 - <<< Cap:SERIAL_XON_XOFF:0
+15: 2026-12-03 16:29:16,366 - <<< Cap:BINARY_FILE_TRANSFER:0
+16: 2026-12-03 16:29:16,380 - <<< Cap:EEPROM:1
+17: 2026-12-03 16:29:16,404 - <<< Cap:VOLUMETRIC:1
+18: 2026-12-03 16:29:16,413 - <<< Cap:AUTOREPORT_POS:0
+19: 2026-12-03 16:29:16,431 - <<< Cap:AUTOREPORT_TEMP:1
+20: 2026-12-03 16:29:16,441 - <<< Cap:PROGRESS:0
+21: 2026-12-03 16:29:16,463 - <<< Cap:PRINT_JOB:1
+8283: 2026-12-03 16:42:43,527 - <<< E pending=0 dropped/duplicate/deadlines=UNMEASURED
+8284: 2026-12-03 16:42:43,530 - <<< R89 software only; FT=1 Mode=1 K=0.00 Smooth=0.04
+8285: 2026-12-03 16:42:43,533 - <<< E nominal=736.36 compensated=736.36 quantized_steps=319263.00
+8286: 2026-12-03 16:42:43,536 - <<< E scheduled=1118829 rises=1118829 net=319263 deferred=2545 reversals=1279
+8287: 2026-12-03 16:42:43,544 - <<< E max_v=40.04 max_a=39978.03 ft_hwm=127 planner_hwm=15 invariant=0
+8288: 2026-12-03 16:42:43,548 - <<< E DWT cycles min_step=1738 min_dir_setup=3766 min_dir_hold=71455
+8289: 2026-12-03 16:42:43,549 - <<< ok
+8290: 2026-12-03 16:42:44,200 - <<<  T:208.36 /0.00 B:54.38 /0.00 @:0 B@:0
+8291: 2026-12-03 16:42:46,201 - <<<  T:204.88 /0.00 B:54.27 /0.00 @:0 B@:0
+8292: 2026-12-03 16:42:48,201 - <<<  T:201.94 /0.00 B:54.20 /0.00 @:0 B@:0
+8293: 2026-12-03 16:42:50,200 - <<<  T:198.94 /0.00 B:54.10 /0.00 @:0 B@:0
+8294: 2026-12-03 16:42:52,200 - <<<  T:196.38 /0.00 B:54.01 /0.00 @:0 B@:0
