@@ -1,5 +1,3 @@
-# MS35774 — Closing the UART Investigation
-
 > We recovered communication. The next question was what the driver actually did with it.
 
 This addendum closes Project R89 and the MS35774 UART investigation.
