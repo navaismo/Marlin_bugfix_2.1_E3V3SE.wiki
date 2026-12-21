@@ -62,6 +62,7 @@ This wiki documents a custom Marlin 2.1.x setup for the **Creality Ender-3 V3 SE
 
 - <img src="img/icons/icon-stepper.png" width="16" alt=""> [Stepper motors and drivers](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Stepper-motors-and-drivers)  
 - <img> [The UART Problem](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/The-UART-problem)
+- [MS35774 — Closing the UART Investigation](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/MS35774-Closing-the-UART-Investigation)
 - [AURA: Rethinking Extrusion on the Ender-3 V3 SE](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/AURA-Rethinking-Extrusion-on-the-Ender-3-V3-SE)
     </td>
   </tr>
