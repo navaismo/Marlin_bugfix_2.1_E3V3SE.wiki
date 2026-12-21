@@ -1,0 +1,255 @@
+# Read-only MS35774 UART research using existing driver instances
+# Copyright (C) 2026
+# This file may be distributed under the terms of the GNU GPLv3 license.
+import datetime
+import json
+import logging
+import math
+import os
+
+AXES = ('stepper_x', 'stepper_y', 'stepper_z')
+# Preserve the Phase 2A allowlist, including candidate write-only addresses.
+# Membership is not a claim about register semantics or read side effects.
+PHASE2A_REGISTERS = frozenset((
+    0x00, 0x02, 0x03, 0x06, 0x08, 0x0f, 0x10, 0x11,
+    0x13, 0x14, 0x40, 0x41, 0x42, 0x6c, 0x70, 0x7f))
+
+
+def register_uart(printer, driver, stepper_name):
+    if (driver.name not in AXES or stepper_name not in (
+            driver.name, 'manual_stepper '+driver.name)):
+        return
+    scanner = printer.lookup_object('msuart_scan', None)
+    if scanner is None:
+        scanner = MSUARTScanner(printer)
+        printer.add_object('msuart_scan', scanner)
+    if driver.name in scanner.drivers:
+        raise printer.config_error('Duplicate MSUART_SCAN axis: '+driver.name)
+    scanner.drivers[driver.name] = (driver, stepper_name)
+
+
+class MSUARTScanner:
+    def __init__(self, printer):
+        self.printer = printer
+        self.reactor = printer.get_reactor()
+        self.drivers = {}
+        self.busy = False
+        self.disconnected = False
+        for event in ('klippy:disconnect', 'klippy:shutdown'):
+            printer.register_event_handler(event, self._disconnect)
+        printer.lookup_object('gcode').register_command(
+            'MSUART_SCAN', self.cmd_MSUART_SCAN,
+            desc='Read-only MS35774 register scan with JSONL evidence')
+
+    def _disconnect(self):
+        self.disconnected = True
+
+    def _check_safe(self):
+        if (self.disconnected or self.printer.is_shutdown()
+                or self.printer.get_state_message()[1] != 'ready'):
+            raise self.printer.command_error('MSUART_SCAN requires ready MCU')
+        if self.printer.get_start_args().get('debugoutput') is not None:
+            raise self.printer.command_error('MSUART_SCAN requires live MCU')
+        now = self.reactor.monotonic()
+        stats = self.printer.lookup_object('print_stats', None)
+        pause = self.printer.lookup_object('pause_resume', None)
+        sd = self.printer.lookup_object('virtual_sdcard', None)
+        if ((stats and stats.get_status(now)['state'] in ('printing', 'paused'))
+                or (pause and pause.is_paused)
+                or (sd and (sd.is_active() or sd.preflight_pending))):
+            raise self.printer.command_error(
+                'MSUART_SCAN excludes printing, pause and print preparation')
+        enables = self.printer.lookup_object('stepper_enable')
+        # The C13 bench shares the XYZ enable line. Check all research axes,
+        # including axes outside the requested selection; never disable them.
+        for driver, stepper_name in self.drivers.values():
+            if enables.lookup_enable(stepper_name).is_motor_enabled():
+                raise self.printer.command_error(
+                    'MSUART_SCAN requires XYZ motors disabled: '+stepper_name)
+            if driver.get_mcu().is_fileoutput():
+                raise self.printer.command_error(
+                    'MSUART_SCAN requires live MCU')
+
+    def _address(self, gcmd, key, default):
+        text = gcmd.get(key, default)
+        try:
+            value = int(text, 16 if text.lower().startswith('0x') else 10)
+        except ValueError:
+            raise gcmd.error('%s must be decimal or 0x-prefixed hex' % (key,))
+        if not 0 <= value <= 0x7f:
+            raise gcmd.error('%s must be between 0x00 and 0x7F' % (key,))
+        return value
+
+    def _selection(self, gcmd):
+        selection = gcmd.get('STEPPER').lower()
+        names = [n for n in AXES if n in self.drivers]
+        if selection != 'all':
+            if selection not in names:
+                raise gcmd.error('STEPPER must be an existing X, Y or Z axis')
+            names = [selection]
+        return names
+
+    def _emit(self, output, record):
+        line = json.dumps(record, sort_keys=True, allow_nan=False)
+        output.write(line + '\n')
+        output.flush()
+        logging.info('MSUART_SCAN %s', line)
+
+    def _record_read(self, output, row, summary):
+        self._emit(output, row)
+        value = row['value_decimal']
+        if row['role'] == 'register':
+            summary['queried'] += 1
+            if value is None:
+                summary['invalid'] += 1
+            else:
+                summary['valid'] += 1
+                summary['zero' if value == 0 else 'nonzero'] += 1
+        else:
+            counter = summary['ifcnt'][row['stepper']]
+            key = 'before' if row['role'] == 'ifcnt_before' else 'after'
+            counter[key] = value
+            if counter['before'] is not None and counter['after'] is not None:
+                delta = (counter['after'] - counter['before']) & 0xff
+                counter.update(delta_mod256=delta,
+                               status='UNCHANGED' if delta == 0 else 'CHANGED')
+
+    def _read(self, output, name, reg, role, delay, summary):
+        driver, unused = self.drivers[name]
+        row = {'type': 'read', 'role': role, 'stepper': name,
+               'pin': driver.mcu_uart.rx_pin, 'uart_address': driver.addr,
+               'register': reg, 'register_hex': '0x%02X' % reg,
+               'value_hex': None, 'value_decimal': None, 'crc_ok': None,
+               'framing_ok': None, 'tx': None, 'rx': None, 'error': None}
+        # The command dispatcher already owns the G-code mutex. Acquire only
+        # the existing MCU UART mutex, and recheck after any wait for it.
+        with driver.mutex:
+            self._check_safe()
+            started = self.reactor.monotonic()
+            try:
+                result = driver._read_register_once(reg)
+            except Exception as exc:
+                row.update(status='TRANSPORT_ERROR', error=str(exc))
+                row['duration_seconds'] = self.reactor.monotonic() - started
+                self._record_read(output, row, summary)
+                raise
+            row['duration_seconds'] = self.reactor.monotonic() - started
+        value = result['data']
+        row.update(tx=result.get('tx'), rx=result.get('rx'),
+                   receive_time=result.get('#receive_time'))
+        rx = row['rx'] or {}
+        row['crc_ok'] = rx.get('crc_ok')
+        row['framing_ok'] = rx.get('framing_ok')
+        if value is not None:
+            row.update(value_decimal=value, value_hex='0x%08X' % value,
+                       crc_ok=True, framing_ok=True,
+                       status='OK_NONZERO' if value else 'OK_ZERO')
+        else:
+            row['status'] = 'NO_VALID_RESPONSE'
+            frame = rx.get('frame', [])
+            if frame and rx.get('framing_ok') is False:
+                row['status'] = 'FRAMING_ERROR'
+            elif (len(frame) == 8 and frame[:3] == [5, 255, reg]
+                    and rx.get('framing_ok') is True
+                    and rx.get('crc_ok') is False):
+                row['status'] = 'CRC_ERROR'
+        self._record_read(output, row, summary)
+        # Yield after every transaction, including the IFCNT observations.
+        self.reactor.pause(self.reactor.monotonic() + delay)
+        self._check_safe()
+        return row
+
+    def cmd_MSUART_SCAN(self, gcmd):
+        if self.busy:
+            raise gcmd.error('MSUART_SCAN is already running')
+        names = self._selection(gcmd)
+        start = self._address(gcmd, 'START', '0x00')
+        end = self._address(gcmd, 'END', '0x7f')
+        if end < start:
+            raise gcmd.error('END must be greater than or equal to START')
+        experimental = gcmd.get_int('EXPERIMENTAL', 0, minval=0, maxval=1)
+        if not experimental and any(r not in PHASE2A_REGISTERS
+                                    for r in range(start, end + 1)):
+            raise gcmd.error('Unvalidated addresses require EXPERIMENTAL=1')
+        delay = gcmd.get_float('DELAY', .05, minval=.001, maxval=1.)
+        if math.isnan(delay) or math.isinf(delay):
+            raise gcmd.error('DELAY must be finite')
+        self._check_safe()
+        logfile = self.printer.get_start_args().get('log_file')
+        if not logfile:
+            raise gcmd.error('MSUART_SCAN requires a Klippy log file (-l)')
+        timestamp = datetime.datetime.utcnow().strftime('%Y%m%dT%H%M%S.%fZ')
+        path = os.path.join(os.path.dirname(os.path.abspath(logfile)),
+                            'C13_MS35774_SCAN_%s.jsonl' % timestamp)
+        fd = None
+        try:
+            fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+            output = os.fdopen(fd, 'w')
+        except (IOError, OSError) as exc:
+            if fd is not None:
+                os.close(fd)
+            raise gcmd.error('Cannot create MSUART_SCAN evidence: %s' % exc)
+        started = self.reactor.monotonic()
+        summary = {'type': 'summary', 'requested': (end - start + 1)*len(names),
+                   'queried': 0, 'valid': 0, 'zero': 0, 'nonzero': 0,
+                   'invalid': 0, 'completion': 'ABORTED', 'error': None,
+                   'ifcnt': {n: {'before': None, 'after': None,
+                                'delta_mod256': None, 'status': 'UNAVAILABLE'}
+                             for n in names}}
+        # Count emitted scan rows even if transport or the following health
+        # check interrupts a read. IFCNT rows are separate observations.
+        self.busy = True
+        error = None
+        try:
+            self._emit(output, {'type': 'session', 'schema_version': 1,
+                'timestamp_utc': timestamp, 'board': 'CR4NS200320C13',
+                'chip': 'MS35774', 'identity_source': 'operator_supplied',
+                'klipper_version': self.printer.get_start_args().get(
+                    'software_version'), 'steppers': names,
+                'start': start, 'end': end, 'experimental': bool(experimental),
+                'delay_seconds': delay, 'attempts_per_register': 1,
+                'drivers': {n: {'pin': self.drivers[n][0].mcu_uart.rx_pin,
+                    'uart_address': self.drivers[n][0].addr,
+                    'stepper_enable_name': self.drivers[n][1]} for n in names}})
+            for name in names:
+                self._read(output, name, 2, 'ifcnt_before', delay, summary)
+                for reg in range(start, end + 1):
+                    self._read(output, name, reg, 'register', delay, summary)
+                self._read(output, name, 2, 'ifcnt_after', delay, summary)
+            summary['completion'] = 'COMPLETED'
+        except Exception as exc:
+            error = str(exc)
+            summary['error'] = error
+        finally:
+            summary['duration_seconds'] = self.reactor.monotonic() - started
+            summary['no_concurrent_writes_observed'] = all(
+                c['status'] == 'UNCHANGED' for c in summary['ifcnt'].values())
+            summary['write_check'] = (
+                'NO_CHANGE_OBSERVED' if summary['no_concurrent_writes_observed']
+                else 'NOT_VALIDATED')
+            summary['counter_wraparound_possible'] = True
+            try:
+                self._emit(output, summary)
+            except (IOError, OSError) as exc:
+                error = 'Evidence write failed: %s' % exc
+                logging.error('MSUART_SCAN %s path=%s', error, path)
+            finally:
+                self.busy = False
+                try:
+                    output.close()
+                except (IOError, OSError) as exc:
+                    error = 'Evidence close failed: %s' % exc
+        if error is not None:
+            summary.update(completion='ABORTED', error=error)
+        counters = ', '.join('%s:%s delta=%s' % (
+            n, summary['ifcnt'][n]['status'],
+            summary['ifcnt'][n]['delta_mod256'])
+            for n in names)
+        gcmd.respond_info('MSUART_SCAN %s: %d/%d registers, %d valid '
+            '(%d zero, %d nonzero), %d invalid; IFCNT %s; %s; JSONL=%s' % (
+            summary['completion'], summary['queried'], summary['requested'],
+            summary['valid'], summary['zero'], summary['nonzero'],
+            summary['invalid'], counters, summary['write_check'], path))
+        if error is not None:
+            raise gcmd.error('MSUART_SCAN interrupted: %s; JSONL=%s'
+                             % (error, path))

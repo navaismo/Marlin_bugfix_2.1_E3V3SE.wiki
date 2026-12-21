@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img">
+<title>4. SpreadCycle request: counted, but bit 2 stays clear</title><desc>Measured UART request and readback; TMC2208 bit interpretation. No intervening TX-W in the captured window.</desc>
+<rect width="1100" height="430" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#222222">
+<text x="30" y="35" font-size="23" fill="#222222" font-weight="bold" text-anchor="start">4. SpreadCycle request: counted, but bit 2 stays clear</text>
+<text x="30" y="412" font-size="12" fill="#555555" font-weight="normal" text-anchor="start">Measured UART request and readback; TMC2208 bit interpretation. No intervening TX-W in the captured window.</text>
+<text x="35" y="84" font-size="16" fill="#555555" font-weight="normal" text-anchor="start">Low byte</text>
+<text x="375" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">7</text>
+<text x="440" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">6</text>
+<text x="505" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">5</text>
+<text x="570" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">4</text>
+<text x="635" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">3</text>
+<text x="700" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">2</text>
+<text x="765" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<text x="830" y="84" font-size="19" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<text x="35" y="140" font-size="19" fill="#0072B2" font-weight="bold" text-anchor="start">Original  0x000001C0</text>
+<rect x="348" y="110" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="375" y="140" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<rect x="413" y="110" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="440" y="140" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<rect x="478" y="110" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="505" y="140" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="543" y="110" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="570" y="140" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="608" y="110" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="635" y="140" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="673" y="110" width="54" height="44" fill="#fff0e5" stroke="#D55E00"/>
+<text x="700" y="140" font-size="23" fill="#D55E00" font-weight="normal" text-anchor="middle">0</text>
+<rect x="738" y="110" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="765" y="140" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="803" y="110" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="830" y="140" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<text x="35" y="203" font-size="19" fill="#D55E00" font-weight="bold" text-anchor="start">Requested 0x000001C4</text>
+<rect x="348" y="173" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="375" y="203" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<rect x="413" y="173" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="440" y="203" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<rect x="478" y="173" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="505" y="203" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="543" y="173" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="570" y="203" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="608" y="173" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="635" y="203" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="673" y="173" width="54" height="44" fill="#fff0e5" stroke="#D55E00"/>
+<text x="700" y="203" font-size="23" fill="#D55E00" font-weight="normal" text-anchor="middle">1</text>
+<rect x="738" y="173" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="765" y="203" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="803" y="173" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="830" y="203" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<text x="35" y="266" font-size="19" fill="#0072B2" font-weight="bold" text-anchor="start">Observed  0x000001C0</text>
+<rect x="348" y="236" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="375" y="266" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<rect x="413" y="236" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="440" y="266" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<rect x="478" y="236" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="505" y="266" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="543" y="236" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="570" y="266" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="608" y="236" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="635" y="266" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="673" y="236" width="54" height="44" fill="#fff0e5" stroke="#D55E00"/>
+<text x="700" y="266" font-size="23" fill="#D55E00" font-weight="normal" text-anchor="middle">0</text>
+<rect x="738" y="236" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="765" y="266" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<rect x="803" y="236" width="54" height="44" fill="#f0f3f5" stroke="#d5d9dd"/>
+<text x="830" y="266" font-size="23" fill="#222222" font-weight="normal" text-anchor="middle">0</text>
+<text x="35" y="335" font-size="20" fill="#222222" font-weight="normal" text-anchor="start">IFCNT: 83 → 84     DRV_STATUS: 0xC0120080 → 0xC0120080</text>
+<text x="35" y="373" font-size="16" fill="#555555" font-weight="normal" text-anchor="start">Valid request CRC: EF. The reported stealth bit is not a coil-current waveform measurement.</text>
+</g></svg>

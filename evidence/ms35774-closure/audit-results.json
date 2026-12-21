@@ -1,0 +1,224 @@
+{
+  "scans": [
+    {
+      "file": "C13_MS35774_SCAN_20261219T004453.365974Z.jsonl",
+      "queried": 1,
+      "valid": 1,
+      "invalid": 0,
+      "zero": 0,
+      "nonzero": 1,
+      "axes": [
+        "stepper_x"
+      ],
+      "ifcnt": {
+        "stepper_x": {
+          "after": 30,
+          "before": 30,
+          "delta_mod256": 0,
+          "status": "UNCHANGED"
+        }
+      }
+    },
+    {
+      "file": "C13_MS35774_SCAN_20261219T004628.133637Z.jsonl",
+      "queried": 16,
+      "valid": 16,
+      "invalid": 0,
+      "zero": 10,
+      "nonzero": 6,
+      "axes": [
+        "stepper_x"
+      ],
+      "ifcnt": {
+        "stepper_x": {
+          "after": 30,
+          "before": 30,
+          "delta_mod256": 0,
+          "status": "UNCHANGED"
+        }
+      }
+    },
+    {
+      "file": "C13_MS35774_SCAN_20261219T004832.652985Z.jsonl",
+      "queried": 128,
+      "valid": 128,
+      "invalid": 0,
+      "zero": 114,
+      "nonzero": 14,
+      "axes": [
+        "stepper_x"
+      ],
+      "ifcnt": {
+        "stepper_x": {
+          "after": 30,
+          "before": 30,
+          "delta_mod256": 0,
+          "status": "UNCHANGED"
+        }
+      }
+    },
+    {
+      "file": "C13_MS35774_SCAN_20261219T005057.781372Z.jsonl",
+      "queried": 384,
+      "valid": 384,
+      "invalid": 0,
+      "zero": 342,
+      "nonzero": 42,
+      "axes": [
+        "stepper_x",
+        "stepper_y",
+        "stepper_z"
+      ],
+      "ifcnt": {
+        "stepper_x": {
+          "after": 30,
+          "before": 30,
+          "delta_mod256": 0,
+          "status": "UNCHANGED"
+        },
+        "stepper_y": {
+          "after": 30,
+          "before": 30,
+          "delta_mod256": 0,
+          "status": "UNCHANGED"
+        },
+        "stepper_z": {
+          "after": 30,
+          "before": 30,
+          "delta_mod256": 0,
+          "status": "UNCHANGED"
+        }
+      }
+    }
+  ],
+  "scan_frames_validated": 1082,
+  "captures": {
+    "C13_MS35774_PHASE3A_001.public.log": {
+      "frames": 182,
+      "directions": {
+        "TX-W": 22,
+        "TX-R": 80,
+        "RX-R": 80
+      }
+    },
+    "C13_MS35774_PHASE3B_INTPOL_001.public.log": {
+      "frames": 312,
+      "directions": {
+        "TX-W": 16,
+        "TX-R": 148,
+        "RX-R": 148
+      }
+    },
+    "C13_MS35774_PHASE3B_MRES_001.public.log": {
+      "frames": 498,
+      "directions": {
+        "TX-W": 18,
+        "TX-R": 240,
+        "RX-R": 240
+      }
+    },
+    "C13_MS35774_PHASE3C_DEDGE_001.public.log": {
+      "frames": 283,
+      "directions": {
+        "TX-W": 9,
+        "TX-R": 137,
+        "RX-R": 137
+      }
+    },
+    "C13_MS35774_PHASE4A_SPREADCYCLE_001.public.log": {
+      "frames": 229,
+      "directions": {
+        "TX-W": 9,
+        "TX-R": 110,
+        "RX-R": 110
+      }
+    },
+    "C13_MS35774_PHASE4A_THRESHOLD_001.public.log": {
+      "frames": 173,
+      "directions": {
+        "TX-W": 9,
+        "TX-R": 82,
+        "RX-R": 82
+      }
+    }
+  },
+  "capture_frames_validated": 1677,
+  "spreadcycle": {
+    "request_frame": [
+      245,
+      0,
+      128,
+      0,
+      0,
+      1,
+      196,
+      239
+    ],
+    "request_public_line": 115,
+    "readback_public_line": 124,
+    "requested": 452,
+    "observed": 448,
+    "ifcnt_before": 83,
+    "ifcnt_after": 84,
+    "intervening_tx_w": 0
+  },
+  "forward_reverse": {
+    "mscnt": [
+      88,
+      104,
+      88
+    ],
+    "ifcnt": [
+      26,
+      26,
+      26
+    ]
+  },
+  "mres": {
+    "settings": [
+      3,
+      4,
+      5
+    ],
+    "increments": [
+      8,
+      16,
+      32
+    ]
+  },
+  "intpol": {
+    "off": [
+      88,
+      104,
+      104
+    ],
+    "on": [
+      88,
+      98,
+      104
+    ]
+  },
+  "dedge": {
+    "single_edge": [
+      136,
+      152,
+      152
+    ],
+    "double_edge": [
+      152,
+      184
+    ]
+  },
+  "threshold": [
+    [
+      0,
+      9417,
+      1074921600
+    ],
+    [
+      1048575,
+      9414,
+      1074921664
+    ]
+  ]
+}

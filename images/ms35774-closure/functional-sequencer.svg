@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img">
+<title>3. Functional sequencer response</title><desc>Measured register readback; ordering only, not elapsed time. Logical STEP count is inferred from configuration.</desc>
+<rect width="1100" height="390" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#222222">
+<text x="30" y="35" font-size="23" fill="#222222" font-weight="bold" text-anchor="start">3. Functional sequencer response</text>
+<text x="30" y="372" font-size="12" fill="#555555" font-weight="normal" text-anchor="start">Measured register readback; ordering only, not elapsed time. Logical STEP count is inferred from configuration.</text>
+<path d="M 170 185 L 550 110" stroke="#0072B2" stroke-width="3" fill="none"/>
+<path d="M 550 110 L 930 185" stroke="#0072B2" stroke-width="3" fill="none"/>
+<rect x="165" y="180" width="10" height="10" fill="#0072B2" stroke="none"/>
+<text x="170" y="167" font-size="27" fill="#0072B2" font-weight="bold" text-anchor="middle">88</text>
+<text x="170" y="225" font-size="17" fill="#222222" font-weight="normal" text-anchor="middle">Initial</text>
+<text x="170" y="251" font-size="16" fill="#009E73" font-weight="normal" text-anchor="middle">IFCNT = 26</text>
+<rect x="545" y="105" width="10" height="10" fill="#0072B2" stroke="none"/>
+<text x="550" y="92" font-size="27" fill="#0072B2" font-weight="bold" text-anchor="middle">104</text>
+<text x="550" y="225" font-size="17" fill="#222222" font-weight="normal" text-anchor="middle">Forward</text>
+<text x="550" y="251" font-size="16" fill="#009E73" font-weight="normal" text-anchor="middle">IFCNT = 26</text>
+<rect x="925" y="180" width="10" height="10" fill="#0072B2" stroke="none"/>
+<text x="930" y="167" font-size="27" fill="#0072B2" font-weight="bold" text-anchor="middle">88</text>
+<text x="930" y="225" font-size="17" fill="#222222" font-weight="normal" text-anchor="middle">Reverse</text>
+<text x="930" y="251" font-size="16" fill="#009E73" font-weight="normal" text-anchor="middle">IFCNT = 26</text>
+<text x="30" y="295" font-size="17" fill="#222222" font-weight="normal" text-anchor="start">Calculated MSCNT change: +16, then −16 (reverse modulo 1024 = 1008).</text>
+<text x="30" y="328" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">MRES 3 / 4 / 5: measured increments 8 / 16 / 32; baselines taken after each setting.</text>
+</g></svg>

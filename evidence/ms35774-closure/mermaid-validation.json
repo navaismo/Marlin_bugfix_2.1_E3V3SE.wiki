@@ -1,0 +1,7 @@
+{
+  "renderer": "Mermaid 10.9.3 in headless Firefox",
+  "library_url": "https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js",
+  "library_sha256": "5a8ec91820bd55afef049068489369910e5d6ce70c8103952f27e29d3e76e8bc",
+  "source_sha256": "3e55bacb45db5aebfc65754129902ab983abc0db6e488f014fc681929a41649a",
+  "result": "PASS"
+}

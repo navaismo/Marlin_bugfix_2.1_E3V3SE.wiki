@@ -1,0 +1,378 @@
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=00 frame=[F5 00 80 00 00 01 C0 0F] raw=[EA 03 08 30 80 00 0A 08 B8 87] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 23 1E] raw=[0A FA 4F 20 80 00 02 68 24 8F] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 EC 34 01 00 53 F8] raw=[EA 03 88 3D 9A 02 02 68 2A FC] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 24 B0] raw=[0A FA 4F 20 80 00 02 88 24 D8] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=10 frame=[F5 00 90 00 08 12 12 07] raw=[EA 03 08 32 80 10 92 48 A2 83] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 25 39] raw=[0A FA 4F 20 80 00 02 A8 A4 9C] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=13 frame=[F5 00 93 00 0F FF FF BE] raw=[EA 03 68 32 80 1E FA EF 3F DF] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 26 77] raw=[0A FA 4F 20 80 00 02 C8 A4 BB] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=70 frame=[F5 00 F0 C8 0D 0E 24 0B] raw=[EA 03 08 3E E4 1A 72 88 A4 85] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 27 FE] raw=[0A FA 4F 20 80 00 02 E8 24 FF] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=11 frame=[F5 00 91 00 00 00 14 E6] raw=[EA 03 28 32 80 00 02 88 22 F3] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 28 20] raw=[0A FA 4F 20 80 00 02 08 25 90] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 00 2B] raw=[0A FA EF 2D E0 24 02 08 A0 95] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6C
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 6C 8D] raw=[EA 03 88 AD C6] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6C frame=[05 FF 6C 34 01 00 53 CC] raw=[0A FA 8F 2D 9A 02 02 68 2A E6] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6C VALUE=0x34010053 DEC=872480851 CRC=OK
+MSUART_READ stepper_x REG=0x6C VALUE=0x34010053 DEC=872480851 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x02
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 28 20] raw=[0A FA 4F 20 80 00 02 08 25 90] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x02 VALUE=0x00000028 DEC=40 CRC=OK
+MSUART_READ stepper_x REG=0x02 VALUE=0x00000028 DEC=40 CRC=OK
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 EC 24 01 00 53 48] raw=[EA 03 88 3D 92 02 02 68 2A A4] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 29 A9] raw=[0A FA 4F 20 80 00 02 28 A5 D4] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6C
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 6C 8D] raw=[EA 03 88 AD C6] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6C frame=[05 FF 6C 24 01 00 53 7C] raw=[0A FA 8F 2D 92 02 02 68 2A BE] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6C VALUE=0x24010053 DEC=604045395 CRC=OK
+MSUART_READ stepper_x REG=0x6C VALUE=0x24010053 DEC=604045395 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x02
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 29 A9] raw=[0A FA 4F 20 80 00 02 28 A5 D4] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x02 VALUE=0x00000029 DEC=41 CRC=OK
+MSUART_READ stepper_x REG=0x02 VALUE=0x00000029 DEC=41 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6A
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6A frame=[F5 00 6A AA] raw=[EA 03 48 2D D5] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6A frame=[05 FF 6A 00 00 00 58 73] raw=[0A FA 4F 2D 80 00 02 08 AB B9] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6A VALUE=0x00000058 DEC=88 CRC=OK
+MSUART_READ stepper_x REG=0x6A VALUE=0x00000058 DEC=88 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6B
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6B frame=[F5 00 6B 23] raw=[EA 03 68 AD 91] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6B frame=[05 FF 6B 00 D3 00 7F 37] raw=[0A FA 6F 2D 80 A6 03 E8 AF 9B] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6B VALUE=0x00D3007F DEC=13828223 CRC=OK
+MSUART_READ stepper_x REG=0x6B VALUE=0x00D3007F DEC=13828223 CRC=OK
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6A
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6A frame=[F5 00 6A AA] raw=[EA 03 48 2D D5] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6A frame=[05 FF 6A 00 00 00 68 57] raw=[0A FA 4F 2D 80 00 02 08 AD AB] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6A VALUE=0x00000068 DEC=104 CRC=OK
+MSUART_READ stepper_x REG=0x6A VALUE=0x00000068 DEC=104 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6B
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6B frame=[F5 00 6B 23] raw=[EA 03 68 AD 91] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6B frame=[05 FF 6B 00 C6 00 93 AB] raw=[0A FA 6F 2D 80 8C 03 68 B2 D5] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6B VALUE=0x00C60093 DEC=12976275 CRC=OK
+MSUART_READ stepper_x REG=0x6B VALUE=0x00C60093 DEC=12976275 CRC=OK
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6A
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6A frame=[F5 00 6A AA] raw=[EA 03 48 2D D5] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6A frame=[05 FF 6A 00 00 00 68 57] raw=[0A FA 4F 2D 80 00 02 08 AD AB] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6A VALUE=0x00000068 DEC=104 CRC=OK
+MSUART_READ stepper_x REG=0x6A VALUE=0x00000068 DEC=104 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6B
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6B frame=[F5 00 6B 23] raw=[EA 03 68 AD 91] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6B frame=[05 FF 6B 00 C6 00 93 AB] raw=[0A FA 6F 2D 80 8C 03 68 B2 D5] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6B VALUE=0x00C60093 DEC=12976275 CRC=OK
+MSUART_READ stepper_x REG=0x6B VALUE=0x00C60093 DEC=12976275 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x02
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 29 A9] raw=[0A FA 4F 20 80 00 02 28 A5 D4] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x02 VALUE=0x00000029 DEC=41 CRC=OK
+MSUART_READ stepper_x REG=0x02 VALUE=0x00000029 DEC=41 CRC=OK
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 EC 34 01 00 53 F8] raw=[EA 03 88 3D 9A 02 02 68 2A FC] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 2A E7] raw=[0A FA 4F 20 80 00 02 48 A5 F3] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6C
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 6C 8D] raw=[EA 03 88 AD C6] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6C frame=[05 FF 6C 34 01 00 53 CC] raw=[0A FA 8F 2D 9A 02 02 68 2A E6] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6C VALUE=0x34010053 DEC=872480851 CRC=OK
+MSUART_READ stepper_x REG=0x6C VALUE=0x34010053 DEC=872480851 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x02
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 2A E7] raw=[0A FA 4F 20 80 00 02 48 A5 F3] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x02 VALUE=0x0000002A DEC=42 CRC=OK
+MSUART_READ stepper_x REG=0x02 VALUE=0x0000002A DEC=42 CRC=OK
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 EC 34 01 00 50 B6] raw=[EA 03 88 3D 9A 02 02 08 2A DB] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 2B 6E] raw=[0A FA 4F 20 80 00 02 68 25 B7] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=00 frame=[F5 00 80 00 00 01 C0 0F] raw=[EA 03 08 30 80 00 0A 08 B8 87] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 2C C0] raw=[0A FA 4F 20 80 00 02 88 25 E0] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 EC 34 01 00 53 F8] raw=[EA 03 88 3D 9A 02 02 68 2A FC] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 2D 49] raw=[0A FA 4F 20 80 00 02 A8 A5 A4] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=10 frame=[F5 00 90 00 08 12 12 07] raw=[EA 03 08 32 80 10 92 48 A2 83] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 2E 07] raw=[0A FA 4F 20 80 00 02 C8 A5 83] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=13 frame=[F5 00 93 00 0F FF FF BE] raw=[EA 03 68 32 80 1E FA EF 3F DF] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 2F 8E] raw=[0A FA 4F 20 80 00 02 E8 25 C7] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=70 frame=[F5 00 F0 C8 0D 0E 24 0B] raw=[EA 03 08 3E E4 1A 72 88 A4 85] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 30 68] raw=[0A FA 4F 20 80 00 02 08 26 B4] framing=True crc=True
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=11 frame=[F5 00 91 00 00 00 14 E6] raw=[EA 03 28 32 80 00 02 88 22 F3] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 31 E1] raw=[0A FA 4F 20 80 00 02 28 A6 F0] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 00 2B] raw=[0A FA EF 2D E0 24 02 08 A0 95] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6C
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 6C 8D] raw=[EA 03 88 AD C6] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6C frame=[05 FF 6C 34 01 00 53 CC] raw=[0A FA 8F 2D 9A 02 02 68 2A E6] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6C VALUE=0x34010053 DEC=872480851 CRC=OK
+MSUART_READ stepper_x REG=0x6C VALUE=0x34010053 DEC=872480851 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x02
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 31 E1] raw=[0A FA 4F 20 80 00 02 28 A6 F0] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x02 VALUE=0x00000031 DEC=49 CRC=OK
+MSUART_READ stepper_x REG=0x02 VALUE=0x00000031 DEC=49 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6A
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6A frame=[F5 00 6A AA] raw=[EA 03 48 2D D5] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6A frame=[05 FF 6A 00 00 00 58 73] raw=[0A FA 4F 2D 80 00 02 08 AB B9] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6A VALUE=0x00000058 DEC=88 CRC=OK
+MSUART_READ stepper_x REG=0x6A VALUE=0x00000058 DEC=88 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6B
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6B frame=[F5 00 6B 23] raw=[EA 03 68 AD 91] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6B frame=[05 FF 6B 00 D3 00 7F 37] raw=[0A FA 6F 2D 80 A6 03 E8 AF 9B] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6B VALUE=0x00D3007F DEC=13828223 CRC=OK
+MSUART_READ stepper_x REG=0x6B VALUE=0x00D3007F DEC=13828223 CRC=OK
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6A
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6A frame=[F5 00 6A AA] raw=[EA 03 48 2D D5] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6A frame=[05 FF 6A 00 00 00 62 E0] raw=[0A FA 4F 2D 80 00 02 48 2C F0] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6A VALUE=0x00000062 DEC=98 CRC=OK
+MSUART_READ stepper_x REG=0x6A VALUE=0x00000062 DEC=98 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6B
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6B frame=[F5 00 6B 23] raw=[EA 03 68 AD 91] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6B frame=[05 FF 6B 00 C9 00 8E E6] raw=[0A FA 6F 2D 80 92 03 C8 31 F3] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6B VALUE=0x00C9008E DEC=13172878 CRC=OK
+MSUART_READ stepper_x REG=0x6B VALUE=0x00C9008E DEC=13172878 CRC=OK
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6F frame=[F5 00 6F C3] raw=[EA 03 E8 AD E1] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6F frame=[05 FF 6F C0 12 00 40 25] raw=[0A FA EF 2D E0 24 02 08 A8 92] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=01 frame=[F5 00 01 86] raw=[EA 03 28 20 C3] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=01 frame=[05 FF 01 00 00 00 00 13] raw=[0A FA 2F 20 80 00 02 08 A0 89] framing=True crc=True
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6A
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6A frame=[F5 00 6A AA] raw=[EA 03 48 2D D5] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6A frame=[05 FF 6A 00 00 00 68 57] raw=[0A FA 4F 2D 80 00 02 08 AD AB] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6A VALUE=0x00000068 DEC=104 CRC=OK
+MSUART_READ stepper_x REG=0x6A VALUE=0x00000068 DEC=104 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x6B
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=6B frame=[F5 00 6B 23] raw=[EA 03 68 AD 91] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=6B frame=[05 FF 6B 00 C6 00 93 AB] raw=[0A FA 6F 2D 80 8C 03 68 B2 D5] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x6B VALUE=0x00C60093 DEC=12976275 CRC=OK
+MSUART_READ stepper_x REG=0x6B VALUE=0x00C60093 DEC=12976275 CRC=OK
+MSUART_DIAG BEGIN stepper=stepper_x pin=PB12 reg=0x02
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 31 E1] raw=[0A FA 4F 20 80 00 02 28 A6 F0] framing=True crc=True
+MSUART_DIAG MSUART_READ stepper_x REG=0x02 VALUE=0x00000031 DEC=49 CRC=OK
+MSUART_READ stepper_x REG=0x02 VALUE=0x00000031 DEC=49 CRC=OK
+MSUART TX-W oid=1 pin=PB12 addr=00 reg=6C frame=[F5 00 EC 34 01 00 50 B6] raw=[EA 03 88 3D 9A 02 02 08 2A DB] framing=True crc=True
+MSUART TX-R oid=1 pin=PB12 addr=00 reg=02 frame=[F5 00 02 C8] raw=[EA 03 48 20 E4] framing=True crc=True
+MSUART RX-R oid=1 pin=PB12 addr=00 reg=02 frame=[05 FF 02 00 00 00 32 AF] raw=[0A FA 4F 20 80 00 02 48 A6 D7] framing=True crc=True
