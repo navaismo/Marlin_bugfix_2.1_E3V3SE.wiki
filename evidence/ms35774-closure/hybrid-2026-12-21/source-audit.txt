@@ -1,0 +1,321 @@
+Read-only source excerpts; line numbers refer to the resolved local sources.
+TMCStepper 0.8.10 (library.json); excerpts retain upstream attribution via repository URL.
+https://github.com/MarlinFirmware/TMCStepper
+
+FILE .pio/libdeps/_marlin/STM32F103RET6_creality/TMCStepper/src/source/TMCStepper.cpp
+SHA256 b509c55d14b34c6487c223ca05e02f259947860996c5e95282384829af94538f
+150:   TPOWERDOWN_register.sr = input;
+151:   write(TPOWERDOWN_register.address, TPOWERDOWN_register.sr);
+152: }
+153: ///////////////////////////////////////////////////////////////////////////////////////
+154: // R: TSTEP
+155: uint32_t TMCStepper::TSTEP() { return read(TSTEP_t::address); }
+156: ///////////////////////////////////////////////////////////////////////////////////////
+157: // W: TPWMTHRS
+158: uint32_t TMCStepper::TPWMTHRS() { return TPWMTHRS_register.sr; }
+159: void TMCStepper::TPWMTHRS(uint32_t input) {
+160:   TPWMTHRS_register.sr = input;
+161:   write(TPWMTHRS_register.address, TPWMTHRS_register.sr);
+162: }
+163: 
+164: ///////////////////////////////////////////////////////////////////////////////////////
+165: // R: MSCNT
+166: uint16_t TMCStepper::MSCNT() { return read(MSCNT_t::address); }
+
+FILE .pio/libdeps/_marlin/STM32F103RET6_creality/TMCStepper/src/source/TMC2208_bitfields.h
+SHA256 f5c315ddd1d646550259f1f9bc8ebcbf157c34c8be771b7df8193abd4fddd827
+156:   struct DRV_STATUS_t {
+157:     constexpr static uint8_t address = 0x6F;
+158:     union {
+159:       uint32_t sr;
+160:       struct {
+161:         bool otpw         : 1,
+162:              ot           : 1,
+163:              s2ga         : 1,
+164:              s2gb         : 1,
+165:              s2vsa        : 1,
+166:              s2vsb        : 1,
+167:              ola          : 1,
+168:              olb          : 1,
+169:              t120         : 1,
+170:              t143         : 1,
+171:              t150         : 1,
+172:              t157         : 1,
+173:                           : 4; // unused
+174:         uint8_t cs_actual : 5;
+175:         uint16_t          : 9; // unused
+176:         bool stealth      : 1,
+177:              stst         : 1;
+178:       };
+179:     };
+180:   };
+
+FILE .pio/libdeps/_marlin/STM32F103RET6_creality/TMCStepper/src/source/TMC2208Stepper.cpp
+SHA256 c851a2b2b8a851f991d4d9fab9514e4c2083581855a528e03b71c3c50a50bdb4
+175: 		if (HWSerial != nullptr) {
+176: 			if (sswitch != nullptr)
+177: 				sswitch->active();
+178: 		}
+179: }
+180: 
+181: __attribute__((weak))
+182: int16_t TMC2208Stepper::serial_read() {
+183: 	int16_t out = 0;
+184: 	#if TMCSTEPPER_SW_SERIAL
+185: 		if (SWSerial != nullptr) {
+186: 			out = SWSerial->read();
+187: 		} else
+188: 	#endif
+189: 		if (HWSerial != nullptr) {
+190: 			out = HWSerial->read();
+191: 		}
+192: 
+193: 	return out;
+194: }
+195: 
+196: __attribute__((weak))
+197: uint8_t TMC2208Stepper::serial_write(const uint8_t data) {
+198: 	int out = 0;;
+199: 	#if TMCSTEPPER_SW_SERIAL
+200: 		if (SWSerial != nullptr) {
+201: 			return SWSerial->write(data);
+202: 		} else
+203: 	#endif
+204: 		if (HWSerial != nullptr) {
+205: 			return HWSerial->write(data);
+206: 		}
+207: 
+208: 	return out;
+209: }
+210: 
+211: __attribute__((weak))
+212: void TMC2208Stepper::postWriteCommunication() {}
+213: 
+214: __attribute__((weak))
+215: void TMC2208Stepper::postReadCommunication() {
+216: 	#if TMCSTEPPER_SW_SERIAL
+217: 		if (SWSerial != nullptr) {
+218: 			SWSerial->end();
+219: 		}
+220: 	#endif
+
+FILE Marlin/src/feature/tmc_util.cpp
+SHA256 0993419f3d35061d5bbdd0036e44a384d84c31e2a00e8f73e418cf10b03e6011
+1035: 
+1036:     #if HAS_TMCX1X0
+1037:       // TMC2130/2160/5130/5160 expose TCOOLTHRS, THIGH and COOLCONF
+1038:       static void tmc_get_ic_registers(TMC2130Stepper &st, const TMC_get_registers_enum i) {
+1039:         switch (i) {
+1040:           PRINT_TMC_REGISTER(TCOOLTHRS);
+1041:           PRINT_TMC_REGISTER(THIGH);
+1042:           PRINT_TMC_REGISTER(COOLCONF);
+1043:           default: SERIAL_CHAR('\t'); break;
+1044:         }
+1045:       }
+1046:     #endif
+1047:     #if HAS_TMC220x
+1048:       static void tmc_get_ic_registers(TMC2208Stepper &, const TMC_get_registers_enum) { SERIAL_CHAR('\t'); }
+1049:     #endif
+1050:     #if HAS_DRIVER(TMC2240)
+1051:       static void tmc_get_ic_registers(TMC2240Stepper &, const TMC_get_registers_enum) { SERIAL_CHAR('\t'); }
+1052:     #endif
+1053: 
+1054:     template<class TMC>
+1055:     static void tmc_get_registers(TMC &st, const TMC_get_registers_enum i) {
+1056:       switch (i) {
+1057:         case TMC_AXIS_CODES: SERIAL_CHAR('\t'); st.printLabel(); break;
+1058:         PRINT_TMC_REGISTER(GCONF);
+1059:         PRINT_TMC_REGISTER(IHOLD_IRUN);
+1060:         PRINT_TMC_REGISTER(GSTAT);
+1061:         PRINT_TMC_REGISTER(IOIN);
+1062:         PRINT_TMC_REGISTER(TPOWERDOWN);
+1063:         PRINT_TMC_REGISTER(TSTEP);
+1064:         PRINT_TMC_REGISTER(TPWMTHRS);
+1065:         PRINT_TMC_REGISTER(CHOPCONF);
+1066:         PRINT_TMC_REGISTER(PWMCONF);
+1067:         PRINT_TMC_REGISTER(PWM_SCALE);
+1068:         PRINT_TMC_REGISTER(DRV_STATUS);
+1069:         default: tmc_get_ic_registers(st, i); break;
+1070:       }
+1071:       SERIAL_CHAR('\t');
+1072:     }
+1073: 
+1074:   #endif // HAS_TRINAMIC_CONFIG
+1075: 
+1076:   #if HAS_DRIVER(TMC2660)
+1077:     template <char AXIS_LETTER, char DRIVER_ID, AxisEnum AXIS_ID>
+1078:     static void tmc_get_registers(TMCMarlin<TMC2660Stepper, AXIS_LETTER, DRIVER_ID, AXIS_ID> &st, const TMC_get_registers_enum i) {
+1079:       switch (i) {
+1080:         case TMC_AXIS_CODES: SERIAL_CHAR('\t'); st.printLabel(); break;
+1081:         PRINT_TMC_REGISTER(DRVCONF);
+1082:         PRINT_TMC_REGISTER(DRVCTRL);
+1083:         PRINT_TMC_REGISTER(CHOPCONF);
+1084:         PRINT_TMC_REGISTER(DRVSTATUS);
+1085:         PRINT_TMC_REGISTER(SGCSCONF);
+1086:         PRINT_TMC_REGISTER(SMARTEN);
+1087:         default: SERIAL_CHAR('\t'); break;
+1088:       }
+1089:       SERIAL_CHAR('\t');
+1090:     }
+1091:   #endif
+1092: 
+1093:   static void tmc_get_registers(TMC_get_registers_enum n OPTARGS_LOGICAL(const bool)) {
+1094:     if (TERN0(HAS_X_AXIS, x)) {
+1095:       TERN_(X_IS_TRINAMIC, tmc_get_registers(stepperX, n));
+1096:       TERN_(X2_IS_TRINAMIC, tmc_get_registers(stepperX2, n));
+1097:     }
+1098: 
+1099:     if (TERN0(HAS_Y_AXIS, y)) {
+1100:       TERN_(Y_IS_TRINAMIC, tmc_get_registers(stepperY, n));
+1101:       TERN_(Y2_IS_TRINAMIC, tmc_get_registers(stepperY2, n));
+1102:     }
+1103: 
+1104:     if (TERN0(HAS_Z_AXIS, z)) {
+1105:       TERN_(Z_IS_TRINAMIC, tmc_get_registers(stepperZ, n));
+1106:       TERN_(Z2_IS_TRINAMIC, tmc_get_registers(stepperZ2, n));
+1107:       TERN_(Z3_IS_TRINAMIC, tmc_get_registers(stepperZ3, n));
+1108:       TERN_(Z4_IS_TRINAMIC, tmc_get_registers(stepperZ4, n));
+
+FILE TMCStepper/src/source/DRV_STATUS.cpp
+SHA256 87ecb1ffca3b619f7d3e0edc173b58e00d9c7904b71e8a377d00ab5165bcf046
+1: /**
+2:  * TMCStepper library by @teemuatlut
+3:  * DRV_STATUS.cpp - Driver Status
+4:  * TMC2130 (TMC2160, TMC5130, TMC5160, TMC5161), TMC2208 (TMC2209, TMC2224)
+5:  */
+6: #include "../TMCStepper.h"
+7: #include "TMC_MACROS.h"
+8: 
+9: #define GET_REG(NS, SETTING) NS::DRV_STATUS_t r{}; r.sr = DRV_STATUS(); return r.SETTING
+10: 
+11: //
+12: // TMC2130 (TMC2160, TMC5130, TMC5160, TMC5161)
+13: //
+14: 
+15: uint32_t TMC2130Stepper::DRV_STATUS() {
+16: 	return read(TMC2130_n::DRV_STATUS_t::address);
+17: }
+18: 
+19: uint16_t TMC2130Stepper::sg_result(){ GET_REG(TMC2130_n, sg_result); 	}
+20: bool TMC2130Stepper::fsactive()		{ GET_REG(TMC2130_n, fsactive); 	}
+21: uint8_t TMC2130Stepper::cs_actual()	{ GET_REG(TMC2130_n, cs_actual); 	}
+22: bool TMC2130Stepper::stallguard()	{ GET_REG(TMC2130_n, stallGuard); 	}
+23: bool TMC2130Stepper::ot()			{ GET_REG(TMC2130_n, ot); 			}
+24: bool TMC2130Stepper::otpw()			{ GET_REG(TMC2130_n, otpw); 		}
+25: bool TMC2130Stepper::s2ga()			{ GET_REG(TMC2130_n, s2ga); 		}
+26: bool TMC2130Stepper::s2gb()			{ GET_REG(TMC2130_n, s2gb); 		}
+27: bool TMC2130Stepper::ola()			{ GET_REG(TMC2130_n, ola); 			}
+28: bool TMC2130Stepper::olb()			{ GET_REG(TMC2130_n, olb); 			}
+29: bool TMC2130Stepper::stst()			{ GET_REG(TMC2130_n, stst); 		}
+30: 
+31: //
+32: // TMC2208 (TMC2209, TMC2224)
+33: //
+34: 
+35: uint32_t TMC2208Stepper::DRV_STATUS() {
+36: 	return read(TMC2208_n::DRV_STATUS_t::address);
+37: }
+38: 
+39: bool 		TMC2208Stepper::otpw()		{ GET_REG(TMC2208_n, otpw); 		}
+40: bool 		TMC2208Stepper::ot() 		{ GET_REG(TMC2208_n, ot); 	 		}
+41: bool 		TMC2208Stepper::s2ga() 		{ GET_REG(TMC2208_n, s2ga); 		}
+42: bool 		TMC2208Stepper::s2gb() 		{ GET_REG(TMC2208_n, s2gb); 		}
+43: bool 		TMC2208Stepper::s2vsa() 	{ GET_REG(TMC2208_n, s2vsa);		}
+44: bool 		TMC2208Stepper::s2vsb() 	{ GET_REG(TMC2208_n, s2vsb);		}
+45: bool 		TMC2208Stepper::ola() 		{ GET_REG(TMC2208_n, ola);  		}
+46: bool 		TMC2208Stepper::olb() 		{ GET_REG(TMC2208_n, olb);  		}
+47: bool 		TMC2208Stepper::t120() 		{ GET_REG(TMC2208_n, t120); 		}
+48: bool 		TMC2208Stepper::t143() 		{ GET_REG(TMC2208_n, t143); 		}
+
+FILE TMCStepper/src/source/GCONF.cpp
+SHA256 2dd74e58f5ad286afdc0177a938814ee6f7a08adb7c03d91dfa485a33767cb71
+80: //
+81: // TMC2208 (TMC2209, TMC2224)
+82: //
+83: #define GET_REG_2208(SETTING) TMC2208_n::GCONF_t r{}; r.sr = GCONF(); return r.SETTING
+84: 
+85: uint32_t TMC2208Stepper::GCONF() {
+86: 	return read(GCONF_register.address);
+87: }
+88: void TMC2208Stepper::GCONF(uint32_t input) {
+89: 	GCONF_register.sr = input;
+90: 	write(GCONF_register.address, GCONF_register.sr);
+91: }
+92: 
+93: void TMC2208Stepper::I_scale_analog(bool B)		{ SET_REG(i_scale_analog);	}
+94: void TMC2208Stepper::internal_Rsense(bool B)	{ SET_REG(internal_rsense);	}
+
+FILE TMCStepper/src/source/PWMCONF.cpp
+SHA256 0b6afd01314f8b2b183b738dcf0b69aa9a50646719ab1e04e6c2c30099009a30
+65: 
+66: //
+67: // TMC2208 (TMC2209, TMC2224)
+68: //
+69: #define GET_REG_2208(SETTING) TMC2208_n::PWMCONF_t r{}; r.sr = PWMCONF(); return r.SETTING
+70: 
+71: uint32_t TMC2208Stepper::PWMCONF() {
+72: 	return read(PWMCONF_register.address);
+73: }
+74: void TMC2208Stepper::PWMCONF(uint32_t input) {
+75: 	PWMCONF_register.sr = input;
+76: 	write(PWMCONF_register.address, PWMCONF_register.sr);
+77: }
+78: 
+79: void TMC2208Stepper::pwm_ofs		( uint8_t B ) { SET_REG(pwm_ofs);		}
+80: void TMC2208Stepper::pwm_grad		( uint8_t B ) { SET_REG(pwm_grad);		}
+
+FILE TMCStepper/src/source/IHOLD_IRUN.cpp
+SHA256 3e4d0f1a8da42147a1ca7aafd02838ba2a70f2558b62a8835e738df540167ab6
+1: /**
+2:  * TMCStepper library by @teemuatlut
+3:  * IHOLD_IRUN.cpp - Hold / Run
+4:  * TMCStepper - TMC2130 (TMC2160, TMC5130, TMC5160, TMC5161), TMC2208 (TMC2209, TMC2224), TMC2240
+5:  */
+6: #include "../TMCStepper.h"
+7: #include "TMC_MACROS.h"
+8: 
+9: #define SET_REG(SETTING) IHOLD_IRUN_register.SETTING = B; write(IHOLD_IRUN_register.address, IHOLD_IRUN_register.sr);
+10: #define GET_REG(SETTING) return IHOLD_IRUN_register.SETTING;
+11: 
+12: //
+13: // TMC2130 (TMC2160, TMC5130, TMC5160, TMC5161), TMC2208 (TMC2209, TMC2224)
+14: //
+15: 
+16: uint32_t TMCStepper::IHOLD_IRUN() { return IHOLD_IRUN_register.sr; }
+17: void TMCStepper::IHOLD_IRUN(uint32_t input) {
+18: 	IHOLD_IRUN_register.sr = input;
+19: 	write(IHOLD_IRUN_register.address, IHOLD_IRUN_register.sr);
+20: }
+21: 
+22: void 	TMCStepper::ihold(uint8_t B) 		{ SET_REG(ihold);		}
+23: void 	TMCStepper::irun(uint8_t B)  		{ SET_REG(irun); 		}
+24: void 	TMCStepper::iholddelay(uint8_t B)	{ SET_REG(iholddelay); 	}
+
+FILE TMCStepper/src/source/CHOPCONF.cpp
+SHA256 74ea56eba3a21af5b9210c17c1e3cb5a4859b9e060155d2e18c3b8649b1905ea
+65: //
+66: // TMC2208 (TMC2209, TMC2224)
+67: //
+68: #define GET_REG_2208(SETTING) TMC2208_n::CHOPCONF_t r{}; r.sr = CHOPCONF(); return r.SETTING
+69: 
+70: uint32_t TMC2208Stepper::CHOPCONF() { return read(CHOPCONF_register.address); }
+71: void TMC2208Stepper::CHOPCONF(uint32_t input) {
+72: 	CHOPCONF_register.sr = input;
+73: 	write(CHOPCONF_register.address, CHOPCONF_register.sr);
+74: }
+75: void TMC2208Stepper::toff	( uint8_t  B )	{ SET_REG(toff);	}
+76: void TMC2208Stepper::hstrt	( uint8_t  B )	{ SET_REG(hstrt);	}
+
+FILE TMCStepper/src/source/TMC2208Stepper.cpp
+SHA256 c851a2b2b8a851f991d4d9fab9514e4c2083581855a528e03b71c3c50a50bdb4
+495: }
+496: uint32_t TMC2208Stepper::VACTUAL() {
+497: 	return VACTUAL_register.sr;
+498: }
+499: 
+500: uint32_t TMC2208Stepper::PWM_SCALE() { return read(TMC2208_n::PWM_SCALE_t::address); }
+501: uint8_t TMC2208Stepper::pwm_scale_sum() {
+502: 	TMC2208_n::PWM_SCALE_t r{};
+503: 	r.sr = PWM_SCALE();
+504: 	return r.pwm_scale_sum;
+505: }

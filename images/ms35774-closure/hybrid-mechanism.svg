@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img">
+<title>Automatic selection: interpretation of the loaded-Z observations</title><desc>Conceptual mechanism consistent with serial evidence; not a measured electrical waveform or recovered silicon architecture.</desc>
+<rect width="1100" height="430" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#222222">
+<text x="30" y="35" font-size="23" fill="#222222" font-weight="bold" text-anchor="start">Automatic selection: interpretation of the loaded-Z observations</text>
+<text x="30" y="412" font-size="12" fill="#555555" font-weight="normal" text-anchor="start">Conceptual mechanism consistent with serial evidence; not a measured electrical waveform or recovered silicon architecture.</text>
+<rect x="25" y="90" width="240" height="68" fill="#f5f8fa" stroke="#0072B2"/>
+<text x="145.0" y="116" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">STEP/DIR activity</text>
+<text x="145.0" y="138" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">TSTEP measurement</text>
+<rect x="390" y="90" width="280" height="68" fill="#f5f8fa" stroke="#0072B2"/>
+<text x="530.0" y="116" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">Compare TSTEP with</text>
+<text x="530.0" y="138" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">configured TPWMTHRS</text>
+<path d="M 265 124 L 390 124" stroke="#0072B2" stroke-width="3" fill="none"/>
+<path d="M 382 119 L 390 124" stroke="#0072B2" stroke-width="3" fill="none"/>
+<path d="M 382 129 L 390 124" stroke="#0072B2" stroke-width="3" fill="none"/>
+<rect x="760" y="50" width="300" height="68" fill="#f5f8fa" stroke="#009E73"/>
+<text x="910.0" y="76" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">TSTEP above threshold</text>
+<text x="910.0" y="98" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">stealth indicator = 1</text>
+<rect x="760" y="185" width="300" height="68" fill="#f5f8fa" stroke="#D55E00"/>
+<text x="910.0" y="211" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">TSTEP below threshold</text>
+<text x="910.0" y="233" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">stealth indicator = 0</text>
+<path d="M 670 124 L 760 84" stroke="#009E73" stroke-width="3" fill="none"/>
+<path d="M 752 79 L 760 84" stroke="#009E73" stroke-width="3" fill="none"/>
+<path d="M 752 89 L 760 84" stroke="#009E73" stroke-width="3" fill="none"/>
+<path d="M 670 124 L 760 219" stroke="#D55E00" stroke-width="3" fill="none"/>
+<path d="M 752 214 L 760 219" stroke="#D55E00" stroke-width="3" fill="none"/>
+<path d="M 752 224 L 760 219" stroke="#D55E00" stroke-width="3" fill="none"/>
+<text x="40" y="320" font-size="19" fill="#222222" font-weight="normal" text-anchor="start">Alternate chopper mode is indicated; its precise electrical regulation remains unknown.</text>
+<text x="40" y="355" font-size="18" fill="#222222" font-weight="normal" text-anchor="start">Manual GCONF selection remains a separate, unsuccessful bench result.</text>
+</g></svg>

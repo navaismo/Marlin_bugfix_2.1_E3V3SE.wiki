@@ -125,3 +125,38 @@ supplementary evidence/reports, using paths relative to the wiki root.
 It excludes itself and the navigation-only `Home.md`. The manifest does not
 convert unavailable expected hashes into verified evidence. No credentials,
 unique device identifiers, flash binaries or unrelated system logs are included.
+
+
+## Loaded-Z follow-up — December 21, 2026
+
+I supplied `serial_hybrid.log.gz` from my loaded-motor Marlin experiment.
+Both supplied acquisition hashes were independently verified; the original
+compressed and decompressed files are retained byte-for-byte in
+[hybrid-2026-12-21](hybrid-2026-12-21/serial_hybrid.log.gz).
+Compressed SHA-256: `80c6ac3fe923915de65940eb0e164fc81b098ab8b8bc61314eb79b3d60fd154e`.
+Decompressed SHA-256: `559477c5830c6df98cdcb7a31189dad3bf839fc58ff44f4c3398f001e31e2234`.
+
+I inspected all 448 lines for publication: they contain printer commands,
+register reports, temperatures, a test filename and LCD protocol traffic.
+No credentials, private filesystem paths, account names or network addresses
+were found. No sanitization was applied; original and public copies match.
+The LCD transaction identifier is a protocol session identifier, not a credential.
+These are decoded host serial records, not raw driver UART frames or an
+independently captured electrical waveform. No frame CRC inference is made.
+
+Firmware identity, replacement-board identification, troubleshooting settings,
+motor loading and noise observations are my experimental account. No M115,
+M503 or synchronized acoustic trace in this log independently proves them.
+The earlier photograph does not identify every driver on the replacement
+board. The first B sample is retained, not discarded. The speed override is
+inferred from timing, not read from M220. TPWMTHRS and IHOLD_IRUN are software
+shadows in the audited TMCStepper 0.8.10 implementation; PWMCONF is read from
+the driver, despite its accompanying write-side shadow.
+
+The parsed JSON/CSV retain line references and timestamps. Source excerpts
+retain full-file hashes for the available resolved sources, not a purported
+identity of the installed firmware. Original article text, prior reports and
+checksum manifest are retained in the dated directory. The earlier acquisitions,
+measured figures and decision diagram/source remain unchanged. The new diagram
+separates the completed AURA engineering goal from deferred, unresolved R89
+root-cause research. No proposed hardware experiment was performed.

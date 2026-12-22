@@ -1,0 +1,17 @@
+flowchart TD
+    A["Original extrusion problem"] --> B["AURA development"]
+    B --> C["Successful pressure compensation"]
+    C --> D["Engineering objective achieved"]
+    A --> E["XYZ UART recovery"]
+    E --> F["MS35774 compatibility characterization"]
+    F --> G["Manual selection unsuccessful in tested conditions"]
+    F --> H["Automatic selection demonstrated on loaded Z"]
+    G --> I["Outstanding E and R89 questions"]
+    H --> I
+    I --> J["Root-cause investigation open; experiments deferred"]
+    classDef observation fill:#eaf3f9,stroke:#0072B2,color:#222222
+    classDef decision fill:#fff0e5,stroke:#D55E00,color:#222222
+    classDef outcome fill:#e8f5ef,stroke:#009E73,color:#222222
+    class A,E,F,G,H observation
+    class I,J decision
+    class B,C,D outcome

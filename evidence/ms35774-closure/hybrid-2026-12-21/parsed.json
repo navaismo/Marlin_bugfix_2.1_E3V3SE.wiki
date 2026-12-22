@@ -1,0 +1,640 @@
+{
+  "result": "PASS",
+  "compressed_sha256": "80c6ac3fe923915de65940eb0e164fc81b098ab8b8bc61314eb79b3d60fd154e",
+  "decompressed_sha256": "559477c5830c6df98cdcb7a31189dad3bf839fc58ff44f4c3398f001e31e2234",
+  "bytes": 23369,
+  "lines": 448,
+  "observations": [
+    {
+      "trial": "A",
+      "phase": "ascending",
+      "query_line": 60,
+      "timestamp": "2026-12-21 18:18:48,467",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871244,
+        "TPOWERDOWN": 128,
+        "TSTEP": 319,
+        "TPWMTHRS": 658,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 32964668,
+        "DRV_STATUS": 1114112
+      },
+      "register_lines": {
+        "GCONF": 62,
+        "IHOLD_IRUN": 63,
+        "GSTAT": 64,
+        "IOIN": 65,
+        "TPOWERDOWN": 66,
+        "TSTEP": 67,
+        "TPWMTHRS": 68,
+        "CHOPCONF": 71,
+        "PWMCONF": 73,
+        "PWM_SCALE": 74,
+        "DRV_STATUS": 75
+      },
+      "standstill": 0,
+      "stealth": 0,
+      "cs_actual": 17
+    },
+    {
+      "trial": "A",
+      "phase": "ascending",
+      "query_line": 78,
+      "timestamp": "2026-12-21 18:18:48,571",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871244,
+        "TPOWERDOWN": 128,
+        "TSTEP": 316,
+        "TPWMTHRS": 658,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 32964668,
+        "DRV_STATUS": 1114112
+      },
+      "register_lines": {
+        "GCONF": 80,
+        "IHOLD_IRUN": 81,
+        "GSTAT": 82,
+        "IOIN": 83,
+        "TPOWERDOWN": 84,
+        "TSTEP": 85,
+        "TPWMTHRS": 86,
+        "CHOPCONF": 89,
+        "PWMCONF": 91,
+        "PWM_SCALE": 92,
+        "DRV_STATUS": 93
+      },
+      "standstill": 0,
+      "stealth": 0,
+      "cs_actual": 17
+    },
+    {
+      "trial": "A",
+      "phase": "ascending",
+      "query_line": 96,
+      "timestamp": "2026-12-21 18:18:48,662",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871372,
+        "TPOWERDOWN": 128,
+        "TSTEP": 316,
+        "TPWMTHRS": 658,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 32964668,
+        "DRV_STATUS": 1114112
+      },
+      "register_lines": {
+        "GCONF": 98,
+        "IHOLD_IRUN": 99,
+        "GSTAT": 100,
+        "IOIN": 101,
+        "TPOWERDOWN": 102,
+        "TSTEP": 103,
+        "TPWMTHRS": 104,
+        "CHOPCONF": 107,
+        "PWMCONF": 109,
+        "PWM_SCALE": 110,
+        "DRV_STATUS": 111
+      },
+      "standstill": 0,
+      "stealth": 0,
+      "cs_actual": 17
+    },
+    {
+      "trial": "A",
+      "phase": "ascending",
+      "query_line": 114,
+      "timestamp": "2026-12-21 18:18:48,772",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871372,
+        "TPOWERDOWN": 128,
+        "TSTEP": 316,
+        "TPWMTHRS": 658,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 32964668,
+        "DRV_STATUS": 1114112
+      },
+      "register_lines": {
+        "GCONF": 116,
+        "IHOLD_IRUN": 117,
+        "GSTAT": 118,
+        "IOIN": 119,
+        "TPOWERDOWN": 120,
+        "TSTEP": 121,
+        "TPWMTHRS": 122,
+        "CHOPCONF": 125,
+        "PWMCONF": 127,
+        "PWM_SCALE": 128,
+        "DRV_STATUS": 129
+      },
+      "standstill": 0,
+      "stealth": 0,
+      "cs_actual": 17
+    },
+    {
+      "trial": "A",
+      "phase": "ascending",
+      "query_line": 132,
+      "timestamp": "2026-12-21 18:18:48,864",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871244,
+        "TPOWERDOWN": 128,
+        "TSTEP": 320,
+        "TPWMTHRS": 658,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 32964668,
+        "DRV_STATUS": 1114112
+      },
+      "register_lines": {
+        "GCONF": 135,
+        "IHOLD_IRUN": 136,
+        "GSTAT": 137,
+        "IOIN": 138,
+        "TPOWERDOWN": 139,
+        "TSTEP": 140,
+        "TPWMTHRS": 141,
+        "CHOPCONF": 144,
+        "PWMCONF": 146,
+        "PWM_SCALE": 147,
+        "DRV_STATUS": 148
+      },
+      "standstill": 0,
+      "stealth": 0,
+      "cs_actual": 17
+    },
+    {
+      "trial": "A",
+      "phase": "post_M400",
+      "query_line": 159,
+      "timestamp": "2026-12-21 18:18:55,152",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871372,
+        "TPOWERDOWN": 128,
+        "TSTEP": 1086,
+        "TPWMTHRS": 658,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 33161264,
+        "DRV_STATUS": 1074855936
+      },
+      "register_lines": {
+        "GCONF": 161,
+        "IHOLD_IRUN": 162,
+        "GSTAT": 163,
+        "IOIN": 164,
+        "TPOWERDOWN": 165,
+        "TSTEP": 166,
+        "TPWMTHRS": 167,
+        "CHOPCONF": 170,
+        "PWMCONF": 172,
+        "PWM_SCALE": 173,
+        "DRV_STATUS": 174
+      },
+      "standstill": 0,
+      "stealth": 1,
+      "cs_actual": 17
+    },
+    {
+      "trial": "B",
+      "phase": "ascending",
+      "query_line": 217,
+      "timestamp": "2026-12-21 18:19:28,692",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871884,
+        "TPOWERDOWN": 128,
+        "TSTEP": 1582,
+        "TPWMTHRS": 131,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 33226816,
+        "DRV_STATUS": 1074855936
+      },
+      "register_lines": {
+        "GCONF": 219,
+        "IHOLD_IRUN": 220,
+        "GSTAT": 221,
+        "IOIN": 222,
+        "TPOWERDOWN": 223,
+        "TSTEP": 224,
+        "TPWMTHRS": 225,
+        "CHOPCONF": 228,
+        "PWMCONF": 230,
+        "PWM_SCALE": 231,
+        "DRV_STATUS": 232
+      },
+      "standstill": 0,
+      "stealth": 1,
+      "cs_actual": 17
+    },
+    {
+      "trial": "B",
+      "phase": "ascending",
+      "query_line": 235,
+      "timestamp": "2026-12-21 18:19:28,784",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871244,
+        "TPOWERDOWN": 128,
+        "TSTEP": 312,
+        "TPWMTHRS": 131,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 33226816,
+        "DRV_STATUS": 1074855936
+      },
+      "register_lines": {
+        "GCONF": 237,
+        "IHOLD_IRUN": 238,
+        "GSTAT": 239,
+        "IOIN": 240,
+        "TPOWERDOWN": 241,
+        "TSTEP": 242,
+        "TPWMTHRS": 243,
+        "CHOPCONF": 246,
+        "PWMCONF": 248,
+        "PWM_SCALE": 249,
+        "DRV_STATUS": 250
+      },
+      "standstill": 0,
+      "stealth": 1,
+      "cs_actual": 17
+    },
+    {
+      "trial": "B",
+      "phase": "ascending",
+      "query_line": 253,
+      "timestamp": "2026-12-21 18:19:28,877",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871372,
+        "TPOWERDOWN": 128,
+        "TSTEP": 312,
+        "TPWMTHRS": 131,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 33226816,
+        "DRV_STATUS": 1074855936
+      },
+      "register_lines": {
+        "GCONF": 256,
+        "IHOLD_IRUN": 257,
+        "GSTAT": 258,
+        "IOIN": 259,
+        "TPOWERDOWN": 260,
+        "TSTEP": 261,
+        "TPWMTHRS": 262,
+        "CHOPCONF": 265,
+        "PWMCONF": 267,
+        "PWM_SCALE": 268,
+        "DRV_STATUS": 269
+      },
+      "standstill": 0,
+      "stealth": 1,
+      "cs_actual": 17
+    },
+    {
+      "trial": "B",
+      "phase": "ascending",
+      "query_line": 272,
+      "timestamp": "2026-12-21 18:19:28,973",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871372,
+        "TPOWERDOWN": 128,
+        "TSTEP": 315,
+        "TPWMTHRS": 131,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 33226816,
+        "DRV_STATUS": 1074855936
+      },
+      "register_lines": {
+        "GCONF": 274,
+        "IHOLD_IRUN": 275,
+        "GSTAT": 276,
+        "IOIN": 277,
+        "TPOWERDOWN": 278,
+        "TSTEP": 279,
+        "TPWMTHRS": 280,
+        "CHOPCONF": 283,
+        "PWMCONF": 285,
+        "PWM_SCALE": 286,
+        "DRV_STATUS": 287
+      },
+      "standstill": 0,
+      "stealth": 1,
+      "cs_actual": 17
+    },
+    {
+      "trial": "B",
+      "phase": "ascending",
+      "query_line": 290,
+      "timestamp": "2026-12-21 18:19:29,068",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871372,
+        "TPOWERDOWN": 128,
+        "TSTEP": 314,
+        "TPWMTHRS": 131,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 33226816,
+        "DRV_STATUS": 1074855936
+      },
+      "register_lines": {
+        "GCONF": 292,
+        "IHOLD_IRUN": 293,
+        "GSTAT": 294,
+        "IOIN": 295,
+        "TPOWERDOWN": 296,
+        "TSTEP": 297,
+        "TPWMTHRS": 298,
+        "CHOPCONF": 301,
+        "PWMCONF": 303,
+        "PWM_SCALE": 304,
+        "DRV_STATUS": 305
+      },
+      "standstill": 0,
+      "stealth": 1,
+      "cs_actual": 17
+    },
+    {
+      "trial": "B",
+      "phase": "post_M400",
+      "query_line": 316,
+      "timestamp": "2026-12-21 18:19:35,425",
+      "registers": {
+        "GCONF": 192,
+        "IHOLD_IRUN": 659720,
+        "GSTAT": 0,
+        "IOIN": 536871372,
+        "TPOWERDOWN": 128,
+        "TSTEP": 1101,
+        "TPWMTHRS": 131,
+        "CHOPCONF": 604013091,
+        "PWMCONF": 3356298788,
+        "PWM_SCALE": 33226801,
+        "DRV_STATUS": 3222339584
+      },
+      "register_lines": {
+        "GCONF": 318,
+        "IHOLD_IRUN": 319,
+        "GSTAT": 320,
+        "IOIN": 321,
+        "TPOWERDOWN": 322,
+        "TSTEP": 323,
+        "TPWMTHRS": 324,
+        "CHOPCONF": 327,
+        "PWMCONF": 329,
+        "PWM_SCALE": 330,
+        "DRV_STATUS": 331
+      },
+      "standstill": 1,
+      "stealth": 1,
+      "cs_actual": 17
+    }
+  ],
+  "commands": [
+    {
+      "line": 16,
+      "command": "M9000 N\"MS35774_Hybrid_Test.gcode\"",
+      "timestamp": "2026-12-21 18:18:47,486"
+    },
+    {
+      "line": 19,
+      "command": "M9000 L0 H0",
+      "timestamp": "2026-12-21 18:18:47,664"
+    },
+    {
+      "line": 21,
+      "command": "M9000 E0",
+      "timestamp": "2026-12-21 18:18:47,740"
+    },
+    {
+      "line": 23,
+      "command": "M73 R0",
+      "timestamp": "2026-12-21 18:18:47,862"
+    },
+    {
+      "line": 26,
+      "command": "M9000 S1",
+      "timestamp": "2026-12-21 18:18:47,915"
+    },
+    {
+      "line": 29,
+      "command": "M9001 BAtQHBe4fLlrV",
+      "timestamp": "2026-12-21 18:18:48,021"
+    },
+    {
+      "line": 32,
+      "command": "M9001 DAtQHBe4AAAAAAAEK_W16AAfgASxELEQBMEQwRAEzRDVEAThEO0QBPkRCRAEsRS1FV_L8UQ==",
+      "timestamp": "2026-12-21 18:18:48,033"
+    },
+    {
+      "line": 35,
+      "command": "M9001 DAtQHBe4AAQEvRTBFAT5FPkYBLkYuRwE+R0FHATJFMkkBNkU2SQE4RThJATxFPEkmxH8I",
+      "timestamp": "2026-12-21 18:18:48,085"
+    },
+    {
+      "line": 38,
+      "command": "M9001 DAtQHBe4AAgE+SD5JAUREREkBLEYsSgEwRjBKATNKNUoBOEo7SgE+SkJKAURKSEqpTgOg",
+      "timestamp": "2026-12-21 18:18:48,134"
+    },
+    {
+      "line": 41,
+      "command": "M9001 DAtQHBe4AAwAH4AEK_W0ZAQp6bXoBChkKegFt_W16PtUmbQ==",
+      "timestamp": "2026-12-21 18:18:48,180"
+    },
+    {
+      "line": 44,
+      "command": "M9001 EAtQHBe4ABHgSyc6A0PSH",
+      "timestamp": "2026-12-21 18:18:48,204"
+    },
+    {
+      "line": 47,
+      "command": "M9000 D1",
+      "timestamp": "2026-12-21 18:18:48,341"
+    },
+    {
+      "line": 49,
+      "command": "M110 N0",
+      "timestamp": "2026-12-21 18:18:48,374"
+    },
+    {
+      "line": 52,
+      "command": "G91",
+      "timestamp": "2026-12-21 18:18:48,397"
+    },
+    {
+      "line": 54,
+      "command": "M400",
+      "timestamp": "2026-12-21 18:18:48,421"
+    },
+    {
+      "line": 56,
+      "command": "M913 Z3",
+      "timestamp": "2026-12-21 18:18:48,427"
+    },
+    {
+      "line": 58,
+      "command": "G1 Z40 F300",
+      "timestamp": "2026-12-21 18:18:48,453"
+    },
+    {
+      "line": 60,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:18:48,467"
+    },
+    {
+      "line": 78,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:18:48,571"
+    },
+    {
+      "line": 96,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:18:48,662"
+    },
+    {
+      "line": 114,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:18:48,772"
+    },
+    {
+      "line": 132,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:18:48,864"
+    },
+    {
+      "line": 151,
+      "command": "M400",
+      "timestamp": "2026-12-21 18:18:48,962"
+    },
+    {
+      "line": 159,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:18:55,152"
+    },
+    {
+      "line": 177,
+      "command": "G1 Z-40 F60",
+      "timestamp": "2026-12-21 18:18:55,246"
+    },
+    {
+      "line": 179,
+      "command": "M400",
+      "timestamp": "2026-12-21 18:18:55,265"
+    },
+    {
+      "line": 213,
+      "command": "M913 Z15",
+      "timestamp": "2026-12-21 18:19:28,647"
+    },
+    {
+      "line": 215,
+      "command": "G1 Z40 F300",
+      "timestamp": "2026-12-21 18:19:28,672"
+    },
+    {
+      "line": 217,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:19:28,692"
+    },
+    {
+      "line": 235,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:19:28,784"
+    },
+    {
+      "line": 253,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:19:28,877"
+    },
+    {
+      "line": 272,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:19:28,973"
+    },
+    {
+      "line": 290,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:19:29,068"
+    },
+    {
+      "line": 308,
+      "command": "M400",
+      "timestamp": "2026-12-21 18:19:29,164"
+    },
+    {
+      "line": 316,
+      "command": "M122 Z V",
+      "timestamp": "2026-12-21 18:19:35,425"
+    },
+    {
+      "line": 334,
+      "command": "G1 Z-40 F60",
+      "timestamp": "2026-12-21 18:19:35,520"
+    },
+    {
+      "line": 336,
+      "command": "M400",
+      "timestamp": "2026-12-21 18:19:35,537"
+    },
+    {
+      "line": 371,
+      "command": "G90",
+      "timestamp": "2026-12-21 18:20:08,913"
+    },
+    {
+      "line": 373,
+      "command": "M913 X200 Y200 Z15",
+      "timestamp": "2026-12-21 18:20:08,921"
+    },
+    {
+      "line": 376,
+      "command": "M400",
+      "timestamp": "2026-12-21 18:20:09,018"
+    },
+    {
+      "line": 378,
+      "command": "G1 X0 Y220",
+      "timestamp": "2026-12-21 18:20:09,080"
+    }
+  ],
+  "frame_crc_available": false,
+  "identity_in_log": false,
+  "speed_override": "Approximately 120% inferred from command/M400 timing; no M220 report",
+  "privacy": "Full acquisition inspected: no credentials, personal paths, IP addresses or account names found; unchanged public copy"
+}

@@ -1,0 +1,41 @@
+{
+  "baseline_wiki_head": "76d347ffff55c551b7f261a9b04fda64b03e1c42",
+  "changed_existing": [
+    "MS35774-Closing-the-UART-Investigation.md",
+    "The-UART-problem.md",
+    "evidence/ms35774-closure/PROVENANCE.md",
+    "evidence/ms35774-closure/REPRODUCING.md",
+    "evidence/ms35774-closure/SHA256SUMS",
+    "evidence/ms35774-closure/VALIDATION.md"
+  ],
+  "added": [
+    "evidence/ms35774-closure/hybrid-2026-12-21/REVIEW.md",
+    "evidence/ms35774-closure/hybrid-2026-12-21/SHA256SUMS.previous",
+    "evidence/ms35774-closure/hybrid-2026-12-21/article-before-follow-up.md",
+    "evidence/ms35774-closure/hybrid-2026-12-21/change-inventory.json",
+    "evidence/ms35774-closure/hybrid-2026-12-21/historical-decision-flow.md",
+    "evidence/ms35774-closure/hybrid-2026-12-21/mermaid-validation.json",
+    "evidence/ms35774-closure/hybrid-2026-12-21/parsed.csv",
+    "evidence/ms35774-closure/hybrid-2026-12-21/parsed.json",
+    "evidence/ms35774-closure/hybrid-2026-12-21/previous-PROVENANCE.md",
+    "evidence/ms35774-closure/hybrid-2026-12-21/previous-REPRODUCING.md",
+    "evidence/ms35774-closure/hybrid-2026-12-21/previous-VALIDATION.md",
+    "evidence/ms35774-closure/hybrid-2026-12-21/serial_hybrid.log",
+    "evidence/ms35774-closure/hybrid-2026-12-21/serial_hybrid.log.gz",
+    "evidence/ms35774-closure/hybrid-2026-12-21/source-audit.txt",
+    "evidence/ms35774-closure/reproduce/audit_hybrid.py",
+    "evidence/ms35774-closure/reproduce/hybrid-decision.mmd",
+    "evidence/ms35774-closure/reproduce/hybrid_figures.py",
+    "evidence/ms35774-closure/reproduce/render_hybrid_mermaid.py",
+    "evidence/ms35774-closure/reproduce/validate_hybrid.py",
+    "images/ms35774-closure/hybrid-decision.svg",
+    "images/ms35774-closure/hybrid-mechanism.svg",
+    "images/ms35774-closure/hybrid-status-bits.svg",
+    "images/ms35774-closure/hybrid-thresholds.svg"
+  ],
+  "prior_files_preserved": 130,
+  "deleted": [],
+  "firmware_modified": false,
+  "committed": false,
+  "pushed": false
+}

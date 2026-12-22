@@ -78,3 +78,23 @@ extrusion failures remains unproven.
 See [REPRODUCING.md](REPRODUCING.md), [PROVENANCE.md](PROVENANCE.md),
 [audit-results.json](audit-results.json) and [CHANGED_FILES.txt](CHANGED_FILES.txt).
 The final local deployment is limited to those listed wiki paths.
+
+
+## Follow-up validation — December 21, 2026
+
+The prior report above is preserved as the record of its publication. The
+new acceptance report is [hybrid-2026-12-21/REVIEW.md](hybrid-2026-12-21/REVIEW.md).
+Both supplied acquisition hashes match. The independent parser validates
+12 complete reports: five moving reports and one post-M400 report per trial.
+The ten moving reports have standstill=0 and CS_ACTUAL=17; only bit 30
+separates A/B DRV_STATUS. The A post-M400 report has stealth=1 but
+standstill=0. TPWMTHRS is treated as a software shadow. The B transient is
+retained; asynchronous register reads cannot establish an instantaneous
+comparator violation. Historical packed-frame audits remain separate.
+
+The revised research status is consistent across the introduction, decision
+matrix, flowchart and conclusion: AURA's practical engineering goal is
+achieved; the R89 root cause remains open and further experiments are
+deferred. No future E/UART/modification hypothesis is presented as a result.
+The AURA article, Home, navigation, firmware, configurations and binaries
+are outside this documentation-only change. No commit or push is performed.

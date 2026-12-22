@@ -2129,3 +2129,13 @@ This investigation builds upon their work.
 [ourrepo]: https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE
 [researchbranch]: https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/tree/c13_tmc_debug
 [researchcommit]: https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/tree/59bb71065467762a8b3f9d4bb8c8fd546ab37ada
+
+
+### Follow-up — December 21, 2026
+
+The [MS35774 addendum](MS35774-Closing-the-UART-Investigation#automatic-chopper-mode-switching-under-real-motor-load)
+now records automatic, velocity-dependent chopper-mode switching on loaded Z,
+including a DRV_STATUS bit 30 transition. This extends the earlier unloaded
+bench results; direct GCONF selection remains unsuccessful in those tests,
+and the electrical current-regulation algorithm remains uncharacterized.
+The historical investigation and its original ending above are preserved.

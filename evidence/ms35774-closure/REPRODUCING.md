@@ -55,3 +55,46 @@ checksums. `public_line_to_original_line` in `provenance.json` maps each
 filtered log line to its source. Historical command payloads are decoded
 from existing RPC records, never executed. Missing originals cannot be
 reconstructed from this package.
+
+
+## Loaded-Z follow-up and revised research status
+
+Run these offline commands from the wiki root:
+
+```sh
+python3 -B evidence/ms35774-closure/reproduce/audit_hybrid.py
+python3 -B evidence/ms35774-closure/reproduce/hybrid_figures.py
+python3 -B evidence/ms35774-closure/reproduce/audit_evidence.py
+sha256sum -c evidence/ms35774-closure/SHA256SUMS
+```
+
+The new audit requires Python's standard library only. It checks both supplied
+hashes before parsing, verifies all twelve M122 blocks, decodes bits and
+exports CSV/JSON. It never sends G-code. The figure generator uses the parsed
+acquisition through the audit, including the transient and post-M400 report.
+The conceptual mechanism is explicitly labeled; no electrical traces are
+synthesized. Full acquisition checksums are separate from derived-file hashes.
+The original manifest is preserved as `hybrid-2026-12-21/SHA256SUMS.previous`;
+it records the historical publication, not the revised documents.
+
+For the revised conceptual decision flow, run:
+
+```sh
+python3 -B evidence/ms35774-closure/reproduce/render_hybrid_mermaid.py
+```
+
+This uses the same pinned Mermaid library and headless Firefox as the original
+renderer, writes only the new diagram and dated render-validation report,
+and does not overwrite the historical decision figure. Network is needed
+only if the pinned Mermaid library is absent from the local cache.
+
+For Markdown links, SVG structure, diagram/source agreement and all package
+checksums, install `markdown-it-py` in a separate documentation environment:
+
+```sh
+python3 -B evidence/ms35774-closure/reproduce/validate_hybrid.py
+```
+
+The original `validate_publication.py` remains unchanged as historical tooling
+for the earlier article/diagram set. Use the new validator for this follow-up,
+which includes a binary gzip acquisition and the revised decision source.

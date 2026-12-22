@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="550" viewBox="0 0 1100 550" role="img">
+<title>Loaded Z: measured TSTEP versus configured TPWMTHRS</title><desc>Serial-register observations, sample order only. Thresholds are software shadows. Dashed lines: configured values.</desc>
+<rect width="1100" height="550" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#222222">
+<text x="30" y="35" font-size="23" fill="#222222" font-weight="bold" text-anchor="start">Loaded Z: measured TSTEP versus configured TPWMTHRS</text>
+<text x="30" y="532" font-size="12" fill="#555555" font-weight="normal" text-anchor="start">Serial-register observations, sample order only. Thresholds are software shadows. Dashed lines: configured values.</text>
+<path d="M 95 400.0 L 1040 400.0" stroke="#dddddd" stroke-width="3" fill="none"/>
+<text x="75" y="405.0" font-size="14" fill="#222222" font-weight="normal" text-anchor="end">0</text>
+<path d="M 95 332.22222222222223 L 1040 332.22222222222223" stroke="#dddddd" stroke-width="3" fill="none"/>
+<text x="75" y="337.22222222222223" font-size="14" fill="#222222" font-weight="normal" text-anchor="end">400</text>
+<path d="M 95 264.44444444444446 L 1040 264.44444444444446" stroke="#dddddd" stroke-width="3" fill="none"/>
+<text x="75" y="269.44444444444446" font-size="14" fill="#222222" font-weight="normal" text-anchor="end">800</text>
+<path d="M 95 196.66666666666669 L 1040 196.66666666666669" stroke="#dddddd" stroke-width="3" fill="none"/>
+<text x="75" y="201.66666666666669" font-size="14" fill="#222222" font-weight="normal" text-anchor="end">1200</text>
+<path d="M 95 128.8888888888889 L 1040 128.8888888888889" stroke="#dddddd" stroke-width="3" fill="none"/>
+<text x="75" y="133.8888888888889" font-size="14" fill="#222222" font-weight="normal" text-anchor="end">1600</text>
+<path d="M 95 288.50555555555553 L 1040 288.50555555555553" stroke="#0072B2" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<text x="1030" y="281.50555555555553" font-size="14" fill="#0072B2" font-weight="normal" text-anchor="end">A threshold 658</text>
+<rect x="148" y="341.9472222222222" width="8" height="8" fill="#0072B2" stroke="none"/>
+<text x="152" y="369.9472222222222" font-size="14" fill="#0072B2" font-weight="normal" text-anchor="middle">319</text>
+<text x="152" y="425" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">1</text>
+<rect x="313" y="342.4555555555556" width="8" height="8" fill="#0072B2" stroke="none"/>
+<text x="317" y="370.4555555555556" font-size="14" fill="#0072B2" font-weight="normal" text-anchor="middle">316</text>
+<text x="317" y="425" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">2</text>
+<rect x="478" y="342.4555555555556" width="8" height="8" fill="#0072B2" stroke="none"/>
+<text x="482" y="370.4555555555556" font-size="14" fill="#0072B2" font-weight="normal" text-anchor="middle">316</text>
+<text x="482" y="425" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">3</text>
+<rect x="643" y="342.4555555555556" width="8" height="8" fill="#0072B2" stroke="none"/>
+<text x="647" y="370.4555555555556" font-size="14" fill="#0072B2" font-weight="normal" text-anchor="middle">316</text>
+<text x="647" y="425" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">4</text>
+<rect x="808" y="341.77777777777777" width="8" height="8" fill="#0072B2" stroke="none"/>
+<text x="812" y="369.77777777777777" font-size="14" fill="#0072B2" font-weight="normal" text-anchor="middle">320</text>
+<text x="812" y="425" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">5</text>
+<path d="M 95 377.8027777777778 L 1040 377.8027777777778" stroke="#D55E00" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<text x="1030" y="370.8027777777778" font-size="14" fill="#D55E00" font-weight="normal" text-anchor="end">B threshold 131</text>
+<rect x="164" y="127.93888888888887" width="8" height="8" fill="#D55E00" stroke="none"/>
+<text x="168" y="118.93888888888887" font-size="14" fill="#D55E00" font-weight="normal" text-anchor="middle">1582</text>
+<rect x="329" y="343.1333333333333" width="8" height="8" fill="#D55E00" stroke="none"/>
+<text x="333" y="334.1333333333333" font-size="14" fill="#D55E00" font-weight="normal" text-anchor="middle">312</text>
+<rect x="494" y="343.1333333333333" width="8" height="8" fill="#D55E00" stroke="none"/>
+<text x="498" y="334.1333333333333" font-size="14" fill="#D55E00" font-weight="normal" text-anchor="middle">312</text>
+<rect x="659" y="342.625" width="8" height="8" fill="#D55E00" stroke="none"/>
+<text x="663" y="333.625" font-size="14" fill="#D55E00" font-weight="normal" text-anchor="middle">315</text>
+<rect x="824" y="342.7944444444444" width="8" height="8" fill="#D55E00" stroke="none"/>
+<text x="828" y="333.7944444444444" font-size="14" fill="#D55E00" font-weight="normal" text-anchor="middle">314</text>
+<text x="190" y="121.93888888888887" font-size="15" fill="#D55E00" font-weight="normal" text-anchor="start">B1: likely startup transient</text>
+<text x="100" y="460" font-size="17" fill="#0072B2" font-weight="normal" text-anchor="start">Separate A post-M400 observation: TSTEP 1086 &gt; 658; stealth=1; standstill=0.</text>
+<text x="100" y="490" font-size="17" fill="#222222" font-weight="normal" text-anchor="start">A moving: stealth=0 (5/5). B moving: stealth=1 (5/5). Sequential reads.</text>
+</g></svg>
