@@ -17,7 +17,7 @@ Stock firmware limits the maximum acceleration to safe and tested settings, but 
 
 In the accepted candidates, `M201` sets axis acceleration limits and `M204` sets the requested print/retract/travel accelerations. The planner also applies feedrate and other constraints. `M503` helps check the loaded configuration, while slicer start G-code may change requests again. A source default and a saved EEPROM value need not match.
 
-Input Shaping trades residual vibration against smoothing; its modeled acceleration recommendation is not a motor-torque or missed-step test. Pressure compensation can add instantaneous E demand beyond nominal extrusion. Calibrate acceleration, flow and pressure compensation for the actual printer/material rather than assuming a feature permits higher acceleration. See [Input Shaping](Input-Shaping), [Linear Advance](Linear-Advance) and [the build/profile guide](Compiling-the-Firmware-using-Github-Actions).
+Input Shaping trades residual vibration against smoothing; its modeled acceleration recommendation is not a motor-torque or missed-step test. Pressure compensation can add instantaneous E demand beyond nominal extrusion. Calibrate acceleration, flow and pressure compensation for the actual printer/material rather than assuming a feature permits higher acceleration. See [Input Shaping](Input-Shaping), [Pressure Advance with AURA](Pressure-Advance-with-AURA) and [the build/profile guide](Compiling-the-Firmware-using-Github-Actions).
 
 ## Acceleration settings in slicer
 
@@ -33,7 +33,7 @@ The original lower-value example is (`2500`/`2500`/`100`/`2000`) in `Control` â†
 
 ### Calibrate for higher speeds
 
-Re-calibrate your printer presets: run max flowrate, Acceleration, Linear Advance and other calibration tests until you're satisfied with the print quality and speed.
+Re-calibrate your printer presets: run max flowrate, Acceleration, Pressure Advance and other calibration tests until you're satisfied with the print quality and speed.
 
 ### Set acceleration in slicer
 

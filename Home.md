@@ -14,7 +14,7 @@
 
 # Welcome to the **Marlin 2.1.x E3V3SE Wiki**
 
-This wiki documents a custom Marlin 2.1.x setup for the **Creality Ender-3 V3 SE** from flashing the firmware to advanced tuning like **Input Shaping**, **Linear Advance**,  and **Troubleshooting**.
+This wiki documents a custom Marlin 2.1.x setup for the **Creality Ender-3 V3 SE** from flashing the firmware to advanced tuning like **Input Shaping**, **Pressure Advance with AURA**, and **Troubleshooting**.
 
 > ** 💡 New here? Recommended path:**
 > 1. [Flashing your Printer](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Flashing-your-Printer)  
@@ -53,7 +53,7 @@ This wiki documents a custom Marlin 2.1.x setup for the **Creality Ender-3 V3 SE
 
 - <img src="img/icons/icon-accel.png" width="16" alt=""> [Printer Acceleration](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Printer-Acceleration)  
 - <img src="img/icons/icon-inputshaping.png" width="16" alt=""> [Input Shaping](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Input-Shaping)  
-- <img src="img/icons/icon-linearadvance.png" width="16" alt=""> [Linear Advance](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Linear-Advance)  
+- <img src="img/icons/icon-linearadvance.png" width="16" alt=""> [Pressure Advance with AURA](https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/wiki/Pressure-Advance-with-AURA)
 
     </td>
     <td valign="top">

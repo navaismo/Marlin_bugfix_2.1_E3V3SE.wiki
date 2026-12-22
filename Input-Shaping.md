@@ -77,7 +77,7 @@ flowchart LR
     E --> F[Printed surface]
 ```
 
-Input Shaping and Linear Advance solve different problems. Shaping addresses mechanical vibration; Linear Advance addresses extrusion pressure. Tune and validate both with the motion system you intend to use for printing.
+Input Shaping and [Pressure Advance with AURA](Pressure-Advance-with-AURA) solve different problems. Shaping addresses mechanical vibration; Pressure Advance addresses extrusion pressure. On a supported AURA build, tune and validate both with the motion system you intend to use for printing.
 
 ## Choose the firmware and test method
 
