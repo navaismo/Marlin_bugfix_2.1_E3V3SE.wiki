@@ -154,7 +154,9 @@ not independently captured electrical edges. IOIN also changed between
 These are register observations, not oscilloscope measurements. With no motors
 attached, MSCURACT does not constitute a measurement of coil current.
 
-## 4. The missing SpreadCycle transition
+<a id="4-the-missing-spreadcycle-transition"></a>
+
+## 4. Manual and automatic chopper-mode selection
 
 The decisive test requested the TMC-compatible GCONF mode bit directly:
 

@@ -2058,6 +2058,27 @@ That is the next challenge.
 
 **Project R89 continues.**
 
+> **Research follow-up — December 21, 2026**
+>
+> Subsequent experiments demonstrated automatic,
+> velocity-dependent chopper-mode switching at the register
+> level on the loaded Z axis, despite the unsuccessful direct
+> GCONF mode-selection attempts documented in this article.
+>
+> The exact electrical implementation remains uncharacterized.
+> Extruder UART availability, the missing R89 component, and
+> their possible relationship with the original Linear Advance
+> failure remain open research questions.
+>
+> AURA has achieved its practical pressure-compensation
+> objective without motherboard modifications.
+>
+> Project R89's root-cause investigation is currently paused,
+> pending further physical experiments.
+>
+> Read the complete follow-up:
+> [MS35774 — Closing the UART Investigation](MS35774-Closing-the-UART-Investigation).
+
 ---
 
 ## References
@@ -2129,13 +2150,3 @@ This investigation builds upon their work.
 [ourrepo]: https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE
 [researchbranch]: https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/tree/c13_tmc_debug
 [researchcommit]: https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE/tree/59bb71065467762a8b3f9d4bb8c8fd546ab37ada
-
-
-### Follow-up — December 21, 2026
-
-The [MS35774 addendum](MS35774-Closing-the-UART-Investigation#automatic-chopper-mode-switching-under-real-motor-load)
-now records automatic, velocity-dependent chopper-mode switching on loaded Z,
-including a DRV_STATUS bit 30 transition. This extends the earlier unloaded
-bench results; direct GCONF selection remains unsuccessful in those tests,
-and the electrical current-regulation algorithm remains uncharacterized.
-The historical investigation and its original ending above are preserved.
