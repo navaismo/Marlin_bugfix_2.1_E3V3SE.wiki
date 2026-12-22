@@ -45,7 +45,7 @@ SRAM: 64 KiB
 This is an **operator-supplied excerpt**, not a recovered original OpenOCD
 session. Repeated flash acquisition and matching backups were reported.
 Their expected sizes and SHA-256 values are retained in the
-[evidence index](evidence/ms35774-closure/PROVENANCE.md#unavailable-originals).
+[evidence index](https://raw.githubusercontent.com/wiki/navaismo/Marlin_bugfix_2.1_E3V3SE/evidence/ms35774-closure/PROVENANCE.md.download).
 The binaries were unavailable for rechecking and are not published.
 Despite their `C14_` filenames, they came from the original **C13** board
 with **Klipper installed**, not stock Creality or Marlin AURA firmware.
@@ -90,7 +90,7 @@ A zero may belong to a reserved, unimplemented, write-only or currently
 zero-valued register. Unchanged IFCNT is consistent with no observed counted
 writes; it cannot exclude counter wraparound or uncounted activity.
 
-All [four original scans](evidence/ms35774-closure/PROVENANCE.md#available-evidence)
+All [four original scans](https://raw.githubusercontent.com/wiki/navaismo/Marlin_bugfix_2.1_E3V3SE/evidence/ms35774-closure/PROVENANCE.md.download)
 were checked independently, including packed serial framing, CRCs, driver
 assignments, address coverage, values and summaries. Their public copies are
 byte-identical to the originals.
@@ -547,18 +547,23 @@ between chopper behavior and conventional Linear Advance.
 
 ## 8. Research evidence and references
 
+Supporting research documents are downloadable Markdown sources rather than
+Wiki pages. The [original Markdown bundle](https://raw.githubusercontent.com/wiki/navaismo/Marlin_bugfix_2.1_E3V3SE/evidence/ms35774-closure/research-documents.zip)
+retains their original paths and contents for offline use; extract it outside
+the published Wiki to keep these documents out of the page list.
+
 - December 21 acquisition, [parsed reports](evidence/ms35774-closure/hybrid-2026-12-21/parsed.json),
   [source assessment](evidence/ms35774-closure/hybrid-2026-12-21/source-audit.txt),
   [audit script](evidence/ms35774-closure/reproduce/audit_hybrid.py), and
   [figure sources](evidence/ms35774-closure/reproduce/hybrid_figures.py).
 
-- [Evidence provenance, original/public checksums and unavailable originals](evidence/ms35774-closure/PROVENANCE.md).
+- [Evidence provenance, original/public checksums and unavailable originals](https://raw.githubusercontent.com/wiki/navaismo/Marlin_bugfix_2.1_E3V3SE/evidence/ms35774-closure/PROVENANCE.md.download).
 - [Independent audit results](evidence/ms35774-closure/audit-results.json),
-  [validation report](evidence/ms35774-closure/VALIDATION.md), and
+  [validation report](https://raw.githubusercontent.com/wiki/navaismo/Marlin_bugfix_2.1_E3V3SE/evidence/ms35774-closure/VALIDATION.md.download), and
   [SHA256SUMS](evidence/ms35774-closure/SHA256SUMS).
 - [Offline audit](evidence/ms35774-closure/reproduce/audit_evidence.py),
   [figure generator](evidence/ms35774-closure/reproduce/figures.py), and
-  [reproduction instructions](evidence/ms35774-closure/REPRODUCING.md).
+  [reproduction instructions](https://raw.githubusercontent.com/wiki/navaismo/Marlin_bugfix_2.1_E3V3SE/evidence/ms35774-closure/REPRODUCING.md.download).
 - Historical [board photograph](images/uart/c13-overview.jpg) and
   [MS35774 package photograph](images/uart/ms35774-marking.jpg), preserved
   unchanged. The package photograph alone does not establish its axis.

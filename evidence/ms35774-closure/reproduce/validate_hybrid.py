@@ -12,6 +12,10 @@ from markdown_it import MarkdownIt
 ROOT=Path(__file__).resolve().parents[3]
 BASE=ROOT/'evidence/ms35774-closure'
 H=BASE/'hybrid-2026-12-21'
+RAW='https://raw.githubusercontent.com/wiki/navaismo/Marlin_bugfix_2.1_E3V3SE/'
+
+def document(path):
+    return path if path.is_file() else Path(str(path)+'.download')
 
 
 def main():
@@ -19,7 +23,7 @@ def main():
     args=parser.parse_args()
     md=MarkdownIt('commonmark',{'html':True}).enable('table')
     paths=[ROOT/'MS35774-Closing-the-UART-Investigation.md',ROOT/'The-UART-problem.md',
-           BASE/'PROVENANCE.md',BASE/'VALIDATION.md',BASE/'REPRODUCING.md',H/'REVIEW.md']
+           document(BASE/'PROVENANCE.md'),document(BASE/'VALIDATION.md'),document(BASE/'REPRODUCING.md'),document(H/'REVIEW.md')]
     links=0
     for p in paths:
         s=p.read_text(); assert s.endswith('\n') and s.count('```')%2==0,p
@@ -29,16 +33,21 @@ def main():
                 target=c.attrGet('href') if c.type=='link_open' else c.attrGet('src') if c.type=='image' else None
                 if not target: continue
                 u=urlsplit(target)
-                if u.scheme or target.startswith('//'):continue
-                q=(p.parent/unquote(u.path)).resolve() if u.path else p
-                choices=[q,q.with_suffix('.md')]
+                if target.startswith(RAW):
+                    q=(ROOT/unquote(target[len(RAW):].split('#',1)[0])).resolve()
+                elif u.scheme or target.startswith('//'):
+                    continue
+                else:
+                    q=(p.parent/unquote(u.path)).resolve() if u.path else p
+                choices=[q,q.with_suffix('.md'),document(q)]
                 if args.fallback_wiki:
                     choices += [args.fallback_wiki/v.relative_to(ROOT) for v in choices if v.is_relative_to(ROOT)]
                 found=next((v for v in choices if v.is_file()),None)
                 assert found,(p,target)
-                if u.fragment and found.suffix=='.md':
+                if u.fragment and (found.suffix=='.md' or found.name.endswith('.md.download')):
                     heads=re.findall(r'^#+\s+(.+)$',found.read_text(),re.M)
                     slugs=[re.sub(r'[^\w\s-]','',h.lower()).replace(' ','-') for h in heads]
+                    slugs += re.findall(r'<a\s+id="([^"]+)"',found.read_text())
                     assert unquote(u.fragment) in slugs,(p,target)
                 links+=1
     article=paths[0].read_text()

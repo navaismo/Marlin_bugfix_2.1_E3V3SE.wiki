@@ -1,0 +1,52 @@
+{
+  "reason": "Supporting research Markdown is downloadable evidence, not public Wiki navigation.",
+  "byte_preserving_renames": [
+    {
+      "original": "evidence/ms35774-closure/PROVENANCE.md",
+      "download": "evidence/ms35774-closure/PROVENANCE.md.download",
+      "sha256": "b0c1fd5917e846e1f9011f3f7e7854a3d21f605e572d98120006abe97b12cf2e"
+    },
+    {
+      "original": "evidence/ms35774-closure/REPRODUCING.md",
+      "download": "evidence/ms35774-closure/REPRODUCING.md.download",
+      "sha256": "3e496fe80869385a244a8e836829b979a4af2291d7555ff87c1498df3507ecab"
+    },
+    {
+      "original": "evidence/ms35774-closure/VALIDATION.md",
+      "download": "evidence/ms35774-closure/VALIDATION.md.download",
+      "sha256": "f28001243305c666e9081949ed08bcc4149c3722d2892cea37a98fcc997beb6e"
+    },
+    {
+      "original": "evidence/ms35774-closure/hybrid-2026-12-21/REVIEW.md",
+      "download": "evidence/ms35774-closure/hybrid-2026-12-21/REVIEW.md.download",
+      "sha256": "8ade69e15e58eb23e932410400add2a88ba304b9bf3b95fcf26e68eae055ea1c"
+    },
+    {
+      "original": "evidence/ms35774-closure/hybrid-2026-12-21/article-before-follow-up.md",
+      "download": "evidence/ms35774-closure/hybrid-2026-12-21/article-before-follow-up.md.download",
+      "sha256": "cb1ff07ac0b0d67d16330edaefc2ad96000f79de70f3e26dbb95020232b07530"
+    },
+    {
+      "original": "evidence/ms35774-closure/hybrid-2026-12-21/historical-decision-flow.md",
+      "download": "evidence/ms35774-closure/hybrid-2026-12-21/historical-decision-flow.md.download",
+      "sha256": "537cb8973e4672fbae4b1758df4d31508f185046dcfd6fa35cd70ee47c8c69e0"
+    },
+    {
+      "original": "evidence/ms35774-closure/hybrid-2026-12-21/previous-PROVENANCE.md",
+      "download": "evidence/ms35774-closure/hybrid-2026-12-21/previous-PROVENANCE.md.download",
+      "sha256": "796f58c47002f424be863cadf18858365187e6fc10d183da691d99e2dddba04d"
+    },
+    {
+      "original": "evidence/ms35774-closure/hybrid-2026-12-21/previous-REPRODUCING.md",
+      "download": "evidence/ms35774-closure/hybrid-2026-12-21/previous-REPRODUCING.md.download",
+      "sha256": "66f1efac9bcf2ebe51ea9651a7925745dafb64e28a580577a5ace50d7d886095"
+    },
+    {
+      "original": "evidence/ms35774-closure/hybrid-2026-12-21/previous-VALIDATION.md",
+      "download": "evidence/ms35774-closure/hybrid-2026-12-21/previous-VALIDATION.md.download",
+      "sha256": "556993199c37638319812e4e08f4a59a2a2150364e3549d7644bff9928a3f5a5"
+    }
+  ],
+  "original_names_bundle": "evidence/ms35774-closure/research-documents.zip",
+  "restore_note": "The ZIP retains original paths and bytes. Extract outside the published Wiki to avoid reintroducing support pages."
+}
